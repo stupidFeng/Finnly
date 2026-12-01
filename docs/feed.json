@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:44:47.903Z",
+  "generatedAt": "2026-12-01T08:04:56.877Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,32 +8,51 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "外交部介绍金正恩访华有关安排",
+      "title": "金正恩抵达北京",
       "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 1,
+      "hotScore": 0.85,
+      "freshness": 0.9999,
       "crossSource": 1,
-      "totalScore": 0.889,
+      "totalScore": 0.94,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 4,
-          "hot": 27070489,
-          "url": "https://www.toutiao.com/trending/7713763058413584426/"
+          "rank": 1,
+          "hot": 6383714,
+          "url": "https://www.toutiao.com/trending/7713502050205617700/"
         },
         {
           "channel": "baidu",
-          "rank": 14,
+          "rank": 2,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BB%8B%E7%BB%8D%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E%E6%9C%89%E5%85%B3%E5%AE%89%E6%8E%92&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7713763058413584426/"
+      "url": "https://www.toutiao.com/trending/7713502050205617700/"
     },
     {
       "id": "evt-11000000",
-      "title": "孙颖莎打出11比0笑了",
+      "title": "上海第11批集中供地收金49.7亿元：两地块均溢价成交，土拍热度延续",
+      "category": "society",
+      "hotScore": 0.85,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 1,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34591848"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34591848"
+    },
+    {
+      "id": "evt-12000000",
+      "title": "12名师范生入职三个月被通知“不能聘用”，贵州安顺市通报",
       "category": "society",
       "hotScore": 0.8075,
       "freshness": 1,
@@ -41,46 +60,27 @@
       "totalScore": 0.8123,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 2,
-          "hot": 33063970,
-          "url": "https://www.toutiao.com/trending/7713585740206358564/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7713585740206358564/"
-    },
-    {
-      "id": "evt-14000000",
-      "title": "捡14万戒指女生拿到酬金 失主道歉",
-      "category": "society",
-      "hotScore": 0.76,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7933,
-      "sources": [
-        {
-          "channel": "baidu",
+          "channel": "thepaper",
           "rank": 2,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%8D%A114%E4%B8%87%E6%88%92%E6%8C%87%E5%A5%B3%E7%94%9F%E6%8B%BF%E5%88%B0%E9%85%AC%E9%87%91+%E5%A4%B1%E4%B8%BB%E9%81%93%E6%AD%89&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34595464"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%8D%A114%E4%B8%87%E6%88%92%E6%8C%87%E5%A5%B3%E7%94%9F%E6%8B%BF%E5%88%B0%E9%85%AC%E9%87%91+%E5%A4%B1%E4%B8%BB%E9%81%93%E6%AD%89&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34595464"
     },
     {
-      "id": "evt-12000000",
-      "title": "12 月初全国多地将迎大回暖，湖北、湖南等地最高气温将超 30℃，本轮回暖强度为何这么大？这正常吗？",
+      "id": "evt-12100000",
+      "title": "12 月 1 日，朝鲜劳动党总书记、国务委员长金正恩抵达北京，哪些信息值得关注？",
       "category": "society",
-      "hotScore": 0.75,
+      "hotScore": 0.7125,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7893,
+      "totalScore": 0.7743,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 1,
+          "rank": 2,
           "hot": 0,
           "url": ""
         }
@@ -89,9 +89,28 @@
       "url": ""
     },
     {
-      "id": "evt-20000000",
-      "title": "法国正式陷入经济衰退，2026 年第三季度 GDP 下降 0.2%，主要原因是什么，有无复苏希望？",
-      "category": "economy",
+      "id": "evt-46000000",
+      "title": "前三季度增速4.6%怎么看",
+      "category": "society",
+      "hotScore": 0.68,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 4,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%89%8D%E4%B8%89%E5%AD%A3%E5%BA%A6%E5%A2%9E%E9%80%9F4.6%25%E6%80%8E%E4%B9%88%E7%9C%8B&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%89%8D%E4%B8%89%E5%AD%A3%E5%BA%A6%E5%A2%9E%E9%80%9F4.6%25%E6%80%8E%E4%B9%88%E7%9C%8B&sa=fyb_news"
+    },
+    {
+      "id": "evt-14000000",
+      "title": "游客捡到 14 万元戒指，失主以隔夜归还为由拒付约定的 5000 尾款，双方终和解，事件争议点在哪？如何解读？",
+      "category": "society",
       "hotScore": 0.6375,
       "freshness": 1,
       "crossSource": 0.6309,
@@ -108,141 +127,46 @@
       "url": ""
     },
     {
-      "id": "evt-10010100",
-      "title": "100比101不敌黎巴嫩，中国男篮致歉",
+      "id": "evt-hiv00000",
+      "title": "确诊感染HIV这七年：从受助者到志愿者，我看见更多病友的隐忧与期待",
       "category": "society",
-      "hotScore": 0.7225,
+      "hotScore": 0.6375,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7783,
+      "totalScore": 0.7443,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 4,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34590413"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34590413"
-    },
-    {
-      "id": "evt-81880000",
-      "title": "8颗脐橙188元 商家称仅0.01%贵族能吃",
-      "category": "society",
-      "hotScore": 0.64,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7453,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=8%E9%A2%97%E8%84%90%E6%A9%99188%E5%85%83+%E5%95%86%E5%AE%B6%E7%A7%B0%E4%BB%850.01%25%E8%B4%B5%E6%97%8F%E8%83%BD%E5%90%83&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=8%E9%A2%97%E8%84%90%E6%A9%99188%E5%85%83+%E5%95%86%E5%AE%B6%E7%A7%B0%E4%BB%850.01%25%E8%B4%B5%E6%97%8F%E8%83%BD%E5%90%83&sa=fyb_news"
-    },
-    {
-      "id": "evt-50000000",
-      "title": "法国前总统萨科齐被判5年实刑",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7293,
-      "sources": [
-        {
-          "channel": "baidu",
           "rank": 6,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%B3%95%E5%9B%BD%E5%89%8D%E6%80%BB%E7%BB%9F%E8%90%A8%E7%A7%91%E9%BD%90%E8%A2%AB%E5%88%A45%E5%B9%B4%E5%AE%9E%E5%88%91&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34586635"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%B3%95%E5%9B%BD%E5%89%8D%E6%80%BB%E7%BB%9F%E8%90%A8%E7%A7%91%E9%BD%90%E8%A2%AB%E5%88%A45%E5%B9%B4%E5%AE%9E%E5%88%91&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34586635"
     },
     {
-      "id": "evt-28000000",
-      "title": "‌河南洛宁投资 2800 万建饮水工程，完工却没水喝，湖南新化也有类似情况，两地成立调查组，具体情况如何？",
+      "id": "evt-ai000000",
+      "title": "大学应有的模样｜AI时代，理工科会“专业消亡”吗？",
       "category": "society",
-      "hotScore": 0.6,
+      "hotScore": 0.5525,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7293,
+      "totalScore": 0.7103,
       "sources": [
         {
-          "channel": "zhihu",
-          "rank": 5,
+          "channel": "thepaper",
+          "rank": 8,
           "hot": 0,
-          "url": ""
+          "url": "https://www.thepaper.cn/newsDetail_forward_34589549"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://www.thepaper.cn/newsDetail_forward_34589549"
     },
     {
-      "id": "evt-05000000",
-      "title": "05后女大学生反向代购月入6万多",
-      "category": "society",
-      "hotScore": 0.595,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7273,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 7,
-          "hot": 20054312,
-          "url": "https://www.toutiao.com/trending/7713006418516787209/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7713006418516787209/"
-    },
-    {
-      "id": "evt-rsaopena",
-      "title": "网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？",
-      "category": "society",
-      "hotScore": 0.5625,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7143,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 6,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-20770000",
-      "title": "为什么赛博朋克 2077 的非洲成为了发达地区？",
-      "category": "society",
-      "hotScore": 0.525,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6993,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 7,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-40000000",
-      "title": "魏建军呼吁保持4年一换代的健康节奏",
+      "id": "evt-20265000",
+      "title": "“2026中国企业500强”出炉！（附榜单）",
       "category": "society",
       "hotScore": 0.51,
       "freshness": 1,
@@ -250,18 +174,56 @@
       "totalScore": 0.6933,
       "sources": [
         {
-          "channel": "toutiao",
+          "channel": "thepaper",
           "rank": 9,
-          "hot": 16419082,
-          "url": "https://www.toutiao.com/trending/7713744075043749930/"
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34592713"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7713744075043749930/"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34592713"
     },
     {
-      "id": "evt-gta00000",
-      "title": "网友提出民间可移植《GTA6》，R 星可能取消官方 PC 版，该说法有依据吗？",
+      "id": "evt-90000000",
+      "title": "《变形计》当事人9年后成跨血缘母女",
+      "category": "society",
+      "hotScore": 0.48,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6813,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 9,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%8F%98%E5%BD%A2%E8%AE%A1%E3%80%8B%E5%BD%93%E4%BA%8B%E4%BA%BA9%E5%B9%B4%E5%90%8E%E6%88%90%E8%B7%A8%E8%A1%80%E7%BC%98%E6%AF%8D%E5%A5%B3&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%8F%98%E5%BD%A2%E8%AE%A1%E3%80%8B%E5%BD%93%E4%BA%8B%E4%BA%BA9%E5%B9%B4%E5%90%8E%E6%88%90%E8%B7%A8%E8%A1%80%E7%BC%98%E6%AF%8D%E5%A5%B3&sa=fyb_news"
+    },
+    {
+      "id": "evt-97000000",
+      "title": "97岁老人被独生女反复送至养老院",
+      "category": "society",
+      "hotScore": 0.4675,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6763,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 10,
+          "hot": 2595424,
+          "url": "https://www.toutiao.com/trending/7714167953880989737/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7714167953880989737/"
+    },
+    {
+      "id": "evt-23000000",
+      "title": "「纳斯达克全天 23 小时交易」倒计时 6 日上线，日本被曝正在研究延长股票交易时间，如何看待这场变革？",
       "category": "society",
       "hotScore": 0.45,
       "freshness": 1,
@@ -277,25 +239,6 @@
       ],
       "summary": "",
       "url": ""
-    },
-    {
-      "id": "evt-88200000",
-      "title": "人民日报评88元20只“红烧小鸡”",
-      "category": "society",
-      "hotScore": 0.44,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6653,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 10,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%8488%E5%85%8320%E5%8F%AA%E2%80%9C%E7%BA%A2%E7%83%A7%E5%B0%8F%E9%B8%A1%E2%80%9D&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%8488%E5%85%8320%E5%8F%AA%E2%80%9C%E7%BA%A2%E7%83%A7%E5%B0%8F%E9%B8%A1%E2%80%9D&sa=fyb_news"
     }
   ]
 }
