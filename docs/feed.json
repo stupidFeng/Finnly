@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:04:56.877Z",
+  "generatedAt": "2026-12-02T07:22:56.150Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,111 +8,73 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "金正恩抵达北京",
+      "title": "国台办回应周杰伦转发中国台北帖文",
+      "category": "society",
+      "hotScore": 0.7225,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.889,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 4,
+          "hot": 34213839,
+          "url": "https://www.toutiao.com/trending/7714537104949051931/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E5%91%A8%E6%9D%B0%E4%BC%A6%E8%BD%AC%E5%8F%91%E4%B8%AD%E5%9B%BD%E5%8F%B0%E5%8C%97%E5%B8%96%E6%96%87&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7714537104949051931/"
+    },
+    {
+      "id": "evt-20000000",
+      "title": "小伙血压200没感觉 医生开3克盐处方",
       "category": "society",
       "hotScore": 0.85,
       "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.94,
+      "crossSource": 0.6309,
+      "totalScore": 0.8292,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 6383714,
-          "url": "https://www.toutiao.com/trending/7713502050205617700/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC&sa=fyb_news"
+          "hot": 46183852,
+          "url": "https://www.toutiao.com/trending/7714531546526450202/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7713502050205617700/"
+      "url": "https://www.toutiao.com/trending/7714531546526450202/"
     },
     {
-      "id": "evt-11000000",
-      "title": "上海第11批集中供地收金49.7亿元：两地块均溢价成交，土拍热度延续",
+      "id": "evt-49000000",
+      "title": "中方决定将对49国单方面免签政策延期，免签政策落地以来有旅游城市外国游客“成倍增长”",
       "category": "society",
-      "hotScore": 0.85,
-      "freshness": 1,
+      "hotScore": 0.7225,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.8293,
+      "totalScore": 0.7783,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 1,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34591848"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34591848"
-    },
-    {
-      "id": "evt-12000000",
-      "title": "12名师范生入职三个月被通知“不能聘用”，贵州安顺市通报",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.8123,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34595464"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34595464"
-    },
-    {
-      "id": "evt-12100000",
-      "title": "12 月 1 日，朝鲜劳动党总书记、国务委员长金正恩抵达北京，哪些信息值得关注？",
-      "category": "society",
-      "hotScore": 0.7125,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7743,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 2,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-46000000",
-      "title": "前三季度增速4.6%怎么看",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7613,
-      "sources": [
-        {
-          "channel": "baidu",
           "rank": 4,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%89%8D%E4%B8%89%E5%AD%A3%E5%BA%A6%E5%A2%9E%E9%80%9F4.6%25%E6%80%8E%E4%B9%88%E7%9C%8B&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34602705"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%89%8D%E4%B8%89%E5%AD%A3%E5%BA%A6%E5%A2%9E%E9%80%9F4.6%25%E6%80%8E%E4%B9%88%E7%9C%8B&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34602705"
     },
     {
-      "id": "evt-14000000",
-      "title": "游客捡到 14 万元戒指，失主以隔夜归还为由拒付约定的 5000 尾款，双方终和解，事件争议点在哪？如何解读？",
+      "id": "evt-rtx50900",
+      "title": "转转就「RTX5090 回收报价过低」一事道歉，承诺会全面整改回收业务，能挽回用户信任吗？",
       "category": "society",
       "hotScore": 0.6375,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.7443,
       "sources": [
@@ -127,49 +89,87 @@
       "url": ""
     },
     {
-      "id": "evt-hiv00000",
-      "title": "确诊感染HIV这七年：从受助者到志愿者，我看见更多病友的隐忧与期待",
+      "id": "evt-27000000",
+      "title": "网传 27 年电脑数码国补全面取消，这消息可靠吗？若相关政策取消，会给市场以及消费者带来哪些持续影响？",
       "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
+      "hotScore": 0.6,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7443,
+      "totalScore": 0.7293,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 5,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-90000000",
+      "title": "“股神”沃伦·巴菲特去世，终年96岁",
+      "category": "society",
+      "hotScore": 0.595,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7273,
       "sources": [
         {
           "channel": "thepaper",
+          "rank": 7,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34605872"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34605872"
+    },
+    {
+      "id": "evt-10000000",
+      "title": "巴菲特去世后，他留下的约 1600 亿美元巨额财富将如何分配？",
+      "category": "society",
+      "hotScore": 0.5625,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7143,
+      "sources": [
+        {
+          "channel": "zhihu",
           "rank": 6,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34586635"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34586635"
+      "url": ""
     },
     {
-      "id": "evt-ai000000",
-      "title": "大学应有的模样｜AI时代，理工科会“专业消亡”吗？",
+      "id": "evt-a3800000",
+      "title": "A股收盘：全市场超3800股上涨",
       "category": "society",
-      "hotScore": 0.5525,
+      "hotScore": 0.52,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7103,
+      "totalScore": 0.6973,
       "sources": [
         {
-          "channel": "thepaper",
+          "channel": "baidu",
           "rank": 8,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34589549"
+          "url": "https://m.baidu.com/s?word=A%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E5%85%A8%E5%B8%82%E5%9C%BA%E8%B6%853800%E8%82%A1%E4%B8%8A%E6%B6%A8&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34589549"
+      "url": "https://m.baidu.com/s?word=A%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E5%85%A8%E5%B8%82%E5%9C%BA%E8%B6%853800%E8%82%A1%E4%B8%8A%E6%B6%A8&sa=fyb_news"
     },
     {
-      "id": "evt-20265000",
-      "title": "“2026中国企业500强”出炉！（附榜单）",
+      "id": "evt-24000000",
+      "title": "后防犯错！2比4不敌塞尔维亚，U17国足无缘世少赛16强",
       "category": "society",
       "hotScore": 0.51,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.6933,
       "sources": [
@@ -177,68 +177,49 @@
           "channel": "thepaper",
           "rank": 9,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34592713"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34603614"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34592713"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34603614"
     },
     {
-      "id": "evt-90000000",
-      "title": "《变形计》当事人9年后成跨血缘母女",
+      "id": "evt-76000000",
+      "title": "76岁爷爷手写退货申请书恳请同意",
       "category": "society",
-      "hotScore": 0.48,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6813,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 9,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%8F%98%E5%BD%A2%E8%AE%A1%E3%80%8B%E5%BD%93%E4%BA%8B%E4%BA%BA9%E5%B9%B4%E5%90%8E%E6%88%90%E8%B7%A8%E8%A1%80%E7%BC%98%E6%AF%8D%E5%A5%B3&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%8F%98%E5%BD%A2%E8%AE%A1%E3%80%8B%E5%BD%93%E4%BA%8B%E4%BA%BA9%E5%B9%B4%E5%90%8E%E6%88%90%E8%B7%A8%E8%A1%80%E7%BC%98%E6%AF%8D%E5%A5%B3&sa=fyb_news"
-    },
-    {
-      "id": "evt-97000000",
-      "title": "97岁老人被独生女反复送至养老院",
-      "category": "society",
-      "hotScore": 0.4675,
+      "hotScore": 0.51,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.6763,
+      "totalScore": 0.6932,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 10,
-          "hot": 2595424,
-          "url": "https://www.toutiao.com/trending/7714167953880989737/"
+          "rank": 9,
+          "hot": 20751742,
+          "url": "https://www.toutiao.com/trending/7714454552833081865/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7714167953880989737/"
+      "url": "https://www.toutiao.com/trending/7714454552833081865/"
     },
     {
-      "id": "evt-23000000",
-      "title": "「纳斯达克全天 23 小时交易」倒计时 6 日上线，日本被曝正在研究延长股票交易时间，如何看待这场变革？",
+      "id": "evt-ai000000",
+      "title": "警惕“AI换脸”诈骗",
       "category": "society",
-      "hotScore": 0.45,
-      "freshness": 1,
+      "hotScore": 0.425,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.6693,
+      "totalScore": 0.6592,
       "sources": [
         {
-          "channel": "zhihu",
-          "rank": 9,
-          "hot": 0,
-          "url": ""
+          "channel": "toutiao",
+          "rank": 11,
+          "hot": 16990089,
+          "url": "https://www.toutiao.com/trending/7713799383091675145/"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://www.toutiao.com/trending/7713799383091675145/"
     }
   ]
 }
