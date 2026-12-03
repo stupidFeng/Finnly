@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:22:56.150Z",
+  "generatedAt": "2026-12-03T09:35:38.083Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,79 +8,41 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "国台办回应周杰伦转发中国台北帖文",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.889,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 4,
-          "hot": 34213839,
-          "url": "https://www.toutiao.com/trending/7714537104949051931/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E5%91%A8%E6%9D%B0%E4%BC%A6%E8%BD%AC%E5%8F%91%E4%B8%AD%E5%9B%BD%E5%8F%B0%E5%8C%97%E5%B8%96%E6%96%87&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7714537104949051931/"
-    },
-    {
-      "id": "evt-20000000",
-      "title": "小伙血压200没感觉 医生开3克盐处方",
+      "title": "日媒：中国军方罕见点名日本",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.8292,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.94,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 46183852,
-          "url": "https://www.toutiao.com/trending/7714531546526450202/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7714531546526450202/"
-    },
-    {
-      "id": "evt-49000000",
-      "title": "中方决定将对49国单方面免签政策延期，免签政策落地以来有旅游城市外国游客“成倍增长”",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7783,
-      "sources": [
+          "hot": 27359506,
+          "url": "https://www.toutiao.com/trending/7714914031648440842/"
+        },
         {
-          "channel": "thepaper",
-          "rank": 4,
+          "channel": "baidu",
+          "rank": 2,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34602705"
+          "url": "https://m.baidu.com/s?word=%E6%97%A5%E5%AA%92%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%96%B9%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E6%97%A5%E6%9C%AC&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34602705"
+      "url": "https://www.toutiao.com/trending/7714914031648440842/"
     },
     {
-      "id": "evt-rtx50900",
-      "title": "转转就「RTX5090 回收报价过低」一事道歉，承诺会全面整改回收业务，能挽回用户信任吗？",
+      "id": "evt-nature00",
+      "title": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？",
       "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 0.9999,
+      "hotScore": 0.7125,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7443,
+      "totalScore": 0.7743,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 4,
+          "rank": 2,
           "hot": 0,
           "url": ""
         }
@@ -89,49 +51,30 @@
       "url": ""
     },
     {
-      "id": "evt-27000000",
-      "title": "网传 27 年电脑数码国补全面取消，这消息可靠吗？若相关政策取消，会给市场以及消费者带来哪些持续影响？",
+      "id": "evt-prada190",
+      "title": "Prada集团更名为1913集团",
       "category": "society",
       "hotScore": 0.6,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.7293,
       "sources": [
         {
-          "channel": "zhihu",
-          "rank": 5,
+          "channel": "baidu",
+          "rank": 6,
           "hot": 0,
-          "url": ""
+          "url": "https://m.baidu.com/s?word=Prada%E9%9B%86%E5%9B%A2%E6%9B%B4%E5%90%8D%E4%B8%BA1913%E9%9B%86%E5%9B%A2&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://m.baidu.com/s?word=Prada%E9%9B%86%E5%9B%A2%E6%9B%B4%E5%90%8D%E4%B8%BA1913%E9%9B%86%E5%9B%A2&sa=fyb_news"
     },
     {
-      "id": "evt-90000000",
-      "title": "“股神”沃伦·巴菲特去世，终年96岁",
-      "category": "society",
-      "hotScore": 0.595,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7273,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34605872"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34605872"
-    },
-    {
-      "id": "evt-10000000",
-      "title": "巴菲特去世后，他留下的约 1600 亿美元巨额财富将如何分配？",
+      "id": "evt-12306000",
+      "title": "12306 新增「请不要为我分配静音车厢」选项，此举能减少乘客因乘车环境不同产生的矛盾吗？",
       "category": "society",
       "hotScore": 0.5625,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.7143,
       "sources": [
@@ -146,80 +89,118 @@
       "url": ""
     },
     {
-      "id": "evt-a3800000",
-      "title": "A股收盘：全市场超3800股上涨",
+      "id": "evt-cc000000",
+      "title": "国产大众CC正式停产",
       "category": "society",
-      "hotScore": 0.52,
+      "hotScore": 0.56,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6973,
+      "totalScore": 0.7133,
       "sources": [
         {
           "channel": "baidu",
-          "rank": 8,
+          "rank": 7,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=A%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E5%85%A8%E5%B8%82%E5%9C%BA%E8%B6%853800%E8%82%A1%E4%B8%8A%E6%B6%A8&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E5%9B%BD%E4%BA%A7%E5%A4%A7%E4%BC%97CC%E6%AD%A3%E5%BC%8F%E5%81%9C%E4%BA%A7&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=A%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E5%85%A8%E5%B8%82%E5%9C%BA%E8%B6%853800%E8%82%A1%E4%B8%8A%E6%B6%A8&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%9B%BD%E4%BA%A7%E5%A4%A7%E4%BC%97CC%E6%AD%A3%E5%BC%8F%E5%81%9C%E4%BA%A7&sa=fyb_news"
     },
     {
-      "id": "evt-24000000",
-      "title": "后防犯错！2比4不敌塞尔维亚，U17国足无缘世少赛16强",
+      "id": "evt-11000000",
+      "title": "机构：重点城市二手住宅11月成交同比增17%，港澳居民赴大湾区购房需求升温",
       "category": "society",
-      "hotScore": 0.51,
-      "freshness": 0.9999,
+      "hotScore": 0.5525,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6933,
+      "totalScore": 0.7103,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 9,
+          "rank": 8,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34603614"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34613455"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34603614"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34613455"
     },
     {
-      "id": "evt-76000000",
-      "title": "76岁爷爷手写退货申请书恳请同意",
+      "id": "evt-21680000",
+      "title": "如何评价 21.68 万起售的方程豹鲨鱼皮卡，比亚迪入局，国内皮卡市场会变天吗？",
       "category": "society",
-      "hotScore": 0.51,
-      "freshness": 0.9999,
+      "hotScore": 0.525,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6932,
+      "totalScore": 0.6993,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 9,
-          "hot": 20751742,
-          "url": "https://www.toutiao.com/trending/7714454552833081865/"
+          "channel": "zhihu",
+          "rank": 7,
+          "hot": 0,
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7714454552833081865/"
+      "url": ""
     },
     {
       "id": "evt-ai000000",
-      "title": "警惕“AI换脸”诈骗",
+      "title": "AI 打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？",
       "category": "society",
-      "hotScore": 0.425,
-      "freshness": 0.9999,
+      "hotScore": 0.4875,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6592,
+      "totalScore": 0.6843,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 11,
-          "hot": 16990089,
-          "url": "https://www.toutiao.com/trending/7713799383091675145/"
+          "channel": "zhihu",
+          "rank": 8,
+          "hot": 0,
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7713799383091675145/"
+      "url": ""
+    },
+    {
+      "id": "evt-aio00000",
+      "title": "AI破解加密传言反转，但OpenAI模型仅用五小时完成高难度网攻测试",
+      "category": "society",
+      "hotScore": 0.4675,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6763,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34607038"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34607038"
+    },
+    {
+      "id": "evt-10000000",
+      "title": "“天使面孔”女孩已10岁智力仅1岁",
+      "category": "society",
+      "hotScore": 0.44,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6653,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%A4%A9%E4%BD%BF%E9%9D%A2%E5%AD%94%E2%80%9D%E5%A5%B3%E5%AD%A9%E5%B7%B210%E5%B2%81%E6%99%BA%E5%8A%9B%E4%BB%851%E5%B2%81&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%A4%A9%E4%BD%BF%E9%9D%A2%E5%AD%94%E2%80%9D%E5%A5%B3%E5%AD%A9%E5%B7%B210%E5%B2%81%E6%99%BA%E5%8A%9B%E4%BB%851%E5%B2%81&sa=fyb_news"
     }
   ]
 }
