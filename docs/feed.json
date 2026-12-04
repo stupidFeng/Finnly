@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:01:23.846Z",
+  "generatedAt": "2026-12-04T16:30:53.032Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,32 +8,7 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "义务教育免试就近入学全面落地",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.923,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 2,
-          "hot": 27337619,
-          "url": "https://www.toutiao.com/trending/7715288829477322779/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 19,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E5%85%8D%E8%AF%95%E5%B0%B1%E8%BF%91%E5%85%A5%E5%AD%A6%E5%85%A8%E9%9D%A2%E8%90%BD%E5%9C%B0&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7715288829477322779/"
-    },
-    {
-      "id": "evt-15000000",
-      "title": "近百名挑山工抬1.5吨变压器上泰山",
+      "title": "中小学幼儿园全面设置警察护学岗",
       "category": "society",
       "hotScore": 0.85,
       "freshness": 0.9999,
@@ -43,63 +18,25 @@
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 30212742,
-          "url": "https://www.toutiao.com/trending/7715083478405120522/"
+          "hot": 15198008,
+          "url": "https://www.toutiao.com/trending/7715370296655561267/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7715083478405120522/"
+      "url": "https://www.toutiao.com/trending/7715370296655561267/"
     },
     {
-      "id": "evt-30000000",
-      "title": "超强厄尔尼诺这次有多强?30°C的冬日意味着什么?",
+      "id": "evt-minimaxm",
+      "title": "如何评价 minimax M4 登顶国模 sota，前端能力比肩 opus5.5，算是有力反驳了蒸馏论吗？",
       "category": "society",
-      "hotScore": 0.85,
-      "freshness": 1,
+      "hotScore": 0.75,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.8293,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 1,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34606965"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34606965"
-    },
-    {
-      "id": "evt-20000000",
-      "title": "全国中小学幼儿园在校生2.2亿人",
-      "category": "society",
-      "hotScore": 0.72,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7773,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%85%A8%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%9C%A8%E6%A0%A1%E7%94%9F2.2%E4%BA%BF%E4%BA%BA&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%85%A8%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%9C%A8%E6%A0%A1%E7%94%9F2.2%E4%BA%BF%E4%BA%BA&sa=fyb_news"
-    },
-    {
-      "id": "evt-ai000000",
-      "title": "博主称遭谢娜盗图融 AI 发营业图，谢娜摄影师承认并道歉，你怎么看明星用 AI 发营业照的行为？",
-      "category": "entertainment",
-      "hotScore": 0.525,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6993,
+      "totalScore": 0.7893,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 7,
+          "rank": 1,
           "hot": 0,
           "url": ""
         }
@@ -108,8 +45,8 @@
       "url": ""
     },
     {
-      "id": "evt-hy400000",
-      "title": "再创新高！腾讯混元Hy4系列模型单日Tokens调用量突破100万亿，跻身最强开源模型之列",
+      "id": "evt-ai000000",
+      "title": "AI作弊下的“考试共和国”怪象：高分者被迫自证、失利者陷入虚无",
       "category": "society",
       "hotScore": 0.68,
       "freshness": 1,
@@ -120,37 +57,18 @@
           "channel": "thepaper",
           "rank": 5,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34615244"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34616933"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34615244"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34616933"
     },
     {
-      "id": "evt-minimaxm",
-      "title": "如何评价 minimax M4 登顶国模 sota，前端能力比肩 opus5.5，算是有力反驳了蒸馏论吗？",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7443,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 4,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-50000000",
-      "title": "早教账号让婴儿在零下 5 度雪天做冷空气浴，视频中新生儿衣着单薄，嘴唇冻得发紫，婴儿真能扛住这样冻吗？",
+      "id": "evt-fps00000",
+      "title": "国产抗日 FPS《烽火十四》发布全新实机演示，去掉后退键的设计有意思吗？",
       "category": "society",
       "hotScore": 0.5625,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.7143,
       "sources": [
@@ -165,30 +83,30 @@
       "url": ""
     },
     {
-      "id": "evt-41100000",
-      "title": "特朗普：中国4年建11座 美国40年1座",
+      "id": "evt-v0000000",
+      "title": "混团世界杯四强对阵：中国vs德国",
       "category": "society",
-      "hotScore": 0.56,
-      "freshness": 1,
+      "hotScore": 0.5525,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7133,
+      "totalScore": 0.7103,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%AD%E5%9B%BD4%E5%B9%B4%E5%BB%BA11%E5%BA%A7+%E7%BE%8E%E5%9B%BD40%E5%B9%B41%E5%BA%A7&sa=fyb_news"
+          "channel": "toutiao",
+          "rank": 8,
+          "hot": 7547107,
+          "url": "https://www.toutiao.com/trending/7715230691492643378/"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%AD%E5%9B%BD4%E5%B9%B4%E5%BB%BA11%E5%BA%A7+%E7%BE%8E%E5%9B%BD40%E5%B9%B41%E5%BA%A7&sa=fyb_news"
+      "url": "https://www.toutiao.com/trending/7715230691492643378/"
     },
     {
-      "id": "evt-40000000",
-      "title": "诗人江一苇因病逝世 终年45岁",
+      "id": "evt-10000000",
+      "title": "未来10年 孩子要往这些方向培养",
       "category": "society",
       "hotScore": 0.52,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.6973,
       "sources": [
@@ -196,30 +114,30 @@
           "channel": "baidu",
           "rank": 8,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E8%AF%97%E4%BA%BA%E6%B1%9F%E4%B8%80%E8%8B%87%E5%9B%A0%E7%97%85%E9%80%9D%E4%B8%96+%E7%BB%88%E5%B9%B445%E5%B2%81&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E8%AF%97%E4%BA%BA%E6%B1%9F%E4%B8%80%E8%8B%87%E5%9B%A0%E7%97%85%E9%80%9D%E4%B8%96+%E7%BB%88%E5%B9%B445%E5%B2%81&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news"
     },
     {
-      "id": "evt-nature00",
-      "title": "颜宁否认 Nature 论文造假，称是「电生理记录饱和阶段数据处理的常规操作」，如何看待这一回应？",
+      "id": "evt-16000000",
+      "title": "《没那么简单》版税16年前就入账6060万",
       "category": "society",
-      "hotScore": 0.4875,
-      "freshness": 1,
+      "hotScore": 0.44,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.6843,
+      "totalScore": 0.6653,
       "sources": [
         {
-          "channel": "zhihu",
-          "rank": 8,
+          "channel": "baidu",
+          "rank": 10,
           "hot": 0,
-          "url": ""
+          "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news"
     }
   ]
 }
