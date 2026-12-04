@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:35:38.083Z",
+  "generatedAt": "2026-12-04T07:01:23.846Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,41 +8,98 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "日媒：中国军方罕见点名日本",
+      "title": "义务教育免试就近入学全面落地",
+      "category": "society",
+      "hotScore": 0.8075,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.923,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 2,
+          "hot": 27337619,
+          "url": "https://www.toutiao.com/trending/7715288829477322779/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 19,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E5%85%8D%E8%AF%95%E5%B0%B1%E8%BF%91%E5%85%A5%E5%AD%A6%E5%85%A8%E9%9D%A2%E8%90%BD%E5%9C%B0&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7715288829477322779/"
+    },
+    {
+      "id": "evt-15000000",
+      "title": "近百名挑山工抬1.5吨变压器上泰山",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.94,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 27359506,
-          "url": "https://www.toutiao.com/trending/7714914031648440842/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%97%A5%E5%AA%92%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%96%B9%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E6%97%A5%E6%9C%AC&sa=fyb_news"
+          "hot": 30212742,
+          "url": "https://www.toutiao.com/trending/7715083478405120522/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7714914031648440842/"
+      "url": "https://www.toutiao.com/trending/7715083478405120522/"
     },
     {
-      "id": "evt-nature00",
-      "title": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？",
+      "id": "evt-30000000",
+      "title": "超强厄尔尼诺这次有多强?30°C的冬日意味着什么?",
       "category": "society",
-      "hotScore": 0.7125,
+      "hotScore": 0.85,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7743,
+      "totalScore": 0.8293,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 1,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34606965"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34606965"
+    },
+    {
+      "id": "evt-20000000",
+      "title": "全国中小学幼儿园在校生2.2亿人",
+      "category": "society",
+      "hotScore": 0.72,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7773,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%85%A8%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%9C%A8%E6%A0%A1%E7%94%9F2.2%E4%BA%BF%E4%BA%BA&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%85%A8%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%9C%A8%E6%A0%A1%E7%94%9F2.2%E4%BA%BF%E4%BA%BA&sa=fyb_news"
+    },
+    {
+      "id": "evt-ai000000",
+      "title": "博主称遭谢娜盗图融 AI 发营业图，谢娜摄影师承认并道歉，你怎么看明星用 AI 发营业照的行为？",
+      "category": "entertainment",
+      "hotScore": 0.525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6993,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 2,
+          "rank": 7,
           "hot": 0,
           "url": ""
         }
@@ -51,27 +108,46 @@
       "url": ""
     },
     {
-      "id": "evt-prada190",
-      "title": "Prada集团更名为1913集团",
+      "id": "evt-hy400000",
+      "title": "再创新高！腾讯混元Hy4系列模型单日Tokens调用量突破100万亿，跻身最强开源模型之列",
       "category": "society",
-      "hotScore": 0.6,
+      "hotScore": 0.68,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7293,
+      "totalScore": 0.7613,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 6,
+          "channel": "thepaper",
+          "rank": 5,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=Prada%E9%9B%86%E5%9B%A2%E6%9B%B4%E5%90%8D%E4%B8%BA1913%E9%9B%86%E5%9B%A2&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34615244"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=Prada%E9%9B%86%E5%9B%A2%E6%9B%B4%E5%90%8D%E4%B8%BA1913%E9%9B%86%E5%9B%A2&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34615244"
     },
     {
-      "id": "evt-12306000",
-      "title": "12306 新增「请不要为我分配静音车厢」选项，此举能减少乘客因乘车环境不同产生的矛盾吗？",
+      "id": "evt-minimaxm",
+      "title": "如何评价 minimax M4 登顶国模 sota，前端能力比肩 opus5.5，算是有力反驳了蒸馏论吗？",
+      "category": "society",
+      "hotScore": 0.6375,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 4,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-50000000",
+      "title": "早教账号让婴儿在零下 5 度雪天做冷空气浴，视频中新生儿衣着单薄，嘴唇冻得发紫，婴儿真能扛住这样冻吗？",
       "category": "society",
       "hotScore": 0.5625,
       "freshness": 1,
@@ -89,8 +165,8 @@
       "url": ""
     },
     {
-      "id": "evt-cc000000",
-      "title": "国产大众CC正式停产",
+      "id": "evt-41100000",
+      "title": "特朗普：中国4年建11座 美国40年1座",
       "category": "society",
       "hotScore": 0.56,
       "freshness": 1,
@@ -101,53 +177,34 @@
           "channel": "baidu",
           "rank": 7,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%9B%BD%E4%BA%A7%E5%A4%A7%E4%BC%97CC%E6%AD%A3%E5%BC%8F%E5%81%9C%E4%BA%A7&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%AD%E5%9B%BD4%E5%B9%B4%E5%BB%BA11%E5%BA%A7+%E7%BE%8E%E5%9B%BD40%E5%B9%B41%E5%BA%A7&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%9B%BD%E4%BA%A7%E5%A4%A7%E4%BC%97CC%E6%AD%A3%E5%BC%8F%E5%81%9C%E4%BA%A7&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%AD%E5%9B%BD4%E5%B9%B4%E5%BB%BA11%E5%BA%A7+%E7%BE%8E%E5%9B%BD40%E5%B9%B41%E5%BA%A7&sa=fyb_news"
     },
     {
-      "id": "evt-11000000",
-      "title": "机构：重点城市二手住宅11月成交同比增17%，港澳居民赴大湾区购房需求升温",
+      "id": "evt-40000000",
+      "title": "诗人江一苇因病逝世 终年45岁",
       "category": "society",
-      "hotScore": 0.5525,
+      "hotScore": 0.52,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7103,
+      "totalScore": 0.6973,
       "sources": [
         {
-          "channel": "thepaper",
+          "channel": "baidu",
           "rank": 8,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34613455"
+          "url": "https://m.baidu.com/s?word=%E8%AF%97%E4%BA%BA%E6%B1%9F%E4%B8%80%E8%8B%87%E5%9B%A0%E7%97%85%E9%80%9D%E4%B8%96+%E7%BB%88%E5%B9%B445%E5%B2%81&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34613455"
+      "url": "https://m.baidu.com/s?word=%E8%AF%97%E4%BA%BA%E6%B1%9F%E4%B8%80%E8%8B%87%E5%9B%A0%E7%97%85%E9%80%9D%E4%B8%96+%E7%BB%88%E5%B9%B445%E5%B2%81&sa=fyb_news"
     },
     {
-      "id": "evt-21680000",
-      "title": "如何评价 21.68 万起售的方程豹鲨鱼皮卡，比亚迪入局，国内皮卡市场会变天吗？",
-      "category": "society",
-      "hotScore": 0.525,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6993,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 7,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-ai000000",
-      "title": "AI 打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？",
+      "id": "evt-nature00",
+      "title": "颜宁否认 Nature 论文造假，称是「电生理记录饱和阶段数据处理的常规操作」，如何看待这一回应？",
       "category": "society",
       "hotScore": 0.4875,
       "freshness": 1,
@@ -163,44 +220,6 @@
       ],
       "summary": "",
       "url": ""
-    },
-    {
-      "id": "evt-aio00000",
-      "title": "AI破解加密传言反转，但OpenAI模型仅用五小时完成高难度网攻测试",
-      "category": "society",
-      "hotScore": 0.4675,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6763,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 10,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34607038"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34607038"
-    },
-    {
-      "id": "evt-10000000",
-      "title": "“天使面孔”女孩已10岁智力仅1岁",
-      "category": "society",
-      "hotScore": 0.44,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6653,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 10,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%A4%A9%E4%BD%BF%E9%9D%A2%E5%AD%94%E2%80%9D%E5%A5%B3%E5%AD%A9%E5%B7%B210%E5%B2%81%E6%99%BA%E5%8A%9B%E4%BB%851%E5%B2%81&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%A4%A9%E4%BD%BF%E9%9D%A2%E5%AD%94%E2%80%9D%E5%A5%B3%E5%AD%A9%E5%B7%B210%E5%B2%81%E6%99%BA%E5%8A%9B%E4%BB%851%E5%B2%81&sa=fyb_news"
     }
   ]
 }
