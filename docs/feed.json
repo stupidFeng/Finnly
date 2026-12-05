@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:56:58.517Z",
+  "generatedAt": "2026-12-05T18:34:56.905Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -12,13 +12,13 @@
       "category": "society",
       "hotScore": 0.85,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.8293,
+      "crossSource": 1,
+      "totalScore": 0.94,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 46819820,
+          "hot": 84593292,
           "url": "https://www.toutiao.com/trending/7715698554051759652/"
         }
       ],
@@ -26,118 +26,74 @@
       "url": "https://www.toutiao.com/trending/7715698554051759652/"
     },
     {
-      "id": "evt-00000000",
-      "title": "言短意长｜提倡“晚十点不作业”，更要熔断心底的分数焦虑",
+      "id": "evt-vogue000",
+      "title": "VOGUE回应求职大学生被挂：员工张某某被停职",
       "category": "society",
       "hotScore": 0.85,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.8293,
+      "crossSource": 1,
+      "totalScore": 0.94,
       "sources": [
         {
           "channel": "thepaper",
           "rank": 1,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34624973"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34633942"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34624973"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34633942"
     },
     {
-      "id": "evt-c9880000",
-      "title": "C罗988球",
+      "id": "evt-35000000",
+      "title": "专家：歼-35性能大大超过美国F-35",
       "category": "society",
       "hotScore": 0.8075,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.8123,
+      "crossSource": 1,
+      "totalScore": 0.923,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 2,
-          "hot": 42364325,
-          "url": "https://www.toutiao.com/trending/7715115094266363923/"
+          "hot": 76543176,
+          "url": "https://www.toutiao.com/trending/7713203310610219571/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7715115094266363923/"
+      "url": "https://www.toutiao.com/trending/7713203310610219571/"
     },
     {
-      "id": "evt-vogue000",
-      "title": "VOGUE：员工张某某被停职",
+      "id": "evt-00000000",
+      "title": "南京博物院院长王奇志被免职",
       "category": "society",
-      "hotScore": 0.72,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7773,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=VOGUE%EF%BC%9A%E5%91%98%E5%B7%A5%E5%BC%A0%E6%9F%90%E6%9F%90%E8%A2%AB%E5%81%9C%E8%81%8C&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=VOGUE%EF%BC%9A%E5%91%98%E5%B7%A5%E5%BC%A0%E6%9F%90%E6%9F%90%E8%A2%AB%E5%81%9C%E8%81%8C&sa=fyb_news"
-    },
-    {
-      "id": "evt-58000000",
-      "title": "短袖配银杏 杭州热破58年纪录",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7613,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 5,
-          "hot": 31384263,
-          "url": "https://www.toutiao.com/trending/7714732517894438922/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7714732517894438922/"
-    },
-    {
-      "id": "evt-17000000",
-      "title": "又一批沉睡17年的比特币地址被激活",
-      "category": "society",
-      "hotScore": 0.3825,
+      "hotScore": 0.8075,
       "freshness": 1,
       "crossSource": 1,
-      "totalScore": 0.753,
+      "totalScore": 0.923,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 12,
-          "hot": 15584964,
-          "url": "https://www.toutiao.com/trending/7715539712908624411/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 15,
+          "channel": "thepaper",
+          "rank": 2,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%8F%88%E4%B8%80%E6%89%B9%E6%B2%89%E7%9D%A117%E5%B9%B4%E7%9A%84%E6%AF%94%E7%89%B9%E5%B8%81%E5%9C%B0%E5%9D%80%E8%A2%AB%E6%BF%80%E6%B4%BB&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34633781"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7715539712908624411/"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34633781"
     },
     {
-      "id": "evt-deepseek",
-      "title": "DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？",
-      "category": "society",
-      "hotScore": 0.6,
+      "id": "evt-50000000",
+      "title": "如何看待《复仇者联盟 5》预售首日不到 12 小时票房突破 6000 万，已经拿下 12 月票房冠军？",
+      "category": "entertainment",
+      "hotScore": 0.675,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7293,
+      "crossSource": 1,
+      "totalScore": 0.87,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 5,
+          "rank": 3,
           "hot": 0,
           "url": ""
         }
@@ -146,36 +102,36 @@
       "url": ""
     },
     {
-      "id": "evt-28000000",
-      "title": "陈淑桦退圈28年首露面",
+      "id": "evt-20260000",
+      "title": "2026航展这些首秀有亿点震撼",
       "category": "society",
-      "hotScore": 0.56,
+      "hotScore": 0.765,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7133,
+      "crossSource": 1,
+      "totalScore": 0.906,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E9%99%88%E6%B7%91%E6%A1%A6%E9%80%80%E5%9C%8828%E5%B9%B4%E9%A6%96%E9%9C%B2%E9%9D%A2&sa=fyb_news"
+          "channel": "toutiao",
+          "rank": 3,
+          "hot": 69259130,
+          "url": "https://www.toutiao.com/trending/7715451422493671460/"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E9%99%88%E6%B7%91%E6%A1%A6%E9%80%80%E5%9C%8828%E5%B9%B4%E9%A6%96%E9%9C%B2%E9%9D%A2&sa=fyb_news"
+      "url": "https://www.toutiao.com/trending/7715451422493671460/"
     },
     {
       "id": "evt-vogu0000",
       "title": "马上评｜一句“扶贫中”，Vogue莫欺少年穷",
       "category": "society",
-      "hotScore": 0.5525,
+      "hotScore": 0.765,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7103,
+      "crossSource": 1,
+      "totalScore": 0.906,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 8,
+          "rank": 3,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34631699"
         }
@@ -184,17 +140,55 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34631699"
     },
     {
-      "id": "evt-p2560000",
-      "title": "谷歌突然宣布淘汰 P-256 CA 证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？",
+      "id": "evt-11100000",
+      "title": "“生1个奖励1万 生10个奖励10万”",
       "category": "society",
-      "hotScore": 0.4875,
+      "hotScore": 0.76,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6843,
+      "crossSource": 1,
+      "totalScore": 0.904,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 2,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%94%9F1%E4%B8%AA%E5%A5%96%E5%8A%B11%E4%B8%87+%E7%94%9F10%E4%B8%AA%E5%A5%96%E5%8A%B110%E4%B8%87%E2%80%9D&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%94%9F1%E4%B8%AA%E5%A5%96%E5%8A%B11%E4%B8%87+%E7%94%9F10%E4%B8%AA%E5%A5%96%E5%8A%B110%E4%B8%87%E2%80%9D&sa=fyb_news"
+    },
+    {
+      "id": "evt-4a000000",
+      "title": "最帅保洁大叔入职4A级景区",
+      "category": "society",
+      "hotScore": 0.72,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.888,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E6%9C%80%E5%B8%85%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%A5%E8%81%8C4A%E7%BA%A7%E6%99%AF%E5%8C%BA&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E6%9C%80%E5%B8%85%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%A5%E8%81%8C4A%E7%BA%A7%E6%99%AF%E5%8C%BA&sa=fyb_news"
+    },
+    {
+      "id": "evt-41710000",
+      "title": "比特币跌破 4.1 万美元，71 个沉寂十六七年的地址被激活，合计 3550 枚 BTC，哪些信息值得关注？",
+      "category": "society",
+      "hotScore": 0.7125,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.885,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 8,
+          "rank": 2,
           "hot": 0,
           "url": ""
         }
@@ -206,20 +200,96 @@
       "id": "evt-f1600000",
       "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
       "category": "society",
-      "hotScore": 0.4675,
+      "hotScore": 0.6375,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6763,
+      "crossSource": 1,
+      "totalScore": 0.855,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 10,
+          "rank": 6,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34629890"
         }
       ],
       "summary": "",
       "url": "https://www.thepaper.cn/newsDetail_forward_34629890"
+    },
+    {
+      "id": "evt-12310000",
+      "title": "12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.84,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 5,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-ai000000",
+      "title": "钟南山：我不认为AI能代替医生，脸和声音都被克隆去带货了",
+      "category": "society",
+      "hotScore": 0.595,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.838,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 7,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34633311"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34633311"
+    },
+    {
+      "id": "evt-34000000",
+      "title": "澎湃回声|成都新津34米人行横道绿灯增加至约42秒，但未设置安全岛",
+      "category": "society",
+      "hotScore": 0.5525,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.821,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 8,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34631203"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34631203"
+    },
+    {
+      "id": "evt-10000000",
+      "title": "未来10年孩子要往这些方向培养",
+      "category": "society",
+      "hotScore": 0.51,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.804,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 9,
+          "hot": 38010216,
+          "url": "https://www.toutiao.com/trending/7715394010433225266/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7715394010433225266/"
     }
   ]
 }
