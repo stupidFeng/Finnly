@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:30:53.032Z",
+  "generatedAt": "2026-12-05T00:21:12.387Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,35 +8,54 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "中小学幼儿园全面设置警察护学岗",
+      "title": "言短意长｜提倡“晚十点不作业”，更要熔断心底的分数焦虑",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.8293,
       "sources": [
         {
-          "channel": "toutiao",
+          "channel": "thepaper",
           "rank": 1,
-          "hot": 15198008,
-          "url": "https://www.toutiao.com/trending/7715370296655561267/"
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34624973"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7715370296655561267/"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34624973"
     },
     {
-      "id": "evt-minimaxm",
-      "title": "如何评价 minimax M4 登顶国模 sota，前端能力比肩 opus5.5，算是有力反驳了蒸馏论吗？",
+      "id": "evt-a0000000",
+      "title": "下周A股怎么走",
       "category": "society",
-      "hotScore": 0.75,
+      "hotScore": 0.7225,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7893,
+      "totalScore": 0.7782,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 4,
+          "hot": 9126592,
+          "url": "https://www.toutiao.com/trending/7715405374530126387/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7715405374530126387/"
+    },
+    {
+      "id": "evt-deepseek",
+      "title": "DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？",
+      "category": "society",
+      "hotScore": 0.7125,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7743,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 1,
+          "rank": 2,
           "hot": 0,
           "url": ""
         }
@@ -45,65 +64,84 @@
       "url": ""
     },
     {
-      "id": "evt-ai000000",
-      "title": "AI作弊下的“考试共和国”怪象：高分者被迫自证、失利者陷入虚无",
+      "id": "evt-vogue000",
+      "title": "VOGUE 编辑搭优衣库被网友嘲精致土，时尚编辑为什么也会被嘲土？你觉得这样搭好看吗？",
       "category": "society",
-      "hotScore": 0.68,
-      "freshness": 1,
+      "hotScore": 0.675,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7613,
+      "totalScore": 0.7593,
       "sources": [
         {
-          "channel": "thepaper",
+          "channel": "zhihu",
+          "rank": 3,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-fsd00000",
+      "title": "特斯拉FSD在华售价",
+      "category": "society",
+      "hotScore": 0.64,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7453,
+      "sources": [
+        {
+          "channel": "baidu",
           "rank": 5,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34616933"
+          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%9C%A8%E5%8D%8E%E5%94%AE%E4%BB%B7&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34616933"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%9C%A8%E5%8D%8E%E5%94%AE%E4%BB%B7&sa=fyb_news"
     },
     {
-      "id": "evt-fps00000",
-      "title": "国产抗日 FPS《烽火十四》发布全新实机演示，去掉后退键的设计有意思吗？",
+      "id": "evt-16000000",
+      "title": "《没那么简单》版税16年前就入账6060万",
       "category": "society",
-      "hotScore": 0.5625,
+      "hotScore": 0.6,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7143,
+      "totalScore": 0.7293,
       "sources": [
         {
-          "channel": "zhihu",
+          "channel": "baidu",
           "rank": 6,
           "hot": 0,
-          "url": ""
+          "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-v0000000",
-      "title": "混团世界杯四强对阵：中国vs德国",
-      "category": "society",
-      "hotScore": 0.5525,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7103,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 8,
-          "hot": 7547107,
-          "url": "https://www.toutiao.com/trending/7715230691492643378/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7715230691492643378/"
+      "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news"
     },
     {
       "id": "evt-10000000",
       "title": "未来10年 孩子要往这些方向培养",
+      "category": "society",
+      "hotScore": 0.56,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7133,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 7,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news"
+    },
+    {
+      "id": "evt-20000000",
+      "title": "美股收盘：纳指跌超2% 英伟达跌近8%",
       "category": "society",
       "hotScore": 0.52,
       "freshness": 0.9999,
@@ -114,30 +152,68 @@
           "channel": "baidu",
           "rank": 8,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E7%BA%B3%E6%8C%87%E8%B7%8C%E8%B6%852%25+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%B7%8C%E8%BF%918%25&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E7%BA%B3%E6%8C%87%E8%B7%8C%E8%B6%852%25+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%B7%8C%E8%BF%918%25&sa=fyb_news"
     },
     {
-      "id": "evt-16000000",
-      "title": "《没那么简单》版税16年前就入账6060万",
+      "id": "evt-73000000",
+      "title": "如何看待 7.3 版本前瞻直播中，《原神》项目组宣布未来将推出《提瓦特纪念册》？",
       "category": "society",
-      "hotScore": 0.44,
+      "hotScore": 0.4875,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.6653,
+      "totalScore": 0.6843,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 10,
+          "channel": "zhihu",
+          "rank": 8,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news"
+      "url": ""
+    },
+    {
+      "id": "evt-f1600000",
+      "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+      "category": "society",
+      "hotScore": 0.4675,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6763,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34629890"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34629890"
+    },
+    {
+      "id": "evt-yu7gt000",
+      "title": "如何评价小米 YU7GT 将于 2027 年 1 月 1 日起上调售价至 40.99 万元起？",
+      "category": "society",
+      "hotScore": 0.45,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6693,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 9,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
     }
   ]
 }
