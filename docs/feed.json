@@ -1,11 +1,30 @@
 {
-  "generatedAt": "2026-12-05T00:21:12.387Z",
+  "generatedAt": "2026-12-05T09:56:58.517Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
     "entertainment": "娱乐"
   },
   "feed": [
+    {
+      "id": "evt-26000000",
+      "title": "国务院安委会挂牌督办26死隧道事故",
+      "category": "society",
+      "hotScore": 0.85,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 1,
+          "hot": 46819820,
+          "url": "https://www.toutiao.com/trending/7715698554051759652/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7715698554051759652/"
+    },
     {
       "id": "evt-00000000",
       "title": "言短意长｜提倡“晚十点不作业”，更要熔断心底的分数焦虑",
@@ -26,106 +45,112 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34624973"
     },
     {
-      "id": "evt-a0000000",
-      "title": "下周A股怎么走",
+      "id": "evt-c9880000",
+      "title": "C罗988球",
       "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
+      "hotScore": 0.8075,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7782,
+      "totalScore": 0.8123,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 4,
-          "hot": 9126592,
-          "url": "https://www.toutiao.com/trending/7715405374530126387/"
+          "rank": 2,
+          "hot": 42364325,
+          "url": "https://www.toutiao.com/trending/7715115094266363923/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7715405374530126387/"
+      "url": "https://www.toutiao.com/trending/7715115094266363923/"
+    },
+    {
+      "id": "evt-vogue000",
+      "title": "VOGUE：员工张某某被停职",
+      "category": "society",
+      "hotScore": 0.72,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7773,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=VOGUE%EF%BC%9A%E5%91%98%E5%B7%A5%E5%BC%A0%E6%9F%90%E6%9F%90%E8%A2%AB%E5%81%9C%E8%81%8C&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=VOGUE%EF%BC%9A%E5%91%98%E5%B7%A5%E5%BC%A0%E6%9F%90%E6%9F%90%E8%A2%AB%E5%81%9C%E8%81%8C&sa=fyb_news"
+    },
+    {
+      "id": "evt-58000000",
+      "title": "短袖配银杏 杭州热破58年纪录",
+      "category": "society",
+      "hotScore": 0.68,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 5,
+          "hot": 31384263,
+          "url": "https://www.toutiao.com/trending/7714732517894438922/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7714732517894438922/"
+    },
+    {
+      "id": "evt-17000000",
+      "title": "又一批沉睡17年的比特币地址被激活",
+      "category": "society",
+      "hotScore": 0.3825,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.753,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 12,
+          "hot": 15584964,
+          "url": "https://www.toutiao.com/trending/7715539712908624411/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 15,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%8F%88%E4%B8%80%E6%89%B9%E6%B2%89%E7%9D%A117%E5%B9%B4%E7%9A%84%E6%AF%94%E7%89%B9%E5%B8%81%E5%9C%B0%E5%9D%80%E8%A2%AB%E6%BF%80%E6%B4%BB&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7715539712908624411/"
     },
     {
       "id": "evt-deepseek",
       "title": "DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？",
       "category": "society",
-      "hotScore": 0.7125,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7743,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 2,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-vogue000",
-      "title": "VOGUE 编辑搭优衣库被网友嘲精致土，时尚编辑为什么也会被嘲土？你觉得这样搭好看吗？",
-      "category": "society",
-      "hotScore": 0.675,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7593,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 3,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-fsd00000",
-      "title": "特斯拉FSD在华售价",
-      "category": "society",
-      "hotScore": 0.64,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7453,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%9C%A8%E5%8D%8E%E5%94%AE%E4%BB%B7&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%9C%A8%E5%8D%8E%E5%94%AE%E4%BB%B7&sa=fyb_news"
-    },
-    {
-      "id": "evt-16000000",
-      "title": "《没那么简单》版税16年前就入账6060万",
-      "category": "society",
       "hotScore": 0.6,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.7293,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 6,
+          "channel": "zhihu",
+          "rank": 5,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news"
+      "url": ""
     },
     {
-      "id": "evt-10000000",
-      "title": "未来10年 孩子要往这些方向培养",
+      "id": "evt-28000000",
+      "title": "陈淑桦退圈28年首露面",
       "category": "society",
       "hotScore": 0.56,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.7133,
       "sources": [
@@ -133,37 +158,37 @@
           "channel": "baidu",
           "rank": 7,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E9%99%88%E6%B7%91%E6%A1%A6%E9%80%80%E5%9C%8828%E5%B9%B4%E9%A6%96%E9%9C%B2%E9%9D%A2&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%99%88%E6%B7%91%E6%A1%A6%E9%80%80%E5%9C%8828%E5%B9%B4%E9%A6%96%E9%9C%B2%E9%9D%A2&sa=fyb_news"
     },
     {
-      "id": "evt-20000000",
-      "title": "美股收盘：纳指跌超2% 英伟达跌近8%",
+      "id": "evt-vogu0000",
+      "title": "马上评｜一句“扶贫中”，Vogue莫欺少年穷",
       "category": "society",
-      "hotScore": 0.52,
-      "freshness": 0.9999,
+      "hotScore": 0.5525,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6973,
+      "totalScore": 0.7103,
       "sources": [
         {
-          "channel": "baidu",
+          "channel": "thepaper",
           "rank": 8,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E7%BA%B3%E6%8C%87%E8%B7%8C%E8%B6%852%25+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%B7%8C%E8%BF%918%25&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34631699"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E7%BA%B3%E6%8C%87%E8%B7%8C%E8%B6%852%25+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%B7%8C%E8%BF%918%25&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34631699"
     },
     {
-      "id": "evt-73000000",
-      "title": "如何看待 7.3 版本前瞻直播中，《原神》项目组宣布未来将推出《提瓦特纪念册》？",
+      "id": "evt-p2560000",
+      "title": "谷歌突然宣布淘汰 P-256 CA 证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？",
       "category": "society",
       "hotScore": 0.4875,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.6843,
       "sources": [
@@ -195,25 +220,6 @@
       ],
       "summary": "",
       "url": "https://www.thepaper.cn/newsDetail_forward_34629890"
-    },
-    {
-      "id": "evt-yu7gt000",
-      "title": "如何评价小米 YU7GT 将于 2027 年 1 月 1 日起上调售价至 40.99 万元起？",
-      "category": "society",
-      "hotScore": 0.45,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.6693,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 9,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
     }
   ]
 }
