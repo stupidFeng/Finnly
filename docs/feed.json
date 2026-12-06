@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:34:56.905Z",
+  "generatedAt": "2026-12-06T01:19:53.975Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,23 +7,48 @@
   },
   "feed": [
     {
-      "id": "evt-26000000",
-      "title": "国务院安委会挂牌督办26死隧道事故",
+      "id": "evt-00000000",
+      "title": "吴宜泽首登斯诺克世界第一",
+      "category": "society",
+      "hotScore": 0.8075,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.923,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 2,
+          "hot": 78709857,
+          "url": "https://www.toutiao.com/trending/7715966990053019172/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%AE%9C%E6%B3%BD%E9%A6%96%E7%99%BB%E6%96%AF%E8%AF%BA%E5%85%8B%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7715966990053019172/"
+    },
+    {
+      "id": "evt-cc000000",
+      "title": "宝来与CC为何倒在同一个月",
       "category": "society",
       "hotScore": 0.85,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.94,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 84593292,
-          "url": "https://www.toutiao.com/trending/7715698554051759652/"
+          "hot": 86987845,
+          "url": "https://www.toutiao.com/trending/7715839861382450729/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7715698554051759652/"
+      "url": "https://www.toutiao.com/trending/7715839861382450729/"
     },
     {
       "id": "evt-vogue000",
@@ -31,8 +56,8 @@
       "category": "society",
       "hotScore": 0.85,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.94,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "thepaper",
@@ -45,55 +70,55 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34633942"
     },
     {
-      "id": "evt-35000000",
-      "title": "专家：歼-35性能大大超过美国F-35",
+      "id": "evt-20260000",
+      "title": "2026航展这些首秀有亿点震撼",
       "category": "society",
-      "hotScore": 0.8075,
+      "hotScore": 0.765,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.923,
+      "crossSource": 0.6309,
+      "totalScore": 0.7953,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 2,
-          "hot": 76543176,
-          "url": "https://www.toutiao.com/trending/7713203310610219571/"
+          "rank": 3,
+          "hot": 71219624,
+          "url": "https://www.toutiao.com/trending/7715451422493671460/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7713203310610219571/"
+      "url": "https://www.toutiao.com/trending/7715451422493671460/"
     },
     {
-      "id": "evt-00000000",
-      "title": "南京博物院院长王奇志被免职",
+      "id": "evt-11000000",
+      "title": "1年吃掉1套房的药现在每月只要100多",
       "category": "society",
-      "hotScore": 0.8075,
+      "hotScore": 0.76,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.923,
+      "crossSource": 0.6309,
+      "totalScore": 0.7933,
       "sources": [
         {
-          "channel": "thepaper",
+          "channel": "baidu",
           "rank": 2,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34633781"
+          "url": "https://m.baidu.com/s?word=1%E5%B9%B4%E5%90%83%E6%8E%891%E5%A5%97%E6%88%BF%E7%9A%84%E8%8D%AF%E7%8E%B0%E5%9C%A8%E6%AF%8F%E6%9C%88%E5%8F%AA%E8%A6%81100%E5%A4%9A&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34633781"
+      "url": "https://m.baidu.com/s?word=1%E5%B9%B4%E5%90%83%E6%8E%891%E5%A5%97%E6%88%BF%E7%9A%84%E8%8D%AF%E7%8E%B0%E5%9C%A8%E6%AF%8F%E6%9C%88%E5%8F%AA%E8%A6%81100%E5%A4%9A&sa=fyb_news"
     },
     {
-      "id": "evt-50000000",
-      "title": "如何看待《复仇者联盟 5》预售首日不到 12 小时票房突破 6000 万，已经拿下 12 月票房冠军？",
-      "category": "entertainment",
-      "hotScore": 0.675,
+      "id": "evt-12310000",
+      "title": "12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？",
+      "category": "society",
+      "hotScore": 0.7125,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.87,
+      "crossSource": 0.6309,
+      "totalScore": 0.7743,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 3,
+          "rank": 2,
           "hot": 0,
           "url": ""
         }
@@ -102,36 +127,17 @@
       "url": ""
     },
     {
-      "id": "evt-20260000",
-      "title": "2026航展这些首秀有亿点震撼",
-      "category": "society",
-      "hotScore": 0.765,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.906,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 3,
-          "hot": 69259130,
-          "url": "https://www.toutiao.com/trending/7715451422493671460/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7715451422493671460/"
-    },
-    {
       "id": "evt-vogu0000",
       "title": "马上评｜一句“扶贫中”，Vogue莫欺少年穷",
       "category": "society",
-      "hotScore": 0.765,
+      "hotScore": 0.68,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.906,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 3,
+          "rank": 5,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34631699"
         }
@@ -140,112 +146,74 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34631699"
     },
     {
-      "id": "evt-11100000",
-      "title": "“生1个奖励1万 生10个奖励10万”",
-      "category": "society",
-      "hotScore": 0.76,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.904,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%94%9F1%E4%B8%AA%E5%A5%96%E5%8A%B11%E4%B8%87+%E7%94%9F10%E4%B8%AA%E5%A5%96%E5%8A%B110%E4%B8%87%E2%80%9D&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%94%9F1%E4%B8%AA%E5%A5%96%E5%8A%B11%E4%B8%87+%E7%94%9F10%E4%B8%AA%E5%A5%96%E5%8A%B110%E4%B8%87%E2%80%9D&sa=fyb_news"
-    },
-    {
-      "id": "evt-4a000000",
-      "title": "最帅保洁大叔入职4A级景区",
-      "category": "society",
-      "hotScore": 0.72,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.888,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%9C%80%E5%B8%85%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%A5%E8%81%8C4A%E7%BA%A7%E6%99%AF%E5%8C%BA&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%9C%80%E5%B8%85%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%A5%E8%81%8C4A%E7%BA%A7%E6%99%AF%E5%8C%BA&sa=fyb_news"
-    },
-    {
-      "id": "evt-41710000",
-      "title": "比特币跌破 4.1 万美元，71 个沉寂十六七年的地址被激活，合计 3550 枚 BTC，哪些信息值得关注？",
-      "category": "society",
-      "hotScore": 0.7125,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.885,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 2,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-f1600000",
-      "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+      "id": "evt-30000000",
+      "title": "江苏最高温近30℃",
       "category": "society",
       "hotScore": 0.6375,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.855,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
       "sources": [
         {
-          "channel": "thepaper",
+          "channel": "toutiao",
           "rank": 6,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34629890"
+          "hot": 52760795,
+          "url": "https://www.toutiao.com/trending/7715356914036949042/"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34629890"
+      "url": "https://www.toutiao.com/trending/7715356914036949042/"
     },
     {
-      "id": "evt-12310000",
-      "title": "12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？",
+      "id": "evt-90000000",
+      "title": "娃哈哈 9 年内参保人数骤降 99%，全国至少 6 家工厂暂停生产，娃哈哈衰落的根本原因是什么？",
       "category": "society",
-      "hotScore": 0.6,
+      "hotScore": 0.6375,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.84,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 5,
+          "rank": 4,
           "hot": 0,
           "url": ""
         }
       ],
       "summary": "",
       "url": ""
+    },
+    {
+      "id": "evt-20000000",
+      "title": "隧道大巴乘客：2次爆炸后烟跑了进来",
+      "category": "society",
+      "hotScore": 0.56,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7133,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 7,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E9%9A%A7%E9%81%93%E5%A4%A7%E5%B7%B4%E4%B9%98%E5%AE%A2%EF%BC%9A2%E6%AC%A1%E7%88%86%E7%82%B8%E5%90%8E%E7%83%9F%E8%B7%91%E4%BA%86%E8%BF%9B%E6%9D%A5&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E9%9A%A7%E9%81%93%E5%A4%A7%E5%B7%B4%E4%B9%98%E5%AE%A2%EF%BC%9A2%E6%AC%A1%E7%88%86%E7%82%B8%E5%90%8E%E7%83%9F%E8%B7%91%E4%BA%86%E8%BF%9B%E6%9D%A5&sa=fyb_news"
     },
     {
       "id": "evt-ai000000",
       "title": "钟南山：我不认为AI能代替医生，脸和声音都被克隆去带货了",
       "category": "society",
-      "hotScore": 0.595,
+      "hotScore": 0.5525,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.838,
+      "crossSource": 0.6309,
+      "totalScore": 0.7103,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 7,
+          "rank": 8,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34633311"
         }
@@ -254,42 +222,61 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34633311"
     },
     {
+      "id": "evt-22165000",
+      "title": "22 岁女孩花 16.5 万做未备案磁波刀治抑郁离世，这类医疗乱象该如何监管？",
+      "category": "society",
+      "hotScore": 0.4875,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6843,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 8,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-50012000",
+      "title": "南方近500站打破12月高温纪录",
+      "category": "society",
+      "hotScore": 0.4675,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6763,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 10,
+          "hot": 35366618,
+          "url": "https://www.toutiao.com/trending/7715845651807866387/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7715845651807866387/"
+    },
+    {
       "id": "evt-34000000",
       "title": "澎湃回声|成都新津34米人行横道绿灯增加至约42秒，但未设置安全岛",
       "category": "society",
-      "hotScore": 0.5525,
+      "hotScore": 0.425,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.821,
+      "crossSource": 0.6309,
+      "totalScore": 0.6593,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 8,
+          "rank": 11,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34631203"
         }
       ],
       "summary": "",
       "url": "https://www.thepaper.cn/newsDetail_forward_34631203"
-    },
-    {
-      "id": "evt-10000000",
-      "title": "未来10年孩子要往这些方向培养",
-      "category": "society",
-      "hotScore": 0.51,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.804,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 9,
-          "hot": 38010216,
-          "url": "https://www.toutiao.com/trending/7715394010433225266/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7715394010433225266/"
     }
   ]
 }
