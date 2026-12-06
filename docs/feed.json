@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:19:53.975Z",
+  "generatedAt": "2026-12-06T09:38:47.998Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,33 +7,8 @@
   },
   "feed": [
     {
-      "id": "evt-00000000",
-      "title": "吴宜泽首登斯诺克世界第一",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.923,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 2,
-          "hot": 78709857,
-          "url": "https://www.toutiao.com/trending/7715966990053019172/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%AE%9C%E6%B3%BD%E9%A6%96%E7%99%BB%E6%96%AF%E8%AF%BA%E5%85%8B%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7715966990053019172/"
-    },
-    {
-      "id": "evt-cc000000",
-      "title": "宝来与CC为何倒在同一个月",
+      "id": "evt-22000000",
+      "title": "男子毕业22年后偶遇老师被喊出名字",
       "category": "society",
       "hotScore": 0.85,
       "freshness": 1,
@@ -43,16 +18,16 @@
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 86987845,
-          "url": "https://www.toutiao.com/trending/7715839861382450729/"
+          "hot": 59131891,
+          "url": "https://www.toutiao.com/trending/7716052757853356570/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7715839861382450729/"
+      "url": "https://www.toutiao.com/trending/7716052757853356570/"
     },
     {
-      "id": "evt-vogue000",
-      "title": "VOGUE回应求职大学生被挂：员工张某某被停职",
+      "id": "evt-00000000",
+      "title": "沈海高速福鼎段吉坑隧道起火现场示意图",
       "category": "society",
       "hotScore": 0.85,
       "freshness": 1,
@@ -63,72 +38,34 @@
           "channel": "thepaper",
           "rank": 1,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34633942"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34635856"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34633942"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34635856"
     },
     {
-      "id": "evt-20260000",
-      "title": "2026航展这些首秀有亿点震撼",
+      "id": "evt-18300000",
+      "title": "万吨大驱183舰命名为珠海舰",
       "category": "society",
-      "hotScore": 0.765,
+      "hotScore": 0.68,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7953,
+      "totalScore": 0.7613,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 3,
-          "hot": 71219624,
-          "url": "https://www.toutiao.com/trending/7715451422493671460/"
+          "rank": 5,
+          "hot": 39637291,
+          "url": "https://www.toutiao.com/trending/7715981530333560875/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7715451422493671460/"
+      "url": "https://www.toutiao.com/trending/7715981530333560875/"
     },
     {
-      "id": "evt-11000000",
-      "title": "1年吃掉1套房的药现在每月只要100多",
-      "category": "society",
-      "hotScore": 0.76,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7933,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=1%E5%B9%B4%E5%90%83%E6%8E%891%E5%A5%97%E6%88%BF%E7%9A%84%E8%8D%AF%E7%8E%B0%E5%9C%A8%E6%AF%8F%E6%9C%88%E5%8F%AA%E8%A6%81100%E5%A4%9A&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=1%E5%B9%B4%E5%90%83%E6%8E%891%E5%A5%97%E6%88%BF%E7%9A%84%E8%8D%AF%E7%8E%B0%E5%9C%A8%E6%AF%8F%E6%9C%88%E5%8F%AA%E8%A6%81100%E5%A4%9A&sa=fyb_news"
-    },
-    {
-      "id": "evt-12310000",
-      "title": "12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？",
-      "category": "society",
-      "hotScore": 0.7125,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7743,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 2,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-vogu0000",
-      "title": "马上评｜一句“扶贫中”，Vogue莫欺少年穷",
+      "id": "evt-30000000",
+      "title": "动画｜3分钟回看沈海高速福鼎段吉坑隧道事故",
       "category": "society",
       "hotScore": 0.68,
       "freshness": 1,
@@ -139,34 +76,34 @@
           "channel": "thepaper",
           "rank": 5,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34631699"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34635077"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34631699"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34635077"
     },
     {
-      "id": "evt-30000000",
-      "title": "江苏最高温近30℃",
+      "id": "evt-14000000",
+      "title": "美枪击案凶手被枪决 14名射手齐射",
       "category": "society",
-      "hotScore": 0.6375,
+      "hotScore": 0.64,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7443,
+      "totalScore": 0.7453,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 6,
-          "hot": 52760795,
-          "url": "https://www.toutiao.com/trending/7715356914036949042/"
+          "channel": "baidu",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E7%BE%8E%E6%9E%AA%E5%87%BB%E6%A1%88%E5%87%B6%E6%89%8B%E8%A2%AB%E6%9E%AA%E5%86%B3+14%E5%90%8D%E5%B0%84%E6%89%8B%E9%BD%90%E5%B0%84&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7715356914036949042/"
+      "url": "https://m.baidu.com/s?word=%E7%BE%8E%E6%9E%AA%E5%87%BB%E6%A1%88%E5%87%B6%E6%89%8B%E8%A2%AB%E6%9E%AA%E5%86%B3+14%E5%90%8D%E5%B0%84%E6%89%8B%E9%BD%90%E5%B0%84&sa=fyb_news"
     },
     {
-      "id": "evt-90000000",
-      "title": "娃哈哈 9 年内参保人数骤降 99%，全国至少 6 家工厂暂停生产，娃哈哈衰落的根本原因是什么？",
+      "id": "evt-cli12000",
+      "title": "怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？",
       "category": "society",
       "hotScore": 0.6375,
       "freshness": 1,
@@ -184,27 +121,27 @@
       "url": ""
     },
     {
-      "id": "evt-20000000",
-      "title": "隧道大巴乘客：2次爆炸后烟跑了进来",
+      "id": "evt-u2000000",
+      "title": "安东尼奥·普切出任中国U-21国家男足主教练",
       "category": "society",
-      "hotScore": 0.56,
+      "hotScore": 0.6375,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7133,
+      "totalScore": 0.7443,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 7,
+          "channel": "thepaper",
+          "rank": 6,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E9%9A%A7%E9%81%93%E5%A4%A7%E5%B7%B4%E4%B9%98%E5%AE%A2%EF%BC%9A2%E6%AC%A1%E7%88%86%E7%82%B8%E5%90%8E%E7%83%9F%E8%B7%91%E4%BA%86%E8%BF%9B%E6%9D%A5&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34638803"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E9%9A%A7%E9%81%93%E5%A4%A7%E5%B7%B4%E4%B9%98%E5%AE%A2%EF%BC%9A2%E6%AC%A1%E7%88%86%E7%82%B8%E5%90%8E%E7%83%9F%E8%B7%91%E4%BA%86%E8%BF%9B%E6%9D%A5&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34638803"
     },
     {
-      "id": "evt-ai000000",
-      "title": "钟南山：我不认为AI能代替医生，脸和声音都被克隆去带货了",
+      "id": "evt-12000000",
+      "title": "12月的江苏多地热到破纪录接近30℃，省气象台回应",
       "category": "society",
       "hotScore": 0.5525,
       "freshness": 1,
@@ -215,15 +152,15 @@
           "channel": "thepaper",
           "rank": 8,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34633311"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34634198"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34633311"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34634198"
     },
     {
-      "id": "evt-22165000",
-      "title": "22 岁女孩花 16.5 万做未备案磁波刀治抑郁离世，这类医疗乱象该如何监管？",
+      "id": "evt-blg00000",
+      "title": "BLG 离队视频被指区别对待，对此你怎么看？",
       "category": "society",
       "hotScore": 0.4875,
       "freshness": 1,
@@ -241,42 +178,23 @@
       "url": ""
     },
     {
-      "id": "evt-50012000",
-      "title": "南方近500站打破12月高温纪录",
+      "id": "evt-vogue000",
+      "title": "刘冲带着 VOGUE 时尚编辑精心搭配的优衣库系列，为什么会被说土？",
       "category": "society",
-      "hotScore": 0.4675,
+      "hotScore": 0.45,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6763,
+      "totalScore": 0.6693,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 10,
-          "hot": 35366618,
-          "url": "https://www.toutiao.com/trending/7715845651807866387/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7715845651807866387/"
-    },
-    {
-      "id": "evt-34000000",
-      "title": "澎湃回声|成都新津34米人行横道绿灯增加至约42秒，但未设置安全岛",
-      "category": "society",
-      "hotScore": 0.425,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6593,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 11,
+          "channel": "zhihu",
+          "rank": 9,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34631203"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34631203"
+      "url": ""
     }
   ]
 }
