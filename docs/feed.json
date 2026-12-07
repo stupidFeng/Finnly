@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:35:35.750Z",
+  "generatedAt": "2026-12-07T10:43:19.035Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,51 +8,32 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "今日大雪",
+      "title": "张国清兼任上海市委书记",
       "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 1,
+      "hotScore": 0.85,
+      "freshness": 0.9999,
       "crossSource": 1,
-      "totalScore": 0.889,
+      "totalScore": 0.94,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 4,
-          "hot": 24788225,
-          "url": "https://www.toutiao.com/trending/7715415030636150827/"
+          "rank": 1,
+          "hot": 33554694,
+          "url": "https://www.toutiao.com/trending/7716500792404082731/"
         },
         {
           "channel": "baidu",
-          "rank": 16,
+          "rank": 2,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%BB%8A%E6%97%A5%E5%A4%A7%E9%9B%AA&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E5%BC%A0%E5%9B%BD%E6%B8%85%E5%85%BC%E4%BB%BB%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7715415030636150827/"
+      "url": "https://www.toutiao.com/trending/7716500792404082731/"
     },
     {
-      "id": "evt-27000000",
-      "title": "深圳出生 27 天女婴肠梗阻夭折，候诊时两次求插队未果，婴儿肠梗阻病情发展有多快？这起悲剧留下哪些教训？",
-      "category": "society",
-      "hotScore": 0.75,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7893,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 1,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-32000000",
-      "title": "唐国强时隔32年再演诸葛亮",
+      "id": "evt-c9190000",
+      "title": "C919大飞机签下多个订单",
       "category": "society",
       "hotScore": 0.72,
       "freshness": 1,
@@ -63,43 +44,24 @@
           "channel": "baidu",
           "rank": 3,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%94%90%E5%9B%BD%E5%BC%BA%E6%97%B6%E9%9A%9432%E5%B9%B4%E5%86%8D%E6%BC%94%E8%AF%B8%E8%91%9B%E4%BA%AE&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=C919%E5%A4%A7%E9%A3%9E%E6%9C%BA%E7%AD%BE%E4%B8%8B%E5%A4%9A%E4%B8%AA%E8%AE%A2%E5%8D%95&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%94%90%E5%9B%BD%E5%BC%BA%E6%97%B6%E9%9A%9432%E5%B9%B4%E5%86%8D%E6%BC%94%E8%AF%B8%E8%91%9B%E4%BA%AE&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=C919%E5%A4%A7%E9%A3%9E%E6%9C%BA%E7%AD%BE%E4%B8%8B%E5%A4%9A%E4%B8%AA%E8%AE%A2%E5%8D%95&sa=fyb_news"
     },
     {
-      "id": "evt-26000000",
-      "title": "吉坑隧道事故致26死，涉事客运公司成立一年半已被罚29次",
+      "id": "evt-iphone00",
+      "title": "数码博主爆料 iPhone18 全球首发 9G 内存，苹果推出 9G 这种特殊内存规格有哪些考量？",
       "category": "society",
-      "hotScore": 0.68,
-      "freshness": 1,
+      "hotScore": 0.6,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7613,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34639300"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34639300"
-    },
-    {
-      "id": "evt-20000000",
-      "title": "巩俐 20 年前曾称电视剧制作比较粗糙，如今却官宣主演个人首部剧集，是什么促使她改变选择？",
-      "category": "entertainment",
-      "hotScore": 0.675,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7593,
+      "totalScore": 0.7293,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 3,
+          "rank": 5,
           "hot": 0,
           "url": ""
         }
@@ -108,68 +70,106 @@
       "url": ""
     },
     {
-      "id": "evt-u2000000",
-      "title": "安东尼奥·普切出任中国U-21国家男足主教练",
+      "id": "evt-23000000",
+      "title": "美股进入「23 小时交易」时代，与 A 股将重合 3.5 小时，对投资者来说意味着什么？",
       "category": "society",
-      "hotScore": 0.595,
-      "freshness": 1,
+      "hotScore": 0.5625,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7273,
+      "totalScore": 0.7143,
       "sources": [
         {
-          "channel": "thepaper",
-          "rank": 7,
+          "channel": "zhihu",
+          "rank": 6,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34638803"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34638803"
+      "url": ""
     },
     {
-      "id": "evt-23000000",
-      "title": "美股23小时交易制度意味什么",
-      "category": "society",
-      "hotScore": 0.5525,
-      "freshness": 1,
+      "id": "evt-20260000",
+      "title": "2026中国经济新数据",
+      "category": "economy",
+      "hotScore": 0.765,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7103,
+      "totalScore": 0.7952,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 8,
-          "hot": 16616044,
-          "url": "https://www.toutiao.com/trending/7716103043648851519/"
+          "rank": 3,
+          "hot": 27472259,
+          "url": "https://www.toutiao.com/trending/7716174952889581631/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7716103043648851519/"
+      "url": "https://www.toutiao.com/trending/7716174952889581631/"
     },
     {
-      "id": "evt-46100000",
-      "title": "461个气象站破同期纪录，12月穿短袖有多罕见",
+      "id": "evt-98000000",
+      "title": "摄影发烧友扛9.8万镜头追拍战机",
       "category": "society",
-      "hotScore": 0.5525,
+      "hotScore": 0.56,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7103,
+      "totalScore": 0.7133,
       "sources": [
         {
-          "channel": "thepaper",
-          "rank": 8,
+          "channel": "baidu",
+          "rank": 7,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34511489"
+          "url": "https://m.baidu.com/s?word=%E6%91%84%E5%BD%B1%E5%8F%91%E7%83%A7%E5%8F%8B%E6%89%9B9.8%E4%B8%87%E9%95%9C%E5%A4%B4%E8%BF%BD%E6%8B%8D%E6%88%98%E6%9C%BA&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34511489"
+      "url": "https://m.baidu.com/s?word=%E6%91%84%E5%BD%B1%E5%8F%91%E7%83%A7%E5%8F%8B%E6%89%9B9.8%E4%B8%87%E9%95%9C%E5%A4%B4%E8%BF%BD%E6%8B%8D%E6%88%98%E6%9C%BA&sa=fyb_news"
     },
     {
-      "id": "evt-2026f100",
-      "title": "2026 赛季 F1 阿布扎比大奖赛，维斯塔潘夺冠，红牛艰难夺得车队季军，如何评价本场比赛？",
+      "id": "evt-vibecoding",
+      "title": "靠 Vibe Coding 完成整个项目，却看不懂大部分代码，这样的路能走多远？",
+      "category": "society",
+      "hotScore": 0.525,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6993,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 7,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-35000000",
+      "title": "于东来发文自剖：35岁前心眼小爱计较",
+      "category": "society",
+      "hotScore": 0.4675,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6762,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 10,
+          "hot": 13642320,
+          "url": "https://www.toutiao.com/trending/7716466691422110218/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7716466691422110218/"
+    },
+    {
+      "id": "evt-48400000",
+      "title": "莫斯科再遭 484 架无人机大规模袭击，其中大部分在远距离被摧毁，将对战争局势造成哪些影响？",
       "category": "society",
       "hotScore": 0.45,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.6693,
       "sources": [
