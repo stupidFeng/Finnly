@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:22:58.982Z",
+  "generatedAt": "2026-12-07T01:35:35.750Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,102 +8,51 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "纽约市长回应华人厨师被殴身亡",
+      "title": "今日大雪",
       "category": "society",
-      "hotScore": 0.85,
+      "hotScore": 0.7225,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.8293,
+      "crossSource": 1,
+      "totalScore": 0.889,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 1,
-          "hot": 38330252,
-          "url": "https://www.toutiao.com/trending/7715729393872502793/"
+          "rank": 4,
+          "hot": 24788225,
+          "url": "https://www.toutiao.com/trending/7715415030636150827/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 16,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%BB%8A%E6%97%A5%E5%A4%A7%E9%9B%AA&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7715729393872502793/"
+      "url": "https://www.toutiao.com/trending/7715415030636150827/"
     },
     {
-      "id": "evt-30000000",
-      "title": "动画｜3分钟回看沈海高速福鼎段吉坑隧道事故",
+      "id": "evt-27000000",
+      "title": "深圳出生 27 天女婴肠梗阻夭折，候诊时两次求插队未果，婴儿肠梗阻病情发展有多快？这起悲剧留下哪些教训？",
       "category": "society",
-      "hotScore": 0.85,
+      "hotScore": 0.75,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.8293,
+      "totalScore": 0.7893,
       "sources": [
         {
-          "channel": "thepaper",
+          "channel": "zhihu",
           "rank": 1,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34635077"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34635077"
+      "url": ""
     },
     {
       "id": "evt-32000000",
       "title": "唐国强时隔32年再演诸葛亮",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.8123,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 2,
-          "hot": 34682646,
-          "url": "https://www.toutiao.com/trending/7714807573585576457/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7714807573585576457/"
-    },
-    {
-      "id": "evt-81000000",
-      "title": "四连冠！国乒8比1力克日本",
-      "category": "society",
-      "hotScore": 0.76,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7933,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%9B%9B%E8%BF%9E%E5%86%A0%EF%BC%81%E5%9B%BD%E4%B9%928%E6%AF%941%E5%8A%9B%E5%85%8B%E6%97%A5%E6%9C%AC&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%9B%9B%E8%BF%9E%E5%86%A0%EF%BC%81%E5%9B%BD%E4%B9%928%E6%AF%941%E5%8A%9B%E5%85%8B%E6%97%A5%E6%9C%AC&sa=fyb_news"
-    },
-    {
-      "id": "evt-u2000000",
-      "title": "安东尼奥·普切出任中国U-21国家男足主教练",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7783,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 4,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34638803"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34638803"
-    },
-    {
-      "id": "evt-1231c000",
-      "title": "杭州12月气温31°C 西湖边上演乱穿衣",
       "category": "society",
       "hotScore": 0.72,
       "freshness": 1,
@@ -114,62 +63,24 @@
           "channel": "baidu",
           "rank": 3,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E12%E6%9C%88%E6%B0%94%E6%B8%A931%C2%B0C+%E8%A5%BF%E6%B9%96%E8%BE%B9%E4%B8%8A%E6%BC%94%E4%B9%B1%E7%A9%BF%E8%A1%A3&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E5%94%90%E5%9B%BD%E5%BC%BA%E6%97%B6%E9%9A%9432%E5%B9%B4%E5%86%8D%E6%BC%94%E8%AF%B8%E8%91%9B%E4%BA%AE&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E12%E6%9C%88%E6%B0%94%E6%B8%A931%C2%B0C+%E8%A5%BF%E6%B9%96%E8%BE%B9%E4%B8%8A%E6%BC%94%E4%B9%B1%E7%A9%BF%E8%A1%A3&sa=fyb_news"
-    },
-    {
-      "id": "evt-42000000",
-      "title": "牛弹琴：42岁华人厨师的命震醒无数人",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7443,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 6,
-          "hot": 23248473,
-          "url": "https://www.toutiao.com/trending/7716146762863349289/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7716146762863349289/"
-    },
-    {
-      "id": "evt-deepmin0",
-      "title": "怎么看谷歌 DeepMind 正在用 AI 大规模审核人类数学论文，发现错误并构造反例？",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7443,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 4,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
+      "url": "https://m.baidu.com/s?word=%E5%94%90%E5%9B%BD%E5%BC%BA%E6%97%B6%E9%9A%9432%E5%B9%B4%E5%86%8D%E6%BC%94%E8%AF%B8%E8%91%9B%E4%BA%AE&sa=fyb_news"
     },
     {
       "id": "evt-26000000",
       "title": "吉坑隧道事故致26死，涉事客运公司成立一年半已被罚29次",
       "category": "society",
-      "hotScore": 0.6375,
+      "hotScore": 0.68,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7443,
+      "totalScore": 0.7613,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 6,
+          "rank": 5,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34639300"
         }
@@ -178,27 +89,84 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34639300"
     },
     {
-      "id": "evt-14000000",
-      "title": "1岁4个月娃乘车偶遇满车人民子弟兵",
-      "category": "society",
-      "hotScore": 0.52,
+      "id": "evt-20000000",
+      "title": "巩俐 20 年前曾称电视剧制作比较粗糙，如今却官宣主演个人首部剧集，是什么促使她改变选择？",
+      "category": "entertainment",
+      "hotScore": 0.675,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6973,
+      "totalScore": 0.7593,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 8,
+          "channel": "zhihu",
+          "rank": 3,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=1%E5%B2%814%E4%B8%AA%E6%9C%88%E5%A8%83%E4%B9%98%E8%BD%A6%E5%81%B6%E9%81%87%E6%BB%A1%E8%BD%A6%E4%BA%BA%E6%B0%91%E5%AD%90%E5%BC%9F%E5%85%B5&sa=fyb_news"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=1%E5%B2%814%E4%B8%AA%E6%9C%88%E5%A8%83%E4%B9%98%E8%BD%A6%E5%81%B6%E9%81%87%E6%BB%A1%E8%BD%A6%E4%BA%BA%E6%B0%91%E5%AD%90%E5%BC%9F%E5%85%B5&sa=fyb_news"
+      "url": ""
     },
     {
-      "id": "evt-cli12000",
-      "title": "怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？",
+      "id": "evt-u2000000",
+      "title": "安东尼奥·普切出任中国U-21国家男足主教练",
+      "category": "society",
+      "hotScore": 0.595,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7273,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 7,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34638803"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34638803"
+    },
+    {
+      "id": "evt-23000000",
+      "title": "美股23小时交易制度意味什么",
+      "category": "society",
+      "hotScore": 0.5525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7103,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 8,
+          "hot": 16616044,
+          "url": "https://www.toutiao.com/trending/7716103043648851519/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7716103043648851519/"
+    },
+    {
+      "id": "evt-46100000",
+      "title": "461个气象站破同期纪录，12月穿短袖有多罕见",
+      "category": "society",
+      "hotScore": 0.5525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7103,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 8,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34511489"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34511489"
+    },
+    {
+      "id": "evt-2026f100",
+      "title": "2026 赛季 F1 阿布扎比大奖赛，维斯塔潘夺冠，红牛艰难夺得车队季军，如何评价本场比赛？",
       "category": "society",
       "hotScore": 0.45,
       "freshness": 1,
