@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:56:59.857Z",
+  "generatedAt": "2026-12-08T12:34:31.877Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,99 +7,49 @@
   },
   "feed": [
     {
-      "id": "evt-00000000",
-      "title": "司机高速路上开智驾睡觉冲进施工区",
+      "id": "evt-20000000",
+      "title": "官方回应学生盛2碗米饭被批违纪",
       "category": "society",
-      "hotScore": 0.72,
+      "hotScore": 0.85,
       "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.888,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 20,
-          "hot": 5315249,
-          "url": "https://www.toutiao.com/trending/7716417664206455334/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%8F%B8%E6%9C%BA%E9%AB%98%E9%80%9F%E8%B7%AF%E4%B8%8A%E5%BC%80%E6%99%BA%E9%A9%BE%E7%9D%A1%E8%A7%89%E5%86%B2%E8%BF%9B%E6%96%BD%E5%B7%A5%E5%8C%BA&sa=fyb_news"
+          "rank": 1,
+          "hot": 42013372,
+          "url": "https://www.toutiao.com/trending/7716842586157400603/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7716417664206455334/"
+      "url": "https://www.toutiao.com/trending/7716842586157400603/"
+    },
+    {
+      "id": "evt-00000000",
+      "title": "上海市召开全市领导干部会议，石泰峰宣布中央决定，张国清讲话",
+      "category": "society",
+      "hotScore": 0.85,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 1,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34647385"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34647385"
     },
     {
       "id": "evt-40000000",
-      "title": "俄中将盯中国武器40分钟",
+      "title": "超4万人请愿更换梁杰财案主审法官",
       "category": "society",
-      "hotScore": 0.4675,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.787,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 10,
-          "hot": 14448346,
-          "url": "https://www.toutiao.com/trending/7716519176030913034/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 16,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%BF%84%E4%B8%AD%E5%B0%86%E7%9B%AF%E4%B8%AD%E5%9B%BD%E6%AD%A6%E5%99%A840%E5%88%86%E9%92%9F&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7716519176030913034/"
-    },
-    {
-      "id": "evt-30000000",
-      "title": "近3000亿元“红包”落地近半",
-      "category": "society",
-      "hotScore": 0.64,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7453,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E8%BF%913000%E4%BA%BF%E5%85%83%E2%80%9C%E7%BA%A2%E5%8C%85%E2%80%9D%E8%90%BD%E5%9C%B0%E8%BF%91%E5%8D%8A&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E8%BF%913000%E4%BA%BF%E5%85%83%E2%80%9C%E7%BA%A2%E5%8C%85%E2%80%9D%E8%90%BD%E5%9C%B0%E8%BF%91%E5%8D%8A&sa=fyb_news"
-    },
-    {
-      "id": "evt-38000000",
-      "title": "3.8万余份孕妇血样被非法走私出境",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7293,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 6,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=3.8%E4%B8%87%E4%BD%99%E4%BB%BD%E5%AD%95%E5%A6%87%E8%A1%80%E6%A0%B7%E8%A2%AB%E9%9D%9E%E6%B3%95%E8%B5%B0%E7%A7%81%E5%87%BA%E5%A2%83&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=3.8%E4%B8%87%E4%BD%99%E4%BB%BD%E5%AD%95%E5%A6%87%E8%A1%80%E6%A0%B7%E8%A2%AB%E9%9D%9E%E6%B3%95%E8%B5%B0%E7%A7%81%E5%87%BA%E5%A2%83&sa=fyb_news"
-    },
-    {
-      "id": "evt-20270000",
-      "title": "中央定调2027年经济 释放重要信号",
-      "category": "economy",
       "hotScore": 0.76,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.7933,
       "sources": [
@@ -107,37 +57,75 @@
           "channel": "baidu",
           "rank": 2,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E+%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E8%B6%854%E4%B8%87%E4%BA%BA%E8%AF%B7%E6%84%BF%E6%9B%B4%E6%8D%A2%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E4%B8%BB%E5%AE%A1%E6%B3%95%E5%AE%98&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E+%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%B6%854%E4%B8%87%E4%BA%BA%E8%AF%B7%E6%84%BF%E6%9B%B4%E6%8D%A2%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E4%B8%BB%E5%AE%A1%E6%B3%95%E5%AE%98&sa=fyb_news"
     },
     {
-      "id": "evt-11000000",
-      "title": "特斯拉市值一夜蒸发1.1万亿元",
-      "category": "economy",
-      "hotScore": 0.52,
+      "id": "evt-key00000",
+      "title": "Key 社发布麻枝准讣告，如何评价他的一生？",
+      "category": "society",
+      "hotScore": 0.675,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6973,
+      "totalScore": 0.7593,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 3,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-20270000",
+      "title": "政治局定调 2027 年经济工作，强调「把实施扩大内需战略和就业优先战略摆在突出位置」，哪些信息值得关注？",
+      "category": "economy",
+      "hotScore": 0.75,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7893,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 1,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-62026000",
+      "title": "6组数据 看懂2026中国经济新态势",
+      "category": "economy",
+      "hotScore": 0.68,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
       "sources": [
         {
           "channel": "baidu",
-          "rank": 8,
+          "rank": 4,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%96%AF%E6%8B%89%E5%B8%82%E5%80%BC%E4%B8%80%E5%A4%9C%E8%92%B8%E5%8F%911.1%E4%B8%87%E4%BA%BF%E5%85%83&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=6%E7%BB%84%E6%95%B0%E6%8D%AE+%E7%9C%8B%E6%87%822026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E6%80%81%E5%8A%BF&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%96%AF%E6%8B%89%E5%B8%82%E5%80%BC%E4%B8%80%E5%A4%9C%E8%92%B8%E5%8F%911.1%E4%B8%87%E4%BA%BF%E5%85%83&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=6%E7%BB%84%E6%95%B0%E6%8D%AE+%E7%9C%8B%E6%87%822026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E6%80%81%E5%8A%BF&sa=fyb_news"
     },
     {
-      "id": "evt-c919c929",
-      "title": "C919 、 C929 等国产大飞机亮相中国航展，中国商飞首日获超 200 架订单，怎样看待这一成绩？",
-      "category": "society",
+      "id": "evt-11000000",
+      "title": "中国前 11 个月贸易顺差达 1.16 万亿美元，进口激增下顺差为何还在扩大？",
+      "category": "economy",
       "hotScore": 0.6,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.7293,
       "sources": [
@@ -152,42 +140,99 @@
       "url": ""
     },
     {
-      "id": "evt-75300000",
-      "title": "75岁硬核奶奶称年轻30岁能飞运-20",
+      "id": "evt-12800000",
+      "title": "“养了128个人”不是霸座的理由",
       "category": "society",
-      "hotScore": 0.56,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7133,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=75%E5%B2%81%E7%A1%AC%E6%A0%B8%E5%A5%B6%E5%A5%B6%E7%A7%B0%E5%B9%B4%E8%BD%BB30%E5%B2%81%E8%83%BD%E9%A3%9E%E8%BF%90-20&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=75%E5%B2%81%E7%A1%AC%E6%A0%B8%E5%A5%B6%E5%A5%B6%E7%A7%B0%E5%B9%B4%E8%BD%BB30%E5%B2%81%E8%83%BD%E9%A3%9E%E8%BF%90-20&sa=fyb_news"
-    },
-    {
-      "id": "evt-35a00000",
-      "title": "歼-35A马赫环太炫了",
-      "category": "society",
-      "hotScore": 0.51,
+      "hotScore": 0.6375,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.6932,
+      "totalScore": 0.7443,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 9,
-          "hot": 15967892,
-          "url": "https://www.toutiao.com/trending/7716430496279825962/"
+          "rank": 6,
+          "hot": 25482398,
+          "url": "https://www.toutiao.com/trending/7716791699921649690/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7716430496279825962/"
+      "url": "https://www.toutiao.com/trending/7716791699921649690/"
+    },
+    {
+      "id": "evt-58600000",
+      "title": "586元实体店买的衣服直播间仅售499元",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=586%E5%85%83%E5%AE%9E%E4%BD%93%E5%BA%97%E4%B9%B0%E7%9A%84%E8%A1%A3%E6%9C%8D%E7%9B%B4%E6%92%AD%E9%97%B4%E4%BB%85%E5%94%AE499%E5%85%83&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=586%E5%85%83%E5%AE%9E%E4%BD%93%E5%BA%97%E4%B9%B0%E7%9A%84%E8%A1%A3%E6%9C%8D%E7%9B%B4%E6%92%AD%E9%97%B4%E4%BB%85%E5%94%AE499%E5%85%83&sa=fyb_news"
+    },
+    {
+      "id": "evt-12000000",
+      "title": "女子列车上霸座自称养128个人",
+      "category": "society",
+      "hotScore": 0.595,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7273,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 7,
+          "hot": 23057427,
+          "url": "https://www.toutiao.com/trending/7716771351583490074/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7716771351583490074/"
+    },
+    {
+      "id": "evt-mh370126",
+      "title": "马航 MH370 于 12 月 6 日重启搜寻，哪些信息值得关注？",
+      "category": "society",
+      "hotScore": 0.4875,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6843,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 8,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-60000000",
+      "title": "南北最大温差已超60度",
+      "category": "society",
+      "hotScore": 0.48,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6813,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 9,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%8D%97%E5%8C%97%E6%9C%80%E5%A4%A7%E6%B8%A9%E5%B7%AE%E5%B7%B2%E8%B6%8560%E5%BA%A6&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%8D%97%E5%8C%97%E6%9C%80%E5%A4%A7%E6%B8%A9%E5%B7%AE%E5%B7%B2%E8%B6%8560%E5%BA%A6&sa=fyb_news"
     }
   ]
 }
