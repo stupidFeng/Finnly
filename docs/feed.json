@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:43:19.035Z",
+  "generatedAt": "2026-12-08T00:56:59.857Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,51 +8,133 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "张国清兼任上海市委书记",
+      "title": "司机高速路上开智驾睡觉冲进施工区",
       "category": "society",
-      "hotScore": 0.85,
+      "hotScore": 0.72,
       "freshness": 0.9999,
       "crossSource": 1,
-      "totalScore": 0.94,
+      "totalScore": 0.888,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 1,
-          "hot": 33554694,
-          "url": "https://www.toutiao.com/trending/7716500792404082731/"
+          "rank": 20,
+          "hot": 5315249,
+          "url": "https://www.toutiao.com/trending/7716417664206455334/"
         },
-        {
-          "channel": "baidu",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%BC%A0%E5%9B%BD%E6%B8%85%E5%85%BC%E4%BB%BB%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7716500792404082731/"
-    },
-    {
-      "id": "evt-c9190000",
-      "title": "C919大飞机签下多个订单",
-      "category": "society",
-      "hotScore": 0.72,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7773,
-      "sources": [
         {
           "channel": "baidu",
           "rank": 3,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=C919%E5%A4%A7%E9%A3%9E%E6%9C%BA%E7%AD%BE%E4%B8%8B%E5%A4%9A%E4%B8%AA%E8%AE%A2%E5%8D%95&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E5%8F%B8%E6%9C%BA%E9%AB%98%E9%80%9F%E8%B7%AF%E4%B8%8A%E5%BC%80%E6%99%BA%E9%A9%BE%E7%9D%A1%E8%A7%89%E5%86%B2%E8%BF%9B%E6%96%BD%E5%B7%A5%E5%8C%BA&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=C919%E5%A4%A7%E9%A3%9E%E6%9C%BA%E7%AD%BE%E4%B8%8B%E5%A4%9A%E4%B8%AA%E8%AE%A2%E5%8D%95&sa=fyb_news"
+      "url": "https://www.toutiao.com/trending/7716417664206455334/"
     },
     {
-      "id": "evt-iphone00",
-      "title": "数码博主爆料 iPhone18 全球首发 9G 内存，苹果推出 9G 这种特殊内存规格有哪些考量？",
+      "id": "evt-40000000",
+      "title": "俄中将盯中国武器40分钟",
+      "category": "society",
+      "hotScore": 0.4675,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.787,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 10,
+          "hot": 14448346,
+          "url": "https://www.toutiao.com/trending/7716519176030913034/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 16,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%BF%84%E4%B8%AD%E5%B0%86%E7%9B%AF%E4%B8%AD%E5%9B%BD%E6%AD%A6%E5%99%A840%E5%88%86%E9%92%9F&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7716519176030913034/"
+    },
+    {
+      "id": "evt-30000000",
+      "title": "近3000亿元“红包”落地近半",
+      "category": "society",
+      "hotScore": 0.64,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7453,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E8%BF%913000%E4%BA%BF%E5%85%83%E2%80%9C%E7%BA%A2%E5%8C%85%E2%80%9D%E8%90%BD%E5%9C%B0%E8%BF%91%E5%8D%8A&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E8%BF%913000%E4%BA%BF%E5%85%83%E2%80%9C%E7%BA%A2%E5%8C%85%E2%80%9D%E8%90%BD%E5%9C%B0%E8%BF%91%E5%8D%8A&sa=fyb_news"
+    },
+    {
+      "id": "evt-38000000",
+      "title": "3.8万余份孕妇血样被非法走私出境",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=3.8%E4%B8%87%E4%BD%99%E4%BB%BD%E5%AD%95%E5%A6%87%E8%A1%80%E6%A0%B7%E8%A2%AB%E9%9D%9E%E6%B3%95%E8%B5%B0%E7%A7%81%E5%87%BA%E5%A2%83&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=3.8%E4%B8%87%E4%BD%99%E4%BB%BD%E5%AD%95%E5%A6%87%E8%A1%80%E6%A0%B7%E8%A2%AB%E9%9D%9E%E6%B3%95%E8%B5%B0%E7%A7%81%E5%87%BA%E5%A2%83&sa=fyb_news"
+    },
+    {
+      "id": "evt-20270000",
+      "title": "中央定调2027年经济 释放重要信号",
+      "category": "economy",
+      "hotScore": 0.76,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7933,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 2,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E+%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E+%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7&sa=fyb_news"
+    },
+    {
+      "id": "evt-11000000",
+      "title": "特斯拉市值一夜蒸发1.1万亿元",
+      "category": "economy",
+      "hotScore": 0.52,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6973,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 8,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%96%AF%E6%8B%89%E5%B8%82%E5%80%BC%E4%B8%80%E5%A4%9C%E8%92%B8%E5%8F%911.1%E4%B8%87%E4%BA%BF%E5%85%83&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%96%AF%E6%8B%89%E5%B8%82%E5%80%BC%E4%B8%80%E5%A4%9C%E8%92%B8%E5%8F%911.1%E4%B8%87%E4%BA%BF%E5%85%83&sa=fyb_news"
+    },
+    {
+      "id": "evt-c919c929",
+      "title": "C919 、 C929 等国产大飞机亮相中国航展，中国商飞首日获超 200 架订单，怎样看待这一成绩？",
       "category": "society",
       "hotScore": 0.6,
       "freshness": 0.9999,
@@ -70,46 +152,8 @@
       "url": ""
     },
     {
-      "id": "evt-23000000",
-      "title": "美股进入「23 小时交易」时代，与 A 股将重合 3.5 小时，对投资者来说意味着什么？",
-      "category": "society",
-      "hotScore": 0.5625,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7143,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 6,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-20260000",
-      "title": "2026中国经济新数据",
-      "category": "economy",
-      "hotScore": 0.765,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7952,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 3,
-          "hot": 27472259,
-          "url": "https://www.toutiao.com/trending/7716174952889581631/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7716174952889581631/"
-    },
-    {
-      "id": "evt-98000000",
-      "title": "摄影发烧友扛9.8万镜头追拍战机",
+      "id": "evt-75300000",
+      "title": "75岁硬核奶奶称年轻30岁能飞运-20",
       "category": "society",
       "hotScore": 0.56,
       "freshness": 1,
@@ -120,68 +164,30 @@
           "channel": "baidu",
           "rank": 7,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%91%84%E5%BD%B1%E5%8F%91%E7%83%A7%E5%8F%8B%E6%89%9B9.8%E4%B8%87%E9%95%9C%E5%A4%B4%E8%BF%BD%E6%8B%8D%E6%88%98%E6%9C%BA&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=75%E5%B2%81%E7%A1%AC%E6%A0%B8%E5%A5%B6%E5%A5%B6%E7%A7%B0%E5%B9%B4%E8%BD%BB30%E5%B2%81%E8%83%BD%E9%A3%9E%E8%BF%90-20&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%91%84%E5%BD%B1%E5%8F%91%E7%83%A7%E5%8F%8B%E6%89%9B9.8%E4%B8%87%E9%95%9C%E5%A4%B4%E8%BF%BD%E6%8B%8D%E6%88%98%E6%9C%BA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=75%E5%B2%81%E7%A1%AC%E6%A0%B8%E5%A5%B6%E5%A5%B6%E7%A7%B0%E5%B9%B4%E8%BD%BB30%E5%B2%81%E8%83%BD%E9%A3%9E%E8%BF%90-20&sa=fyb_news"
     },
     {
-      "id": "evt-vibecoding",
-      "title": "靠 Vibe Coding 完成整个项目，却看不懂大部分代码，这样的路能走多远？",
+      "id": "evt-35a00000",
+      "title": "歼-35A马赫环太炫了",
       "category": "society",
-      "hotScore": 0.525,
+      "hotScore": 0.51,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.6993,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 7,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-35000000",
-      "title": "于东来发文自剖：35岁前心眼小爱计较",
-      "category": "society",
-      "hotScore": 0.4675,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.6762,
+      "totalScore": 0.6932,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 10,
-          "hot": 13642320,
-          "url": "https://www.toutiao.com/trending/7716466691422110218/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7716466691422110218/"
-    },
-    {
-      "id": "evt-48400000",
-      "title": "莫斯科再遭 484 架无人机大规模袭击，其中大部分在远距离被摧毁，将对战争局势造成哪些影响？",
-      "category": "society",
-      "hotScore": 0.45,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.6693,
-      "sources": [
-        {
-          "channel": "zhihu",
           "rank": 9,
-          "hot": 0,
-          "url": ""
+          "hot": 15967892,
+          "url": "https://www.toutiao.com/trending/7716430496279825962/"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://www.toutiao.com/trending/7716430496279825962/"
     }
   ]
 }
