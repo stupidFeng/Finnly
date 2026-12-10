@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:47:29.809Z",
+  "generatedAt": "2026-12-10T21:36:16.130Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,109 +7,71 @@
   },
   "feed": [
     {
-      "id": "evt-10000000",
-      "title": "美众议员主张判梁杰财案17岁嫌犯死刑",
+      "id": "evt-00000000",
+      "title": "中央定调生育政策",
       "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 1,
+      "hotScore": 0.76,
+      "freshness": 0.9999,
       "crossSource": 1,
-      "totalScore": 0.889,
+      "totalScore": 0.904,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 4,
-          "hot": 21599294,
-          "url": "https://www.toutiao.com/trending/7717138235442053130/"
+          "hot": 17234871,
+          "url": "https://www.toutiao.com/trending/7717090915784851510/"
         },
         {
           "channel": "baidu",
-          "rank": 10,
+          "rank": 2,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E7%BE%8E%E4%BC%97%E8%AE%AE%E5%91%98%E4%B8%BB%E5%BC%A0%E5%88%A4%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8817%E5%B2%81%E5%AB%8C%E7%8A%AF%E6%AD%BB%E5%88%91&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7717138235442053130/"
+      "url": "https://www.toutiao.com/trending/7717090915784851510/"
     },
     {
-      "id": "evt-00000000",
-      "title": "遇害中国厨师家属获募款超1000万美元",
+      "id": "evt-87800000",
+      "title": "俄遭大规模袭击8死78伤",
       "category": "society",
-      "hotScore": 0.85,
-      "freshness": 1,
+      "hotScore": 0.8075,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.8293,
+      "totalScore": 0.8122,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 1,
-          "hot": 29155998,
-          "url": "https://www.toutiao.com/trending/7716932891955085375/"
+          "rank": 2,
+          "hot": 21050719,
+          "url": "https://www.toutiao.com/trending/7717581245509206554/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7716932891955085375/"
-    },
-    {
-      "id": "evt-11000000",
-      "title": "前11月外贸数据韧性足亮点多潜力大",
-      "category": "society",
-      "hotScore": 0.765,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7953,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 3,
-          "hot": 23870912,
-          "url": "https://www.toutiao.com/trending/7717078200647843883/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7717078200647843883/"
-    },
-    {
-      "id": "evt-22000000",
-      "title": "涉案金额超22亿，杨有林被执行死刑",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7613,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34660577"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34660577"
+      "url": "https://www.toutiao.com/trending/7717581245509206554/"
     },
     {
       "id": "evt-25000000",
-      "title": "美联储宣布加息 25 个基点，三月内迎来第二次加息，将会对市场带来哪些影响？",
-      "category": "economy",
-      "hotScore": 0.675,
+      "title": "25年来中国“朋友圈”越来越大",
+      "category": "society",
+      "hotScore": 0.765,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7593,
+      "totalScore": 0.7952,
       "sources": [
         {
-          "channel": "zhihu",
+          "channel": "toutiao",
           "rank": 3,
-          "hot": 0,
-          "url": ""
+          "hot": 19047478,
+          "url": "https://www.toutiao.com/trending/7716727613137977382/"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://www.toutiao.com/trending/7716727613137977382/"
     },
     {
-      "id": "evt-40000000",
-      "title": "女子长期吃生牛肉排出4米长绦虫",
+      "id": "evt-60000000",
+      "title": "超60万报名人次竞争国网2万个岗位：一门把“考进国网”标价的机构生意",
       "category": "society",
       "hotScore": 0.6375,
       "freshness": 1,
@@ -117,56 +79,18 @@
       "totalScore": 0.7443,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 6,
-          "hot": 17684007,
-          "url": "https://www.toutiao.com/trending/7717458147291447334/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7717458147291447334/"
-    },
-    {
-      "id": "evt-30600000",
-      "title": "30年老店又提前60天回家过年",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7293,
-      "sources": [
-        {
-          "channel": "baidu",
+          "channel": "thepaper",
           "rank": 6,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=30%E5%B9%B4%E8%80%81%E5%BA%97%E5%8F%88%E6%8F%90%E5%89%8D60%E5%A4%A9%E5%9B%9E%E5%AE%B6%E8%BF%87%E5%B9%B4&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34671013"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=30%E5%B9%B4%E8%80%81%E5%BA%97%E5%8F%88%E6%8F%90%E5%89%8D60%E5%A4%A9%E5%9B%9E%E5%AE%B6%E8%BF%87%E5%B9%B4&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34671013"
     },
     {
-      "id": "evt-3mos0000",
-      "title": "《流浪地球 3》中，为什么 MOSS 选择将人类文明数据存到黑洞上？",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7293,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 5,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-cia00000",
-      "title": "外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界，对此严重关切",
+      "id": "evt-39700000",
+      "title": "39岁华人女性在美身中77刀遇害，非裔嫌犯被捕时携带大菜刀",
       "category": "society",
       "hotScore": 0.595,
       "freshness": 1,
@@ -177,34 +101,34 @@
           "channel": "thepaper",
           "rank": 7,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34660328"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34663583"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34660328"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34663583"
     },
     {
-      "id": "evt-80000000",
-      "title": "“美国队长”在8℃的上海穿短袖",
+      "id": "evt-mimo0000",
+      "title": "如何看待 MiMo 将架构改为 Looped Transformer 并取名为 MiMiMo？",
       "category": "society",
-      "hotScore": 0.56,
-      "freshness": 1,
+      "hotScore": 0.525,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7133,
+      "totalScore": 0.6993,
       "sources": [
         {
-          "channel": "baidu",
+          "channel": "zhihu",
           "rank": 7,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%BE%8E%E5%9B%BD%E9%98%9F%E9%95%BF%E2%80%9D%E5%9C%A88%E2%84%83%E7%9A%84%E4%B8%8A%E6%B5%B7%E7%A9%BF%E7%9F%AD%E8%A2%96&sa=fyb_news"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%BE%8E%E5%9B%BD%E9%98%9F%E9%95%BF%E2%80%9D%E5%9C%A88%E2%84%83%E7%9A%84%E4%B8%8A%E6%B5%B7%E7%A9%BF%E7%9F%AD%E8%A2%96&sa=fyb_news"
+      "url": ""
     },
     {
-      "id": "evt-13000000",
-      "title": "梁杰财案涉案13岁少年家庭曝光：父亲离家不归，母亲酗酒开派对",
+      "id": "evt-ai000000",
+      "title": "马上评｜谷建芬维权：AI翻唱走红，不能伤害作曲家",
       "category": "society",
       "hotScore": 0.51,
       "freshness": 1,
@@ -215,30 +139,68 @@
           "channel": "thepaper",
           "rank": 9,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34660056"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34666316"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34660056"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34666316"
     },
     {
-      "id": "evt-90000000",
-      "title": "茶楼伤人案致9死警情通报系伪造",
+      "id": "evt-44000000",
+      "title": "甘肃一镇政府被指拖欠44万余元米面款超四年，回复：经费紧张，正在争取",
       "category": "society",
-      "hotScore": 0.425,
+      "hotScore": 0.4675,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6593,
+      "totalScore": 0.6763,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 11,
-          "hot": 10725892,
-          "url": "https://www.toutiao.com/trending/7716819991768825899/"
+          "channel": "thepaper",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34668918"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7716819991768825899/"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34668918"
+    },
+    {
+      "id": "evt-v8000000",
+      "title": "尊界 v800 踏板断裂事件后，最新交付已经将刹车踏板更换为金属踏板，如何评价？",
+      "category": "society",
+      "hotScore": 0.45,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6693,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 9,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-20290000",
+      "title": "高中学龄人口2029年达峰",
+      "category": "society",
+      "hotScore": 0.44,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6653,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E9%AB%98%E4%B8%AD%E5%AD%A6%E9%BE%84%E4%BA%BA%E5%8F%A32029%E5%B9%B4%E8%BE%BE%E5%B3%B0&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E9%AB%98%E4%B8%AD%E5%AD%A6%E9%BE%84%E4%BA%BA%E5%8F%A32029%E5%B9%B4%E8%BE%BE%E5%B3%B0&sa=fyb_news"
     }
   ]
 }
