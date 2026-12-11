@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:36:16.130Z",
+  "generatedAt": "2026-12-11T11:14:37.317Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,79 +8,60 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "中央定调生育政策",
+      "title": "中方回应普京最新涉华表态",
       "category": "society",
-      "hotScore": 0.76,
-      "freshness": 0.9999,
+      "hotScore": 0.8075,
+      "freshness": 0.9998,
       "crossSource": 1,
-      "totalScore": 0.904,
+      "totalScore": 0.923,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 4,
-          "hot": 17234871,
-          "url": "https://www.toutiao.com/trending/7717090915784851510/"
+          "rank": 2,
+          "hot": 26954006,
+          "url": "https://www.toutiao.com/trending/7717943547232748082/"
         },
         {
           "channel": "baidu",
-          "rank": 2,
+          "rank": 7,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%99%AE%E4%BA%AC%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7717090915784851510/"
+      "url": "https://www.toutiao.com/trending/7717943547232748082/"
     },
     {
-      "id": "evt-87800000",
-      "title": "俄遭大规模袭击8死78伤",
+      "id": "evt-g2000000",
+      "title": "沙特王储将缺席G20峰会",
       "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 0.9999,
+      "hotScore": 0.85,
+      "freshness": 0.9998,
       "crossSource": 0.6309,
-      "totalScore": 0.8122,
+      "totalScore": 0.8292,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 2,
-          "hot": 21050719,
-          "url": "https://www.toutiao.com/trending/7717581245509206554/"
+          "rank": 1,
+          "hot": 29788784,
+          "url": "https://www.toutiao.com/trending/7717866214774309386/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7717581245509206554/"
-    },
-    {
-      "id": "evt-25000000",
-      "title": "25年来中国“朋友圈”越来越大",
-      "category": "society",
-      "hotScore": 0.765,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7952,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 3,
-          "hot": 19047478,
-          "url": "https://www.toutiao.com/trending/7716727613137977382/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7716727613137977382/"
+      "url": "https://www.toutiao.com/trending/7717866214774309386/"
     },
     {
       "id": "evt-60000000",
       "title": "超60万报名人次竞争国网2万个岗位：一门把“考进国网”标价的机构生意",
       "category": "society",
-      "hotScore": 0.6375,
+      "hotScore": 0.765,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7443,
+      "totalScore": 0.7953,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 6,
+          "rank": 3,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34671013"
         }
@@ -89,36 +70,17 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34671013"
     },
     {
-      "id": "evt-39700000",
-      "title": "39岁华人女性在美身中77刀遇害，非裔嫌犯被捕时携带大菜刀",
+      "id": "evt-10000000",
+      "title": "大众汽车目标裁员 10 万人，员工离职除赔偿外还能再拿 36 万补偿，大众为何会走到砸钱请员工离职这一步？",
       "category": "society",
-      "hotScore": 0.595,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7273,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34663583"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34663583"
-    },
-    {
-      "id": "evt-mimo0000",
-      "title": "如何看待 MiMo 将架构改为 Looped Transformer 并取名为 MiMiMo？",
-      "category": "society",
-      "hotScore": 0.525,
+      "hotScore": 0.75,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.6993,
+      "totalScore": 0.7892,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 7,
+          "rank": 1,
           "hot": 0,
           "url": ""
         }
@@ -127,55 +89,36 @@
       "url": ""
     },
     {
-      "id": "evt-ai000000",
-      "title": "马上评｜谷建芬维权：AI翻唱走红，不能伤害作曲家",
+      "id": "evt-a0000000",
+      "title": "A股上演奇迹日",
       "category": "society",
-      "hotScore": 0.51,
-      "freshness": 1,
+      "hotScore": 0.7225,
+      "freshness": 0.9998,
       "crossSource": 0.6309,
-      "totalScore": 0.6933,
+      "totalScore": 0.7782,
       "sources": [
         {
-          "channel": "thepaper",
-          "rank": 9,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34666316"
+          "channel": "toutiao",
+          "rank": 4,
+          "hot": 22068074,
+          "url": "https://www.toutiao.com/trending/7717939426605351474/"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34666316"
+      "url": "https://www.toutiao.com/trending/7717939426605351474/"
     },
     {
-      "id": "evt-44000000",
-      "title": "甘肃一镇政府被指拖欠44万余元米面款超四年，回复：经费紧张，正在争取",
+      "id": "evt-20000000",
+      "title": "山东阳谷供暖延误超 20 天，十余万居民受影响，为何迟迟未能供暖？目前当地情况怎么样？",
       "category": "society",
-      "hotScore": 0.4675,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6763,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 10,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34668918"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34668918"
-    },
-    {
-      "id": "evt-v8000000",
-      "title": "尊界 v800 踏板断裂事件后，最新交付已经将刹车踏板更换为金属踏板，如何评价？",
-      "category": "society",
-      "hotScore": 0.45,
+      "hotScore": 0.7125,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.6693,
+      "totalScore": 0.7742,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 9,
+          "rank": 2,
           "hot": 0,
           "url": ""
         }
@@ -184,23 +127,42 @@
       "url": ""
     },
     {
-      "id": "evt-20290000",
-      "title": "高中学龄人口2029年达峰",
+      "id": "evt-iphone00",
+      "title": "骗子专挑iPhone下手 请关掉这个功能",
       "category": "society",
-      "hotScore": 0.44,
-      "freshness": 1,
+      "hotScore": 0.64,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.6653,
+      "totalScore": 0.7452,
       "sources": [
         {
           "channel": "baidu",
-          "rank": 10,
+          "rank": 5,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E9%AB%98%E4%B8%AD%E5%AD%A6%E9%BE%84%E4%BA%BA%E5%8F%A32029%E5%B9%B4%E8%BE%BE%E5%B3%B0&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E9%AA%97%E5%AD%90%E4%B8%93%E6%8C%91iPhone%E4%B8%8B%E6%89%8B+%E8%AF%B7%E5%85%B3%E6%8E%89%E8%BF%99%E4%B8%AA%E5%8A%9F%E8%83%BD&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E9%AB%98%E4%B8%AD%E5%AD%A6%E9%BE%84%E4%BA%BA%E5%8F%A32029%E5%B9%B4%E8%BE%BE%E5%B3%B0&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%AA%97%E5%AD%90%E4%B8%93%E6%8C%91iPhone%E4%B8%8B%E6%89%8B+%E8%AF%B7%E5%85%B3%E6%8E%89%E8%BF%99%E4%B8%AA%E5%8A%9F%E8%83%BD&sa=fyb_news"
+    },
+    {
+      "id": "evt-33300000",
+      "title": "宁波北仑通报“3死33伤火灾”，储能逆变器龙头德业股份紧急公告",
+      "category": "society",
+      "hotScore": 0.425,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6593,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 11,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34676515"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34676515"
     }
   ]
 }
