@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:14:37.317Z",
+  "generatedAt": "2026-12-12T04:45:01.828Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,114 +7,127 @@
   },
   "feed": [
     {
+      "id": "evt-nba00000",
+      "title": "绿军力克马刺NBA杯首夺冠",
+      "category": "society",
+      "hotScore": 0.85,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.94,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 1,
+          "hot": 24073819,
+          "url": "https://www.toutiao.com/trending/7718258555874184767/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7718258555874184767/"
+    },
+    {
+      "id": "evt-ai000000",
+      "title": "丘成桐谈AI：我们需要支持不马上赚钱的事、支持基础科学",
+      "category": "society",
+      "hotScore": 0.85,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.94,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 1,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34677185"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34677185"
+    },
+    {
       "id": "evt-00000000",
-      "title": "中方回应普京最新涉华表态",
+      "title": "国家医保局：坚决杜绝大病保险赤字",
       "category": "society",
       "hotScore": 0.8075,
-      "freshness": 0.9998,
+      "freshness": 0.9999,
       "crossSource": 1,
       "totalScore": 0.923,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 2,
-          "hot": 26954006,
-          "url": "https://www.toutiao.com/trending/7717943547232748082/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%99%AE%E4%BA%AC%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81&sa=fyb_news"
+          "hot": 21782892,
+          "url": "https://www.toutiao.com/trending/7718225848096457266/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7717943547232748082/"
-    },
-    {
-      "id": "evt-g2000000",
-      "title": "沙特王储将缺席G20峰会",
-      "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9998,
-      "crossSource": 0.6309,
-      "totalScore": 0.8292,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 1,
-          "hot": 29788784,
-          "url": "https://www.toutiao.com/trending/7717866214774309386/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7717866214774309386/"
+      "url": "https://www.toutiao.com/trending/7718225848096457266/"
     },
     {
       "id": "evt-60000000",
-      "title": "超60万报名人次竞争国网2万个岗位：一门把“考进国网”标价的机构生意",
+      "title": "6名原中管干部被通报 中纪委发声",
       "category": "society",
-      "hotScore": 0.765,
+      "hotScore": 0.76,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7953,
+      "crossSource": 1,
+      "totalScore": 0.904,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 2,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=6%E5%90%8D%E5%8E%9F%E4%B8%AD%E7%AE%A1%E5%B9%B2%E9%83%A8%E8%A2%AB%E9%80%9A%E6%8A%A5+%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%8F%91%E5%A3%B0&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=6%E5%90%8D%E5%8E%9F%E4%B8%AD%E7%AE%A1%E5%B9%B2%E9%83%A8%E8%A2%AB%E9%80%9A%E6%8A%A5+%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%8F%91%E5%A3%B0&sa=fyb_news"
+    },
+    {
+      "id": "evt-30000000",
+      "title": "一条恒河，两国争水：印孟30年分水条约续约陷入僵局",
+      "category": "society",
+      "hotScore": 0.7225,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.889,
       "sources": [
         {
           "channel": "thepaper",
+          "rank": 4,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34677013"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34677013"
+    },
+    {
+      "id": "evt-15000000",
+      "title": "1.5亿养老金账户 为什么大多躺平了",
+      "category": "society",
+      "hotScore": 0.72,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.888,
+      "sources": [
+        {
+          "channel": "baidu",
           "rank": 3,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34671013"
+          "url": "https://m.baidu.com/s?word=1.5%E4%BA%BF%E5%85%BB%E8%80%81%E9%87%91%E8%B4%A6%E6%88%B7+%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%A4%9A%E8%BA%BA%E5%B9%B3%E4%BA%86&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34671013"
+      "url": "https://m.baidu.com/s?word=1.5%E4%BA%BF%E5%85%BB%E8%80%81%E9%87%91%E8%B4%A6%E6%88%B7+%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%A4%9A%E8%BA%BA%E5%B9%B3%E4%BA%86&sa=fyb_news"
     },
     {
-      "id": "evt-10000000",
-      "title": "大众汽车目标裁员 10 万人，员工离职除赔偿外还能再拿 36 万补偿，大众为何会走到砸钱请员工离职这一步？",
-      "category": "society",
-      "hotScore": 0.75,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7892,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 1,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-a0000000",
-      "title": "A股上演奇迹日",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9998,
-      "crossSource": 0.6309,
-      "totalScore": 0.7782,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 4,
-          "hot": 22068074,
-          "url": "https://www.toutiao.com/trending/7717939426605351474/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7717939426605351474/"
-    },
-    {
-      "id": "evt-20000000",
-      "title": "山东阳谷供暖延误超 20 天，十余万居民受影响，为何迟迟未能供暖？目前当地情况怎么样？",
+      "id": "evt-b0000000",
+      "title": "B 站因电诈问题被约谈，被指反诈主体责任落实不力、涉诈风险持续外溢，什么情况？诈骗分子是如何实施诈骗的？",
       "category": "society",
       "hotScore": 0.7125,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7742,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.885,
       "sources": [
         {
           "channel": "zhihu",
@@ -127,42 +140,156 @@
       "url": ""
     },
     {
-      "id": "evt-iphone00",
-      "title": "骗子专挑iPhone下手 请关掉这个功能",
+      "id": "evt-50000000",
+      "title": "农村白事办席提前5天报备引质疑",
+      "category": "society",
+      "hotScore": 0.68,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.872,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 5,
+          "hot": 16137163,
+          "url": "https://www.toutiao.com/trending/7718084395828036122/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7718084395828036122/"
+    },
+    {
+      "id": "evt-20270000",
+      "title": "2027年居民医保个人缴费标准为400元",
       "category": "society",
       "hotScore": 0.64,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7452,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.856,
       "sources": [
         {
           "channel": "baidu",
           "rank": 5,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E9%AA%97%E5%AD%90%E4%B8%93%E6%8C%91iPhone%E4%B8%8B%E6%89%8B+%E8%AF%B7%E5%85%B3%E6%8E%89%E8%BF%99%E4%B8%AA%E5%8A%9F%E8%83%BD&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E5%B1%85%E6%B0%91%E5%8C%BB%E4%BF%9D%E4%B8%AA%E4%BA%BA%E7%BC%B4%E8%B4%B9%E6%A0%87%E5%87%86%E4%B8%BA400%E5%85%83&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E9%AA%97%E5%AD%90%E4%B8%93%E6%8C%91iPhone%E4%B8%8B%E6%89%8B+%E8%AF%B7%E5%85%B3%E6%8E%89%E8%BF%99%E4%B8%AA%E5%8A%9F%E8%83%BD&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E5%B1%85%E6%B0%91%E5%8C%BB%E4%BF%9D%E4%B8%AA%E4%BA%BA%E7%BC%B4%E8%B4%B9%E6%A0%87%E5%87%86%E4%B8%BA400%E5%85%83&sa=fyb_news"
+    },
+    {
+      "id": "evt-20000000",
+      "title": "幼儿园要招2岁娃了",
+      "category": "society",
+      "hotScore": 0.6375,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.855,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 6,
+          "hot": 14601509,
+          "url": "https://www.toutiao.com/trending/7717612494995374122/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7717612494995374122/"
+    },
+    {
+      "id": "evt-10020000",
+      "title": "100元买2斤废弃鹅毛自制鹅绒服",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.84,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=100%E5%85%83%E4%B9%B02%E6%96%A4%E5%BA%9F%E5%BC%83%E9%B9%85%E6%AF%9B%E8%87%AA%E5%88%B6%E9%B9%85%E7%BB%92%E6%9C%8D&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=100%E5%85%83%E4%B9%B02%E6%96%A4%E5%BA%9F%E5%BC%83%E9%B9%85%E6%AF%9B%E8%87%AA%E5%88%B6%E9%B9%85%E7%BB%92%E6%9C%8D&sa=fyb_news"
     },
     {
       "id": "evt-33300000",
       "title": "宁波北仑通报“3死33伤火灾”，储能逆变器龙头德业股份紧急公告",
       "category": "society",
-      "hotScore": 0.425,
+      "hotScore": 0.595,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6593,
+      "crossSource": 1,
+      "totalScore": 0.838,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 11,
+          "rank": 7,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34676515"
         }
       ],
       "summary": "",
       "url": "https://www.thepaper.cn/newsDetail_forward_34676515"
+    },
+    {
+      "id": "evt-minimaxm4",
+      "title": "MiniMax 因 M4 模型密码学能力出众而限制其公开使用，如何理解这一做法？",
+      "category": "society",
+      "hotScore": 0.5625,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.825,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 6,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-20260000",
+      "title": "2026年度个人养老金缴存月底截止",
+      "category": "society",
+      "hotScore": 0.5525,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.821,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 8,
+          "hot": 11954704,
+          "url": "https://www.toutiao.com/trending/7713111439800009242/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7713111439800009242/"
+    },
+    {
+      "id": "evt-18000000",
+      "title": "18部门联合印发《家庭教育发展“十五五”规划》：德育为先，注重家庭家教家风建设",
+      "category": "society",
+      "hotScore": 0.5525,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.821,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 8,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34677823"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34677823"
     }
   ]
 }
