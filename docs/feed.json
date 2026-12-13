@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:14:03.675Z",
+  "generatedAt": "2026-12-13T09:20:54.458Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,197 +8,51 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "重庆市委：坚决拥护党中央决定",
-      "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.94,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 1,
-          "hot": 30023042,
-          "url": "https://www.toutiao.com/trending/7718022036161266227/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7718022036161266227/"
-    },
-    {
-      "id": "evt-14000000",
-      "title": "塞尔维亚爆炸致14名中国公民留院治疗",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.923,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 2,
-          "hot": 27165972,
-          "url": "https://www.toutiao.com/trending/7718384026360221220/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7718384026360221220/"
-    },
-    {
-      "id": "evt-30000000",
-      "title": "一条恒河，两国争水：印孟30年分水条约续约陷入僵局",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.923,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34677013"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34677013"
-    },
-    {
-      "id": "evt-g2000000",
-      "title": "聚焦发展 “G20时间”的中国声音",
-      "category": "society",
-      "hotScore": 0.8,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.92,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 1,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E8%81%9A%E7%84%A6%E5%8F%91%E5%B1%95+%E2%80%9CG20%E6%97%B6%E9%97%B4%E2%80%9D%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%A3%B0%E9%9F%B3&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E8%81%9A%E7%84%A6%E5%8F%91%E5%B1%95+%E2%80%9CG20%E6%97%B6%E9%97%B4%E2%80%9D%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%A3%B0%E9%9F%B3&sa=fyb_news"
-    },
-    {
-      "id": "evt-10000000",
-      "title": "塞尔维亚军工厂爆炸致超 1000 人受伤，武契奇称爆炸事件存疑，给国防工业造成沉重打击，哪些信息值得关注？",
-      "category": "society",
-      "hotScore": 0.75,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.9,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 1,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-60000000",
-      "title": "中纪委回应一周打6虎",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.889,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 4,
-          "hot": 22241617,
-          "url": "https://www.toutiao.com/trending/7718394511973502502/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7718394511973502502/"
-    },
-    {
-      "id": "evt-12000000",
-      "title": "企业家被羁押12年、罹患脑血栓，最高检抗诉纠正错案：从被判无期到改判无罪",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.889,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 4,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34677900"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34677900"
-    },
-    {
-      "id": "evt-18000000",
-      "title": "18部门联合印发《家庭教育发展“十五五”规划》：德育为先，注重家庭家教家风建设",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.872,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34677823"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34677823"
-    },
-    {
-      "id": "evt-mim00000",
-      "title": "怎么看小米正式推出 MiMiMo，小米首个 Loop 模型架构？",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.855,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 4,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-anthropicceo",
-      "title": "Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？",
+      "title": "专家提醒：这类人最好滴酒不沾",
       "category": "society",
       "hotScore": 0.6,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 1,
       "totalScore": 0.84,
       "sources": [
         {
-          "channel": "zhihu",
-          "rank": 5,
+          "channel": "toutiao",
+          "rank": 13,
+          "hot": 19873226,
+          "url": "https://www.toutiao.com/trending/7718656903568196105/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 6,
           "hot": 0,
-          "url": ""
+          "url": "https://m.baidu.com/s?word=%E4%B8%93%E5%AE%B6%E6%8F%90%E9%86%92%EF%BC%9A%E8%BF%99%E7%B1%BB%E4%BA%BA%E6%9C%80%E5%A5%BD%E6%BB%B4%E9%85%92%E4%B8%8D%E6%B2%BE&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://www.toutiao.com/trending/7718656903568196105/"
     },
     {
-      "id": "evt-61000000",
-      "title": "6毛钱1小时的网吧成“避风港”",
+      "id": "evt-60000000",
+      "title": "校招撞题风波6天后，国家电网决定重考：央企大规模招聘规范制度待优化",
+      "category": "society",
+      "hotScore": 0.85,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 1,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34685514"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34685514"
+    },
+    {
+      "id": "evt-22000000",
+      "title": "白岩松谈受贿22亿杨有林被执行死刑",
       "category": "society",
       "hotScore": 0.5525,
       "freshness": 0.9999,
@@ -208,50 +62,189 @@
         {
           "channel": "toutiao",
           "rank": 8,
-          "hot": 14909001,
-          "url": "https://www.toutiao.com/trending/7718231567072133682/"
+          "hot": 32765411,
+          "url": "https://www.toutiao.com/trending/7718459832457708059/"
+        },
+        {
+          "channel": "thepaper",
+          "rank": 8,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34689101"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7718231567072133682/"
+      "url": "https://www.toutiao.com/trending/7718459832457708059/"
     },
     {
-      "id": "evt-20000000",
-      "title": "塞尔维亚爆炸波及中企 20余人受伤",
+      "id": "evt-15700000",
+      "title": "15岁女生遭7人殴打，延安警方：相关违法人员已被拘留",
       "category": "society",
-      "hotScore": 0.48,
+      "hotScore": 0.765,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.792,
+      "crossSource": 0.6309,
+      "totalScore": 0.7953,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 9,
+          "channel": "thepaper",
+          "rank": 3,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%E6%B3%A2%E5%8F%8A%E4%B8%AD%E4%BC%81+20%E4%BD%99%E4%BA%BA%E5%8F%97%E4%BC%A4&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34685027"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%E6%B3%A2%E5%8F%8A%E4%B8%AD%E4%BC%81+20%E4%BD%99%E4%BA%BA%E5%8F%97%E4%BC%A4&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34685027"
     },
     {
-      "id": "evt-70000000",
-      "title": "国际油价跳水，单日跌超 7%，受哪些因素影响？哪些信息值得关注？",
+      "id": "evt-34000000",
+      "title": "王楚钦 3-4 不敌巴西选手雨果，无缘 2026 WTT 香港总决赛男单决赛，怎样评价本场比赛？",
       "category": "society",
-      "hotScore": 0.45,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.78,
+      "hotScore": 0.75,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7893,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 9,
+          "rank": 1,
           "hot": 0,
           "url": ""
         }
       ],
       "summary": "",
       "url": ""
+    },
+    {
+      "id": "evt-10000000",
+      "title": "国家公祭日南京地铁有1站只过不停",
+      "category": "society",
+      "hotScore": 0.72,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7773,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%9C%891%E7%AB%99%E5%8F%AA%E8%BF%87%E4%B8%8D%E5%81%9C&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%9C%891%E7%AB%99%E5%8F%AA%E8%BF%87%E4%B8%8D%E5%81%9C&sa=fyb_news"
+    },
+    {
+      "id": "evt-g2000000",
+      "title": "G20峰会看点前瞻",
+      "category": "society",
+      "hotScore": 0.68,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 4,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=G20%E5%B3%B0%E4%BC%9A%E7%9C%8B%E7%82%B9%E5%89%8D%E7%9E%BB&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=G20%E5%B3%B0%E4%BC%9A%E7%9C%8B%E7%82%B9%E5%89%8D%E7%9E%BB&sa=fyb_news"
+    },
+    {
+      "id": "evt-35103000",
+      "title": "理发35元 顾客转账1035元潇洒离开",
+      "category": "society",
+      "hotScore": 0.64,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7453,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E7%90%86%E5%8F%9135%E5%85%83+%E9%A1%BE%E5%AE%A2%E8%BD%AC%E8%B4%A61035%E5%85%83%E6%BD%87%E6%B4%92%E7%A6%BB%E5%BC%80&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E7%90%86%E5%8F%9135%E5%85%83+%E9%A1%BE%E5%AE%A2%E8%BD%AC%E8%B4%A61035%E5%85%83%E6%BD%87%E6%B4%92%E7%A6%BB%E5%BC%80&sa=fyb_news"
+    },
+    {
+      "id": "evt-ubl10000",
+      "title": "如何看待华为昇腾 UBL128 与某竞品（疑似为英伟达 NVL72）的推理效率差距？",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 5,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-89100000",
+      "title": "南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？",
+      "category": "society",
+      "hotScore": 0.5625,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7143,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 6,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-99900000",
+      "title": "刘震云：网上我的视频99.9%都是假的",
+      "category": "society",
+      "hotScore": 0.52,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6973,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 8,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%88%98%E9%9C%87%E4%BA%91%EF%BC%9A%E7%BD%91%E4%B8%8A%E6%88%91%E7%9A%84%E8%A7%86%E9%A2%9199.9%25%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%88%98%E9%9C%87%E4%BA%91%EF%BC%9A%E7%BD%91%E4%B8%8A%E6%88%91%E7%9A%84%E8%A7%86%E9%A2%9199.9%25%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84&sa=fyb_news"
+    },
+    {
+      "id": "evt-20000000",
+      "title": "直播丨“铭记历史 珍爱和平”2026年南京大屠杀死难者国家公祭日",
+      "category": "society",
+      "hotScore": 0.4675,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6763,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34686152"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34686152"
     }
   ]
 }
