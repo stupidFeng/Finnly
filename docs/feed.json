@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:27:30.908Z",
+  "generatedAt": "2026-12-14T16:34:34.816Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,127 +7,77 @@
   },
   "feed": [
     {
-      "id": "evt-00000000",
-      "title": "特朗普发文欢迎后补充专机抵达画面",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.923,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 2,
-          "hot": 15514234,
-          "url": "https://www.toutiao.com/trending/7717515574603009555/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E6%96%87%E6%AC%A2%E8%BF%8E%E5%90%8E%E8%A1%A5%E5%85%85%E4%B8%93%E6%9C%BA%E6%8A%B5%E8%BE%BE%E7%94%BB%E9%9D%A2&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7717515574603009555/"
-    },
-    {
-      "id": "evt-apecg200",
-      "title": "从APEC到G20 中国方案汇聚发展合力",
+      "id": "evt-g2000000",
+      "title": "迈阿密迎来G20峰会时刻",
       "category": "society",
       "hotScore": 0.765,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 1,
       "totalScore": 0.906,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 3,
-          "hot": 14037859,
-          "url": "https://www.toutiao.com/trending/7717572153314643499/"
+          "hot": 57423585,
+          "url": "https://www.toutiao.com/trending/7718821708921126931/"
         },
         {
           "channel": "baidu",
           "rank": 4,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%9D%A5G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E5%88%BB&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7717572153314643499/"
+      "url": "https://www.toutiao.com/trending/7718821708921126931/"
     },
     {
-      "id": "evt-14000000",
-      "title": "地震已致甘肃14人遇难",
+      "id": "evt-30000000",
+      "title": "金价大跌 有人3万多买金饰",
       "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.889,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 4,
-          "hot": 12701980,
-          "url": "https://www.toutiao.com/trending/7718956446519545382/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B4%E7%94%98%E8%82%8314%E4%BA%BA%E9%81%87%E9%9A%BE&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7718956446519545382/"
-    },
-    {
-      "id": "evt-58000000",
-      "title": "甘肃会宁5.8级地震",
-      "category": "society",
-      "hotScore": 0.64,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.856,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 6,
-          "hot": 10399502,
-          "url": "https://www.toutiao.com/trending/7718915346517724714/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7718915346517724714/"
-    },
-    {
-      "id": "evt-g2000000",
-      "title": "一图知政丨G20峰会看点前瞻",
-      "category": "society",
-      "hotScore": 0.8075,
+      "hotScore": 0.85,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.8123,
+      "totalScore": 0.8293,
       "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 1,
+          "hot": 70137325,
+          "url": "https://www.toutiao.com/trending/7719129340735210022/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7719129340735210022/"
+    },
+    {
+      "id": "evt-00000000",
+      "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+      "category": "society",
+      "hotScore": 0.85,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 1,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34692341"
+        },
         {
           "channel": "thepaper",
           "rank": 2,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34690272"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34692573"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34690272"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34692341"
     },
     {
-      "id": "evt-i9000000",
-      "title": "如何看待高中生买「i9 级处理器」电脑，发现问题并起诉到法院，法院判商家退款并赔偿六千元？",
+      "id": "evt-deepseek",
+      "title": "如何评价 Deepseek V4.1-Flash-1214？",
       "category": "society",
       "hotScore": 0.75,
       "freshness": 1,
@@ -139,96 +89,7 @@
           "rank": 1,
           "hot": 0,
           "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-22000000",
-      "title": "白岩松谈受贿22亿杨有林被执行死刑：明刑正法，绝不姑息",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7613,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34689101"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34689101"
-    },
-    {
-      "id": "evt-wtt00000",
-      "title": "WTT 香港总决赛男单决赛，雨果 4:3 战胜户上隼辅夺冠，如何评价本场比赛？",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7443,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 4,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-ai000000",
-      "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7443,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 6,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34689109"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34689109"
-    },
-    {
-      "id": "evt-g2020200",
-      "title": "G20为什么叫“20”却有21个成员",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7293,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 6,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=G20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%AB%E2%80%9C20%E2%80%9D%E5%8D%B4%E6%9C%8921%E4%B8%AA%E6%88%90%E5%91%98&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=G20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%AB%E2%80%9C20%E2%80%9D%E5%8D%B4%E6%9C%8921%E4%B8%AA%E6%88%90%E5%91%98&sa=fyb_news"
-    },
-    {
-      "id": "evt-41700000",
-      "title": "长城汽车公告收到约 41.74 亿元海外税收政策补贴，如何评价这笔海外本地化经营的兑现？",
-      "category": "society",
-      "hotScore": 0.525,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6993,
-      "sources": [
+        },
         {
           "channel": "zhihu",
           "rank": 7,
@@ -240,23 +101,99 @@
       "url": ""
     },
     {
-      "id": "evt-12300000",
-      "title": "铁路畅行积分不会12月31日统一清零",
+      "id": "evt-58000000",
+      "title": "甘肃白银市会宁县发生5.8级地震，中国地震局启动四级应急响应",
+      "category": "society",
+      "hotScore": 0.68,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34692702"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34692702"
+    },
+    {
+      "id": "evt-40000000",
+      "title": "震前政府已为甘肃会宁40.16万人投保",
+      "category": "society",
+      "hotScore": 0.6375,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 6,
+          "hot": 42540438,
+          "url": "https://www.toutiao.com/trending/7719111589978423818/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7719111589978423818/"
+    },
+    {
+      "id": "evt-a0000000",
+      "title": "十大券商看后市｜继续看好A股修复行情，短期或以窄幅震荡为主",
+      "category": "society",
+      "hotScore": 0.5525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7103,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 8,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34693047"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34693047"
+    },
+    {
+      "id": "evt-ai000000",
+      "title": "马上评｜“手搓”不是抗拒 AI，是拥抱人的温度",
+      "category": "society",
+      "hotScore": 0.51,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6933,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 9,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34695044"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34695044"
+    },
+    {
+      "id": "evt-31000000",
+      "title": "铁路畅行积分31日统一清零？不实",
       "category": "society",
       "hotScore": 0.425,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.6593,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 11,
-          "hot": 6307617,
-          "url": "https://www.toutiao.com/trending/7718756618543890441/"
+          "hot": 25802080,
+          "url": "https://www.toutiao.com/trending/7719110894583778826/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7718756618543890441/"
+      "url": "https://www.toutiao.com/trending/7719110894583778826/"
     }
   ]
 }
