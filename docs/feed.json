@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:33:12.177Z",
+  "generatedAt": "2026-12-16T06:50:44.540Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,143 +7,219 @@
   },
   "feed": [
     {
-      "id": "evt-g2000000",
-      "title": "G20“合照热”",
+      "id": "evt-00000000",
+      "title": "特朗普：不支持台湾地区领导人的举动",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 0.9998,
-      "crossSource": 0.6309,
-      "totalScore": 0.8292,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.94,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 33652383,
-          "url": "https://www.toutiao.com/trending/7719348065236418602/"
+          "hot": 25357001,
+          "url": "https://www.toutiao.com/trending/7719751470836518410/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 9,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%9A%84%E4%B8%BE%E5%8A%A8&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7719348065236418602/"
+      "url": "https://www.toutiao.com/trending/7719751470836518410/"
     },
     {
-      "id": "evt-00000000",
-      "title": "详讯丨习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+      "id": "evt-g2000000",
+      "title": "G20领导人齐聚特朗普“冬季白宫”，海湖庄园晚宴有哪些看点？",
       "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9998,
+      "hotScore": 0.8075,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.8292,
+      "totalScore": 0.8123,
       "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 1,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34698553"
-        },
         {
           "channel": "thepaper",
           "rank": 2,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34698754"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34701248"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34698553"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34701248"
     },
     {
-      "id": "evt-a0000000",
-      "title": "A股再度上演大奇迹日",
+      "id": "evt-35000000",
+      "title": "宇树科技公告拟用 35 亿闲置资金理财，怎样解读这一操作？",
       "category": "society",
-      "hotScore": 0.76,
-      "freshness": 0.9998,
+      "hotScore": 0.75,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7932,
+      "totalScore": 0.7893,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 1,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-19000000",
+      "title": "红果短剧试推「1.9 元免广告 1 天」，折算每月花费近 60 元，远高其他平台，这个收费你能接受吗？",
+      "category": "society",
+      "hotScore": 0.7125,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7743,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 2,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-11000000",
+      "title": "11月国民经济成绩单公布",
+      "category": "economy",
+      "hotScore": 0.68,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
       "sources": [
         {
           "channel": "baidu",
-          "rank": 2,
+          "rank": 4,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=A%E8%82%A1%E5%86%8D%E5%BA%A6%E4%B8%8A%E6%BC%94%E5%A4%A7%E5%A5%87%E8%BF%B9%E6%97%A5&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=11%E6%9C%88%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E6%88%90%E7%BB%A9%E5%8D%95%E5%85%AC%E5%B8%83&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=A%E8%82%A1%E5%86%8D%E5%BA%A6%E4%B8%8A%E6%BC%94%E5%A4%A7%E5%A5%87%E8%BF%B9%E6%97%A5&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=11%E6%9C%88%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E6%88%90%E7%BB%A9%E5%8D%95%E5%85%AC%E5%B8%83&sa=fyb_news"
     },
     {
-      "id": "evt-g2012140",
-      "title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次 G20 峰会的看点有哪些？",
-      "category": "society",
-      "hotScore": 0.75,
-      "freshness": 0.9998,
+      "id": "evt-50000000",
+      "title": "如何评价电影《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）？",
+      "category": "entertainment",
+      "hotScore": 0.6,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7892,
+      "totalScore": 0.7293,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 1,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-10000000",
-      "title": "大众在印度年利润仅 1 亿元却被追税 80 亿且申诉遭驳回，这一判罚的依据是什么？",
-      "category": "economy",
-      "hotScore": 0.7125,
-      "freshness": 0.9998,
-      "crossSource": 0.6309,
-      "totalScore": 0.7742,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 2,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-gpt63000",
-      "title": "GPT-6.3靠写代码“拍片”，冯骥直呼“惨绝人寰”，专业视频模型的护城河还剩多少？",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 0.9998,
-      "crossSource": 0.6309,
-      "totalScore": 0.7612,
-      "sources": [
-        {
-          "channel": "thepaper",
           "rank": 5,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34697407"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34697407"
+      "url": ""
     },
     {
       "id": "evt-ai000000",
-      "title": "一律师沉迷 AI 短剧无法专注工作，一口气 3 倍速狂刷 500 多部后卸载 App，这种戒断办法有用吗？",
+      "title": "湖北一企业拟用 AI 降低员工工作时长，称不降薪不减员，鼓励大家少工作多旅游，这个做法咋样？能长期落地吗？",
       "category": "society",
-      "hotScore": 0.5625,
-      "freshness": 0.9998,
+      "hotScore": 0.675,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7142,
+      "totalScore": 0.7593,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 6,
+          "rank": 3,
           "hot": 0,
           "url": ""
         }
       ],
       "summary": "",
       "url": ""
+    },
+    {
+      "id": "evt-20270000",
+      "title": "《欢迎来龙餐馆》进入 2027 奥斯卡国际影片初选短名单，你觉得最终入围的概率有多大？",
+      "category": "society",
+      "hotScore": 0.525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6993,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 7,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-l2000000",
+      "title": "英伟达暂停对华出货 L20 、 RTX Pro 5000 等四款合规芯片，合规型号为什么也要停？",
+      "category": "society",
+      "hotScore": 0.4875,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6843,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 8,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-20000000",
+      "title": "女子称在京世沙龙充值近200万元：质疑会员卡异常扣费，一审判退32万",
+      "category": "society",
+      "hotScore": 0.4675,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6763,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34675672"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34675672"
+    },
+    {
+      "id": "evt-98000000",
+      "title": "“98元的清蒸翡翠”上热搜，记者溯源：系虚构演绎，与上海无关",
+      "category": "society",
+      "hotScore": 0.425,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6593,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 11,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34704139"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34704139"
     }
   ]
 }
