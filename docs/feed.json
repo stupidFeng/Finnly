@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:07:44.693Z",
+  "generatedAt": "2026-12-18T01:05:16.002Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,36 +7,36 @@
   },
   "feed": [
     {
-      "id": "evt-20270000",
-      "title": "2027年的立春除夕春节连一块了",
+      "id": "evt-00000000",
+      "title": "特朗普的否决被否决",
       "category": "society",
-      "hotScore": 0.76,
-      "freshness": 0.9999,
+      "hotScore": 0.68,
+      "freshness": 1,
       "crossSource": 1,
-      "totalScore": 0.904,
+      "totalScore": 0.872,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 5,
-          "hot": 10969902,
-          "url": "https://www.toutiao.com/trending/7719271159275044907/"
+          "hot": 16050578,
+          "url": "https://www.toutiao.com/trending/7720350558285070886/"
         },
         {
           "channel": "baidu",
-          "rank": 2,
+          "rank": 7,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E7%9A%84%E7%AB%8B%E6%98%A5%E9%99%A4%E5%A4%95%E6%98%A5%E8%8A%82%E8%BF%9E%E4%B8%80%E5%9D%97%E4%BA%86&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E5%90%A6%E5%86%B3&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7719271159275044907/"
+      "url": "https://www.toutiao.com/trending/7720350558285070886/"
     },
     {
-      "id": "evt-20300000",
-      "title": "圆桌｜到2030年全国算力要“吃”掉8个三峡大坝：电从哪来，账怎么算？",
+      "id": "evt-11000000",
+      "title": "国家统计局：11月全国城镇不包含在校生16-24岁劳动力失业率为16.7%，连续三个月下降",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.8293,
       "sources": [
@@ -44,68 +44,11 @@
           "channel": "thepaper",
           "rank": 1,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34715063"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34723182"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34715063"
-    },
-    {
-      "id": "evt-00000000",
-      "title": "国务院对哈尔滨濒死猪肉事件挂牌督办",
-      "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.8292,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 1,
-          "hot": 16365171,
-          "url": "https://www.toutiao.com/trending/7720242095792852506/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720242095792852506/"
-    },
-    {
-      "id": "evt-37470000",
-      "title": "从37小时到4小时！70多年数据告诉你，京沪线是怎么把速度提起来的",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.8123,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34694986"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34694986"
-    },
-    {
-      "id": "evt-12000000",
-      "title": "个人养老金1.2万额度将清零",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.8122,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 2,
-          "hot": 14807819,
-          "url": "https://www.toutiao.com/trending/7720085851321352754/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720085851321352754/"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34723182"
     },
     {
       "id": "evt-g2000000",
@@ -131,7 +74,7 @@
       "title": "欧盟因「成瘾性」对 TikTok 开出 19.1 亿欧元罚单，TikTok 称将上诉，如何看待这一处罚？",
       "category": "society",
       "hotScore": 0.75,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.7893,
       "sources": [
@@ -146,75 +89,37 @@
       "url": ""
     },
     {
-      "id": "evt-11000000",
-      "title": "国家统计局：11月全国城镇不包含在校生16-24岁劳动力失业率为16.7%，连续三个月下降",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7783,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 4,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34723182"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34723182"
-    },
-    {
-      "id": "evt-60000000",
-      "title": "劲牌全员涨薪6千元 每周工作4天半",
-      "category": "society",
-      "hotScore": 0.72,
+      "id": "evt-24000000",
+      "title": "英伟达市值暴涨2.4万亿元",
+      "category": "economy",
+      "hotScore": 0.85,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7773,
+      "totalScore": 0.8293,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%8A%B2%E7%89%8C%E5%85%A8%E5%91%98%E6%B6%A8%E8%96%AA6%E5%8D%83%E5%85%83+%E6%AF%8F%E5%91%A8%E5%B7%A5%E4%BD%9C4%E5%A4%A9%E5%8D%8A&sa=fyb_news"
+          "channel": "toutiao",
+          "rank": 1,
+          "hot": 23944650,
+          "url": "https://www.toutiao.com/trending/7720408222871326227/"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%8A%B2%E7%89%8C%E5%85%A8%E5%91%98%E6%B6%A8%E8%96%AA6%E5%8D%83%E5%85%83+%E6%AF%8F%E5%91%A8%E5%B7%A5%E4%BD%9C4%E5%A4%A9%E5%8D%8A&sa=fyb_news"
-    },
-    {
-      "id": "evt-20000000",
-      "title": "如何看待湖北劲牌宣布 2027 年起全员每周工作 4.5 天、年涨薪 6000 元且不裁员，称这是 AI 带来的红利？",
-      "category": "society",
-      "hotScore": 0.7125,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7743,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 2,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
+      "url": "https://www.toutiao.com/trending/7720408222871326227/"
     },
     {
       "id": "evt-58000000",
       "title": "“甘肃定西发生5.8级地震”不实",
       "category": "society",
       "hotScore": 0.3825,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 1,
       "totalScore": 0.753,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 12,
-          "hot": 5447492,
+          "hot": 7970481,
           "url": "https://www.toutiao.com/trending/7720115680300892211/"
         },
         {
@@ -228,30 +133,30 @@
       "url": "https://www.toutiao.com/trending/7720115680300892211/"
     },
     {
-      "id": "evt-10000000",
-      "title": "自称捐款100万实际捐0.1元男子被拘",
+      "id": "evt-13500000",
+      "title": "山东13岁少年被控杀害5岁男孩案将一审宣判",
       "category": "society",
-      "hotScore": 0.64,
+      "hotScore": 0.6375,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7453,
+      "totalScore": 0.7443,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 5,
+          "channel": "thepaper",
+          "rank": 6,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E8%87%AA%E7%A7%B0%E6%8D%90%E6%AC%BE100%E4%B8%87%E5%AE%9E%E9%99%85%E6%8D%900.1%E5%85%83%E7%94%B7%E5%AD%90%E8%A2%AB%E6%8B%98&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34713463"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E8%87%AA%E7%A7%B0%E6%8D%90%E6%AC%BE100%E4%B8%87%E5%AE%9E%E9%99%85%E6%8D%900.1%E5%85%83%E7%94%B7%E5%AD%90%E8%A2%AB%E6%8B%98&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34713463"
     },
     {
-      "id": "evt-40000000",
-      "title": "以军误击致联合国 4 名维和人员死亡，以军称系炮弹偏离目标所致，其行为将受到哪些处置？",
+      "id": "evt-xqcclau0",
+      "title": "如何看待 xQc 用 Claude 「咆哮式编程」做游戏？",
       "category": "society",
       "hotScore": 0.6,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.7293,
       "sources": [
@@ -266,42 +171,118 @@
       "url": ""
     },
     {
-      "id": "evt-39000000",
-      "title": "莎拉39岁弟弟或接棒参加菲大选",
+      "id": "evt-40000000",
+      "title": "孩子被错抱近4年 当事人发声",
       "category": "society",
-      "hotScore": 0.595,
-      "freshness": 0.9999,
+      "hotScore": 0.5525,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7272,
+      "totalScore": 0.7103,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 7,
-          "hot": 8981396,
-          "url": "https://www.toutiao.com/trending/7719798853004116022/"
+          "rank": 8,
+          "hot": 11890561,
+          "url": "https://www.toutiao.com/trending/7720163496885486118/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7719798853004116022/"
+      "url": "https://www.toutiao.com/trending/7720163496885486118/"
     },
     {
-      "id": "evt-50000000",
-      "title": "如何看待《复仇者联盟 5》正片末尾的「史塔克彩蛋」，《复仇者联盟 6》的剧情可能会如何展开？",
+      "id": "evt-apple000",
+      "title": "苹果收紧Apple账户限制",
       "category": "society",
-      "hotScore": 0.5625,
-      "freshness": 0.9999,
+      "hotScore": 0.51,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7143,
+      "totalScore": 0.6933,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 9,
+          "hot": 10759024,
+          "url": "https://www.toutiao.com/trending/7720253570893906483/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720253570893906483/"
+    },
+    {
+      "id": "evt-deeps000",
+      "title": "从实测结果来看，Deepseek v4.1 flash 1214 究竟怎么样？",
+      "category": "society",
+      "hotScore": 0.4875,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6843,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 6,
+          "rank": 8,
           "hot": 0,
           "url": ""
         }
       ],
       "summary": "",
       "url": ""
+    },
+    {
+      "id": "evt-a0000000",
+      "title": "昨夜外围大涨 A股早盘如何应对",
+      "category": "society",
+      "hotScore": 0.4675,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6763,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 10,
+          "hot": 9735168,
+          "url": "https://www.toutiao.com/trending/7720403648065110579/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720403648065110579/"
+    },
+    {
+      "id": "evt-ai220000",
+      "title": "AI用22分钟破解打马赛克的聊天记录",
+      "category": "society",
+      "hotScore": 0.44,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6653,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=AI%E7%94%A822%E5%88%86%E9%92%9F%E7%A0%B4%E8%A7%A3%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=AI%E7%94%A822%E5%88%86%E9%92%9F%E7%A0%B4%E8%A7%A3%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95&sa=fyb_news"
+    },
+    {
+      "id": "evt-39000000",
+      "title": "莎拉39岁弟弟或接棒参加菲大选",
+      "category": "society",
+      "hotScore": 0.425,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6593,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 11,
+          "hot": 8808744,
+          "url": "https://www.toutiao.com/trending/7719798853004116022/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7719798853004116022/"
     }
   ]
 }
