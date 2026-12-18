@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:05:16.002Z",
+  "generatedAt": "2026-12-18T07:30:02.613Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,28 +8,22 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "特朗普的否决被否决",
+      "title": "今冬首个暴雪橙警来了",
       "category": "society",
-      "hotScore": 0.68,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.872,
+      "hotScore": 0.85,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 5,
-          "hot": 16050578,
-          "url": "https://www.toutiao.com/trending/7720350558285070886/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E5%90%A6%E5%86%B3&sa=fyb_news"
+          "rank": 1,
+          "hot": 31406860,
+          "url": "https://www.toutiao.com/trending/7720466882620476978/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720350558285070886/"
+      "url": "https://www.toutiao.com/trending/7720466882620476978/"
     },
     {
       "id": "evt-11000000",
@@ -51,8 +45,27 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34723182"
     },
     {
-      "id": "evt-g2000000",
-      "title": "习近平主席的G20峰会时间",
+      "id": "evt-20000000",
+      "title": "李斌：明年计划部署近200家线下门店",
+      "category": "society",
+      "hotScore": 0.8075,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.8123,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 2,
+          "hot": 28418102,
+          "url": "https://www.toutiao.com/trending/7720047808249643529/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720047808249643529/"
+    },
+    {
+      "id": "evt-20260000",
+      "title": "2026年中美元首互动的重要时刻",
       "category": "society",
       "hotScore": 0.8,
       "freshness": 1,
@@ -63,87 +76,24 @@
           "channel": "baidu",
           "rank": 1,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E9%97%B4&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=2026%E5%B9%B4%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E4%BA%92%E5%8A%A8%E7%9A%84%E9%87%8D%E8%A6%81%E6%97%B6%E5%88%BB&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E9%97%B4&sa=fyb_news"
-    },
-    {
-      "id": "evt-tikto000",
-      "title": "欧盟因「成瘾性」对 TikTok 开出 19.1 亿欧元罚单，TikTok 称将上诉，如何看待这一处罚？",
-      "category": "society",
-      "hotScore": 0.75,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7893,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 1,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-24000000",
-      "title": "英伟达市值暴涨2.4万亿元",
-      "category": "economy",
-      "hotScore": 0.85,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.8293,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 1,
-          "hot": 23944650,
-          "url": "https://www.toutiao.com/trending/7720408222871326227/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720408222871326227/"
-    },
-    {
-      "id": "evt-58000000",
-      "title": "“甘肃定西发生5.8级地震”不实",
-      "category": "society",
-      "hotScore": 0.3825,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.753,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 12,
-          "hot": 7970481,
-          "url": "https://www.toutiao.com/trending/7720115680300892211/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 12,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%94%98%E8%82%83%E5%AE%9A%E8%A5%BF%E5%8F%91%E7%94%9F5.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720115680300892211/"
+      "url": "https://m.baidu.com/s?word=2026%E5%B9%B4%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E4%BA%92%E5%8A%A8%E7%9A%84%E9%87%8D%E8%A6%81%E6%97%B6%E5%88%BB&sa=fyb_news"
     },
     {
       "id": "evt-13500000",
       "title": "山东13岁少年被控杀害5岁男孩案将一审宣判",
       "category": "society",
-      "hotScore": 0.6375,
+      "hotScore": 0.7225,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7443,
+      "totalScore": 0.7783,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 6,
+          "rank": 4,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34713463"
         }
@@ -152,8 +102,46 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34713463"
     },
     {
-      "id": "evt-xqcclau0",
-      "title": "如何看待 xQc 用 Claude 「咆哮式编程」做游戏？",
+      "id": "evt-15000000",
+      "title": "林肯把豪华车卖进15万元级仍没销量",
+      "category": "society",
+      "hotScore": 0.72,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7773,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E6%9E%97%E8%82%AF%E6%8A%8A%E8%B1%AA%E5%8D%8E%E8%BD%A6%E5%8D%96%E8%BF%9B15%E4%B8%87%E5%85%83%E7%BA%A7%E4%BB%8D%E6%B2%A1%E9%94%80%E9%87%8F&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E6%9E%97%E8%82%AF%E6%8A%8A%E8%B1%AA%E5%8D%8E%E8%BD%A6%E5%8D%96%E8%BF%9B15%E4%B8%87%E5%85%83%E7%BA%A7%E4%BB%8D%E6%B2%A1%E9%94%80%E9%87%8F&sa=fyb_news"
+    },
+    {
+      "id": "evt-10000000",
+      "title": "人民日报谈百万捐款实为1毛",
+      "category": "society",
+      "hotScore": 0.68,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 5,
+          "hot": 21052648,
+          "url": "https://www.toutiao.com/trending/7719845833092661267/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7719845833092661267/"
+    },
+    {
+      "id": "evt-z6000000",
+      "title": "如何看待腾势 Z 纽北取得 6 分 50 秒 964 成绩，跻身最速量产电动车？",
       "category": "society",
       "hotScore": 0.6,
       "freshness": 1,
@@ -171,55 +159,36 @@
       "url": ""
     },
     {
-      "id": "evt-40000000",
-      "title": "孩子被错抱近4年 当事人发声",
+      "id": "evt-18000000",
+      "title": "言短意长｜高铁超过180天不能开发票，依据何在？",
       "category": "society",
-      "hotScore": 0.5525,
+      "hotScore": 0.595,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7103,
+      "totalScore": 0.7273,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 8,
-          "hot": 11890561,
-          "url": "https://www.toutiao.com/trending/7720163496885486118/"
+          "channel": "thepaper",
+          "rank": 7,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34721519"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720163496885486118/"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34721519"
     },
     {
-      "id": "evt-apple000",
-      "title": "苹果收紧Apple账户限制",
+      "id": "evt-levent14",
+      "title": "怎么看 Levent 把 1450 万行代码混淆，称 AI 能看懂，引发大规模联署谴责他的反科学行为？",
       "category": "society",
-      "hotScore": 0.51,
+      "hotScore": 0.5625,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6933,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 9,
-          "hot": 10759024,
-          "url": "https://www.toutiao.com/trending/7720253570893906483/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720253570893906483/"
-    },
-    {
-      "id": "evt-deeps000",
-      "title": "从实测结果来看，Deepseek v4.1 flash 1214 究竟怎么样？",
-      "category": "society",
-      "hotScore": 0.4875,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6843,
+      "totalScore": 0.7143,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 8,
+          "rank": 6,
           "hot": 0,
           "url": ""
         }
@@ -228,61 +197,23 @@
       "url": ""
     },
     {
-      "id": "evt-a0000000",
-      "title": "昨夜外围大涨 A股早盘如何应对",
+      "id": "evt-h2000000",
+      "title": "贝森特称：未来比 H200 更先进芯片或卖给中国，英伟达涨近 12%，大空头伯里已买英伟达看涨期权，怎么看？",
       "category": "society",
-      "hotScore": 0.4675,
+      "hotScore": 0.525,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6763,
+      "totalScore": 0.6993,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 10,
-          "hot": 9735168,
-          "url": "https://www.toutiao.com/trending/7720403648065110579/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720403648065110579/"
-    },
-    {
-      "id": "evt-ai220000",
-      "title": "AI用22分钟破解打马赛克的聊天记录",
-      "category": "society",
-      "hotScore": 0.44,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6653,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 10,
+          "channel": "zhihu",
+          "rank": 7,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=AI%E7%94%A822%E5%88%86%E9%92%9F%E7%A0%B4%E8%A7%A3%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95&sa=fyb_news"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=AI%E7%94%A822%E5%88%86%E9%92%9F%E7%A0%B4%E8%A7%A3%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95&sa=fyb_news"
-    },
-    {
-      "id": "evt-39000000",
-      "title": "莎拉39岁弟弟或接棒参加菲大选",
-      "category": "society",
-      "hotScore": 0.425,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6593,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 11,
-          "hot": 8808744,
-          "url": "https://www.toutiao.com/trending/7719798853004116022/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7719798853004116022/"
+      "url": ""
     }
   ]
 }
