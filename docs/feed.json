@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:13:10.310Z",
+  "generatedAt": "2026-12-19T00:57:23.361Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,80 +7,137 @@
   },
   "feed": [
     {
+      "id": "evt-10000000",
+      "title": "章莹颖遇害近10年连头发都找不到",
+      "category": "society",
+      "hotScore": 0.64,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.856,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 6,
+          "hot": 6056781,
+          "url": "https://www.toutiao.com/trending/7720636863791071771/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B3%E8%BF%9110%E5%B9%B4%E8%BF%9E%E5%A4%B4%E5%8F%91%E9%83%BD%E6%89%BE%E4%B8%8D%E5%88%B0&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720636863791071771/"
+    },
+    {
       "id": "evt-00000000",
-      "title": "中纪委连打两“虎”",
+      "title": "南方冷得入心入肺",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.94,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 8873415,
-          "url": "https://www.toutiao.com/trending/7720606975880970778/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E7%BA%AA%E5%A7%94%E8%BF%9E%E6%89%93%E4%B8%A4%E2%80%9C%E8%99%8E%E2%80%9D&sa=fyb_news"
+          "hot": 9985945,
+          "url": "https://www.toutiao.com/trending/7719912530030215222/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720606975880970778/"
+      "url": "https://www.toutiao.com/trending/7719912530030215222/"
     },
     {
-      "id": "evt-72000000",
-      "title": "日本7.2级强震画面：监控镜头明显晃动",
+      "id": "evt-40000000",
+      "title": "外交部连发4个严重",
       "category": "society",
-      "hotScore": 0.8075,
+      "hotScore": 0.76,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.8123,
+      "totalScore": 0.7933,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 2,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%A4%96%E4%BA%A4%E9%83%A8%E8%BF%9E%E5%8F%914%E4%B8%AA%E4%B8%A5%E9%87%8D&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%A4%96%E4%BA%A4%E9%83%A8%E8%BF%9E%E5%8F%914%E4%B8%AA%E4%B8%A5%E9%87%8D&sa=fyb_news"
+    },
+    {
+      "id": "evt-12000000",
+      "title": "济南-1℃为何体感温度堪比-20℃",
+      "category": "society",
+      "hotScore": 0.7225,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7783,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 2,
-          "hot": 8028998,
-          "url": "https://www.toutiao.com/trending/7720642398094626358/"
+          "rank": 4,
+          "hot": 7397770,
+          "url": "https://www.toutiao.com/trending/7720627426325348891/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720642398094626358/"
+      "url": "https://www.toutiao.com/trending/7720627426325348891/"
     },
     {
-      "id": "evt-isc20270",
-      "title": "如何看待 ISC 2027（国际超算竞赛）主办方静默移除所有入围的中国大陆高校队伍？",
-      "category": "society",
-      "hotScore": 0.7125,
+      "id": "evt-50000000",
+      "title": "如果《复联 5》按原计划拍成康之王朝，观感会不会好很多？因演员风波舍弃征服者康主线，对 MCU 影响有多大？",
+      "category": "entertainment",
+      "hotScore": 0.525,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7743,
+      "totalScore": 0.6993,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 2,
+          "rank": 7,
           "hot": 0,
           "url": ""
         }
       ],
       "summary": "",
       "url": ""
+    },
+    {
+      "id": "evt-25000000",
+      "title": "多地鼓励休一周休2.5天",
+      "category": "society",
+      "hotScore": 0.72,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7773,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E9%BC%93%E5%8A%B1%E4%BC%91%E4%B8%80%E5%91%A8%E4%BC%912.5%E5%A4%A9&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E9%BC%93%E5%8A%B1%E4%BC%91%E4%B8%80%E5%91%A8%E4%BC%912.5%E5%A4%A9&sa=fyb_news"
     },
     {
       "id": "evt-googlede",
       "title": "如何评价 Google DeepMind 于 12 月 18 日发布的新通用模型 Gemini Helium？",
       "category": "society",
-      "hotScore": 0.6375,
+      "hotScore": 0.675,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7443,
+      "totalScore": 0.7593,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 4,
+          "rank": 3,
           "hot": 0,
           "url": ""
         }
@@ -89,27 +146,27 @@
       "url": ""
     },
     {
-      "id": "evt-s0000000",
-      "title": "新一代梅赛德斯-奔驰S级轿车正式上市",
-      "category": "economy",
-      "hotScore": 0.51,
+      "id": "evt-36000000",
+      "title": "3元一条的差评拖垮60万小店",
+      "category": "society",
+      "hotScore": 0.6,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6933,
+      "totalScore": 0.7293,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 9,
-          "hot": 3987082,
-          "url": "https://www.toutiao.com/trending/7720611970247918118/"
+          "channel": "baidu",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=3%E5%85%83%E4%B8%80%E6%9D%A1%E7%9A%84%E5%B7%AE%E8%AF%84%E6%8B%96%E5%9E%AE60%E4%B8%87%E5%B0%8F%E5%BA%97&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720611970247918118/"
+      "url": "https://m.baidu.com/s?word=3%E5%85%83%E4%B8%80%E6%9D%A1%E7%9A%84%E5%B7%AE%E8%AF%84%E6%8B%96%E5%9E%AE60%E4%B8%87%E5%B0%8F%E5%BA%97&sa=fyb_news"
     },
     {
-      "id": "evt-70000000",
-      "title": "日本北海道附近海域发生 7.2 级地震，目前情况如何？震感强烈吗？",
+      "id": "evt-20270000",
+      "title": "2027 考研初试开考，今年共有 347 万人报名，你有什么话想送给今年的考研人？",
       "category": "society",
       "hotScore": 0.6,
       "freshness": 1,
@@ -127,17 +184,36 @@
       "url": ""
     },
     {
-      "id": "evt-50000000",
-      "title": "如何评价《复仇者联盟 5》上映首日，国内上百万人退票，大盘退票率 16%？这个比例在院线里属于什么水平？",
+      "id": "evt-72000000",
+      "title": "日本7.2级强震：监控镜头明显晃动",
       "category": "society",
-      "hotScore": 0.5625,
+      "hotScore": 0.5525,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7103,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 8,
+          "hot": 4958873,
+          "url": "https://www.toutiao.com/trending/7720642398094626358/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720642398094626358/"
+    },
+    {
+      "id": "evt-20210000",
+      "title": "羽毛球沿用近 20 年的 21 分制将取消，2027 年换成 15 分制，你看好这次改革吗？将给羽毛球带来哪些变化？",
+      "category": "society",
+      "hotScore": 0.45,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7143,
+      "totalScore": 0.6693,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 6,
+          "rank": 9,
           "hot": 0,
           "url": ""
         }
@@ -146,23 +222,23 @@
       "url": ""
     },
     {
-      "id": "evt-98500000",
-      "title": "大多数985高校已本研倒挂",
+      "id": "evt-90000000",
+      "title": "“成都简阳茶楼伤人案致9死”不实",
       "category": "society",
-      "hotScore": 0.52,
-      "freshness": 1,
+      "hotScore": 0.425,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.6973,
+      "totalScore": 0.6593,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 8,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%A4%9A%E6%95%B0985%E9%AB%98%E6%A0%A1%E5%B7%B2%E6%9C%AC%E7%A0%94%E5%80%92%E6%8C%82&sa=fyb_news"
+          "channel": "toutiao",
+          "rank": 11,
+          "hot": 3673623,
+          "url": "https://www.toutiao.com/trending/7720489028394647595/"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%A4%9A%E6%95%B0985%E9%AB%98%E6%A0%A1%E5%B7%B2%E6%9C%AC%E7%A0%94%E5%80%92%E6%8C%82&sa=fyb_news"
+      "url": "https://www.toutiao.com/trending/7720489028394647595/"
     }
   ]
 }
