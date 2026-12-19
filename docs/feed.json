@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:58:11.641Z",
+  "generatedAt": "2026-12-19T20:51:47.090Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,23 +7,23 @@
   },
   "feed": [
     {
-      "id": "evt-11000000",
-      "title": "男子将烟气吹进瓶中11天瓶内挂满油垢",
+      "id": "evt-98500000",
+      "title": "多数985高校已出现本研倒挂现象",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 1,
       "totalScore": 0.94,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 15054818,
-          "url": "https://www.toutiao.com/trending/7720595125084144179/"
+          "hot": 15546687,
+          "url": "https://www.toutiao.com/trending/7720818658071364147/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720595125084144179/"
+      "url": "https://www.toutiao.com/trending/7720818658071364147/"
     },
     {
       "id": "evt-20270000",
@@ -64,42 +64,23 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34734335"
     },
     {
-      "id": "evt-10000000",
-      "title": "博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？",
-      "category": "society",
-      "hotScore": 0.75,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.9,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 1,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-98500000",
-      "title": "多数985高校已出现本研倒挂现象",
+      "id": "evt-11000000",
+      "title": "男子将烟气吹进瓶中11天瓶内挂满油垢",
       "category": "society",
       "hotScore": 0.7225,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 1,
       "totalScore": 0.889,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 4,
-          "hot": 11152883,
-          "url": "https://www.toutiao.com/trending/7720818658071364147/"
+          "hot": 11517269,
+          "url": "https://www.toutiao.com/trending/7720595125084144179/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720818658071364147/"
+      "url": "https://www.toutiao.com/trending/7720595125084144179/"
     },
     {
       "id": "evt-00400000",
@@ -121,27 +102,27 @@
       "url": ""
     },
     {
-      "id": "evt-25000000",
-      "title": "多地鼓励一周休2.5天",
+      "id": "evt-deepseek",
+      "title": "怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？",
       "category": "society",
-      "hotScore": 0.68,
+      "hotScore": 0.675,
       "freshness": 1,
       "crossSource": 1,
-      "totalScore": 0.872,
+      "totalScore": 0.87,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 5,
-          "hot": 10091546,
-          "url": "https://www.toutiao.com/trending/7720214222348714003/"
+          "channel": "zhihu",
+          "rank": 3,
+          "hot": 0,
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720214222348714003/"
+      "url": ""
     },
     {
-      "id": "evt-deepseek",
-      "title": "怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？",
+      "id": "evt-10000000",
+      "title": "博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？",
       "category": "society",
       "hotScore": 0.6375,
       "freshness": 1,
@@ -159,17 +140,36 @@
       "url": ""
     },
     {
+      "id": "evt-58000000",
+      "title": "导演魏东去世 享年58岁",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.84,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news"
+    },
+    {
       "id": "evt-88000000",
       "title": "未来一周日本发生8级或8级以上大地震概率提高，中领馆提醒",
       "category": "society",
-      "hotScore": 0.6375,
+      "hotScore": 0.595,
       "freshness": 1,
       "crossSource": 1,
-      "totalScore": 0.855,
+      "totalScore": 0.838,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 6,
+          "rank": 7,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
         }
@@ -178,46 +178,8 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
     },
     {
-      "id": "evt-40000000",
-      "title": "正常城市通勤，一个月 400-500 的油费，有必要换电车吗？",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.84,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 5,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-50000000",
-      "title": "如何评价《复仇者联盟 5》中刘思慕饰演的尚气？",
-      "category": "society",
-      "hotScore": 0.5625,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.825,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 6,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-58000000",
-      "title": "导演魏东去世 享年58岁",
+      "id": "evt-80000000",
+      "title": "日本约80人代表团明起访华",
       "category": "society",
       "hotScore": 0.56,
       "freshness": 1,
@@ -228,11 +190,30 @@
           "channel": "baidu",
           "rank": 7,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E7%BA%A680%E4%BA%BA%E4%BB%A3%E8%A1%A8%E5%9B%A2%E6%98%8E%E8%B5%B7%E8%AE%BF%E5%8D%8E&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E7%BA%A680%E4%BA%BA%E4%BB%A3%E8%A1%A8%E5%9B%A2%E6%98%8E%E8%B5%B7%E8%AE%BF%E5%8D%8E&sa=fyb_news"
+    },
+    {
+      "id": "evt-50000000",
+      "title": "如何评价《复仇者联盟 5》中刘思慕饰演的尚气？",
+      "category": "society",
+      "hotScore": 0.525,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.81,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 7,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
     },
     {
       "id": "evt-27000000",
@@ -254,23 +235,23 @@
       "url": "https://m.baidu.com/s?word=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4&sa=fyb_news"
     },
     {
-      "id": "evt-36000000",
-      "title": "3元一条差评搞垮60万小店",
+      "id": "evt-25000000",
+      "title": "多地鼓励一周休2.5天",
       "category": "society",
       "hotScore": 0.51,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 1,
       "totalScore": 0.804,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 9,
-          "hot": 6764565,
-          "url": "https://www.toutiao.com/trending/7720490001271783467/"
+          "hot": 6985577,
+          "url": "https://www.toutiao.com/trending/7720214222348714003/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720490001271783467/"
+      "url": "https://www.toutiao.com/trending/7720214222348714003/"
     },
     {
       "id": "evt-30000000",
@@ -290,6 +271,25 @@
       ],
       "summary": "",
       "url": "https://www.thepaper.cn/newsDetail_forward_34739324"
+    },
+    {
+      "id": "evt-davi0000",
+      "title": "如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？",
+      "category": "society",
+      "hotScore": 0.4875,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.795,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 8,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
     }
   ]
 }
