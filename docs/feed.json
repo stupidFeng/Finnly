@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:11:44.326Z",
+  "generatedAt": "2026-12-19T13:41:54.145Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,61 +7,49 @@
   },
   "feed": [
     {
-      "id": "evt-10000000",
-      "title": "江淮汽车交了200亿“学费”",
+      "id": "evt-98500000",
+      "title": "多数985高校已出现本研倒挂现象",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.94,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 13732652,
-          "url": "https://www.toutiao.com/trending/7720874624900140580/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E4%BA%A4%E4%BA%86200%E4%BA%BF%E2%80%9C%E5%AD%A6%E8%B4%B9%E2%80%9D&sa=fyb_news"
+          "hot": 12099423,
+          "url": "https://www.toutiao.com/trending/7720818658071364147/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720874624900140580/"
+      "url": "https://www.toutiao.com/trending/7720818658071364147/"
     },
     {
       "id": "evt-00000000",
-      "title": "人民日报评尊界事件",
+      "title": "周大福回应内地门店数量减少：更注重质量而非数量，不同产品组合应对金价波动",
       "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.889,
+      "hotScore": 0.85,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 4,
-          "hot": 10173399,
-          "url": "https://www.toutiao.com/trending/7720160975017525284/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 10,
+          "channel": "thepaper",
+          "rank": 1,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E5%B0%8A%E7%95%8C%E4%BA%8B%E4%BB%B6&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34730481"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720160975017525284/"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34730481"
     },
     {
       "id": "evt-20270000",
       "title": "2027年硕士研究生考试今日开考，这些新变化值得关注",
       "category": "society",
       "hotScore": 0.765,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.7953,
       "sources": [
@@ -76,11 +64,30 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34732981"
     },
     {
-      "id": "evt-c0000000",
-      "title": "路易吉因枪杀美医保巨头 CEO 被判 35 年监禁，如何解读这一判决？",
+      "id": "evt-80000000",
+      "title": "日本发生8级或以上大地震概率提高",
       "category": "society",
+      "hotScore": 0.76,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7933,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 2,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98&sa=fyb_news"
+    },
+    {
+      "id": "evt-50000000",
+      "title": "复联 5 口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？",
+      "category": "entertainment",
       "hotScore": 0.675,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.7593,
       "sources": [
@@ -95,17 +102,17 @@
       "url": ""
     },
     {
-      "id": "evt-50000000",
-      "title": "复联 5 口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？",
-      "category": "entertainment",
-      "hotScore": 0.5625,
-      "freshness": 0.9999,
+      "id": "evt-c0000000",
+      "title": "路易吉因枪杀美医保巨头 CEO 被判 35 年监禁，如何解读这一判决？",
+      "category": "society",
+      "hotScore": 0.75,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7143,
+      "totalScore": 0.7893,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 6,
+          "rank": 1,
           "hot": 0,
           "url": ""
         }
@@ -114,11 +121,131 @@
       "url": ""
     },
     {
-      "id": "evt-98500000",
-      "title": "大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？",
+      "id": "evt-25000000",
+      "title": "多地鼓励一周休2.5天",
+      "category": "society",
+      "hotScore": 0.44,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.776,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 15,
+          "hot": 2983681,
+          "url": "https://www.toutiao.com/trending/7720214222348714003/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E9%BC%93%E5%8A%B1%E4%B8%80%E5%91%A8%E4%BC%912.5%E5%A4%A9&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720214222348714003/"
+    },
+    {
+      "id": "evt-10000000",
+      "title": "博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？",
+      "category": "society",
+      "hotScore": 0.7125,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7743,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 2,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-40000000",
+      "title": "正常城市通勤，一个月 400-500 的油费，有必要换电车吗？",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 5,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-36000000",
+      "title": "3元一条差评搞垮60万小店",
+      "category": "society",
+      "hotScore": 0.595,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7273,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 7,
+          "hot": 6640304,
+          "url": "https://www.toutiao.com/trending/7720490001271783467/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720490001271783467/"
+    },
+    {
+      "id": "evt-58000000",
+      "title": "导演魏东去世 享年58岁",
+      "category": "society",
+      "hotScore": 0.56,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7133,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 7,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news"
+    },
+    {
+      "id": "evt-11000000",
+      "title": "男子将烟气吹进瓶中11天瓶内挂满油垢",
+      "category": "society",
+      "hotScore": 0.5525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7103,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 8,
+          "hot": 6008395,
+          "url": "https://www.toutiao.com/trending/7720595125084144179/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720595125084144179/"
+    },
+    {
+      "id": "evt-deepseek",
+      "title": "怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？",
       "category": "society",
       "hotScore": 0.525,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.6993,
       "sources": [
@@ -133,75 +260,37 @@
       "url": ""
     },
     {
-      "id": "evt-anthropi",
-      "title": "如何评价 Anthropic 公司发布的编程语言 Rattle？",
+      "id": "evt-88000000",
+      "title": "未来一周日本发生8级或8级以上大地震概率提高，中领馆提醒",
       "category": "society",
-      "hotScore": 0.4875,
-      "freshness": 0.9999,
+      "hotScore": 0.51,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6843,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 8,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-23000000",
-      "title": "男子欠债2300万不还却租住豪宅、乘飞机出行，因拒执罪获刑",
-      "category": "society",
-      "hotScore": 0.4675,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.6763,
+      "totalScore": 0.6933,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 10,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34732794"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34732794"
-    },
-    {
-      "id": "evt-geminihe",
-      "title": "如何评价 Gemini Helium(氦)？",
-      "category": "society",
-      "hotScore": 0.45,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.6693,
-      "sources": [
-        {
-          "channel": "zhihu",
           "rank": 9,
           "hot": 0,
-          "url": ""
+          "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
     },
     {
       "id": "evt-90000000",
       "title": "“成都简阳茶楼伤人案致9死”不实",
       "category": "society",
       "hotScore": 0.425,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.6593,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 11,
-          "hot": 5051960,
+          "hot": 4451129,
           "url": "https://www.toutiao.com/trending/7720489028394647595/"
         }
       ],
