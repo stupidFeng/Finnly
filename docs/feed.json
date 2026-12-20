@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:21:14.919Z",
+  "generatedAt": "2026-12-20T13:56:17.448Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,80 +7,36 @@
   },
   "feed": [
     {
-      "id": "evt-00000000",
-      "title": "养老金明年将适当提高",
+      "id": "evt-60000000",
+      "title": "60人涉宰销病猪被采取强制措施",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 1,
       "totalScore": 0.94,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 8989101,
-          "url": "https://www.toutiao.com/trending/7720146602496933939/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 11,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%85%BB%E8%80%81%E9%87%91%E6%98%8E%E5%B9%B4%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98&sa=fyb_news"
+          "hot": 11563186,
+          "url": "https://www.toutiao.com/trending/7721304624396766730/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720146602496933939/"
-    },
-    {
-      "id": "evt-27180000",
-      "title": "挣2.7亿发1.8亿老板：我来了就发钱",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.8123,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 2,
-          "hot": 8133675,
-          "url": "https://www.toutiao.com/trending/7720469671031455787/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720469671031455787/"
-    },
-    {
-      "id": "evt-blacklig",
-      "title": "如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？",
-      "category": "society",
-      "hotScore": 0.75,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7893,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 1,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
+      "url": "https://www.toutiao.com/trending/7721304624396766730/"
     },
     {
       "id": "evt-1010c000",
       "title": "停赛10场、罚款10万元！CBA重罚陈广川",
       "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7783,
+      "hotScore": 0.85,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.94,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 4,
+          "rank": 1,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34743873"
         }
@@ -89,13 +45,70 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34743873"
     },
     {
-      "id": "evt-deepseek3fs",
-      "title": "DeepSeek 3FS 出来了，大伙咋评价？",
+      "id": "evt-00000000",
+      "title": "养老金明年将适当提高",
+      "category": "society",
+      "hotScore": 0.8075,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.923,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 2,
+          "hot": 10462804,
+          "url": "https://www.toutiao.com/trending/7720146602496933939/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720146602496933939/"
+    },
+    {
+      "id": "evt-20270000",
+      "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+      "category": "society",
+      "hotScore": 0.8075,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.923,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 2,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34747239"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34747239"
+    },
+    {
+      "id": "evt-11800000",
+      "title": "花1180元请母亲看演唱会被遮挡",
+      "category": "entertainment",
+      "hotScore": 0.48,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.792,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 9,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E8%8A%B11180%E5%85%83%E8%AF%B7%E6%AF%8D%E4%BA%B2%E7%9C%8B%E6%BC%94%E5%94%B1%E4%BC%9A%E8%A2%AB%E9%81%AE%E6%8C%A1&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E8%8A%B11180%E5%85%83%E8%AF%B7%E6%AF%8D%E4%BA%B2%E7%9C%8B%E6%BC%94%E5%94%B1%E4%BC%9A%E8%A2%AB%E9%81%AE%E6%8C%A1&sa=fyb_news"
+    },
+    {
+      "id": "evt-blacklig",
+      "title": "如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？",
       "category": "society",
       "hotScore": 0.7125,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7743,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.885,
       "sources": [
         {
           "channel": "zhihu",
@@ -108,70 +121,127 @@
       "url": ""
     },
     {
-      "id": "evt-88000000",
-      "title": "未来一周日本发生8级或8级以上大地震概率提高，中领馆提醒",
+      "id": "evt-deepseek3fs",
+      "title": "DeepSeek 3FS 出来了，大伙咋评价？",
+      "category": "society",
+      "hotScore": 0.675,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.87,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 3,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-c2890000",
+      "title": "C罗身体年龄28.9岁",
+      "category": "society",
+      "hotScore": 0.64,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.856,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=C%E7%BD%97%E8%BA%AB%E4%BD%93%E5%B9%B4%E9%BE%8428.9%E5%B2%81&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=C%E7%BD%97%E8%BA%AB%E4%BD%93%E5%B9%B4%E9%BE%8428.9%E5%B2%81&sa=fyb_news"
+    },
+    {
+      "id": "evt-10000000",
+      "title": "如果太阳熄灭 1 秒钟的话，地球上会在 8 分 20 秒后黑一秒钟吗？",
       "category": "society",
       "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7443,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.855,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 4,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-40000000",
+      "title": "卸任国家文物局副局长4年后，胡冰通报被查",
+      "category": "society",
+      "hotScore": 0.595,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.838,
       "sources": [
         {
           "channel": "thepaper",
+          "rank": 7,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34748002"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34748002"
+    },
+    {
+      "id": "evt-30000000",
+      "title": "郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？",
+      "category": "society",
+      "hotScore": 0.5625,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.825,
+      "sources": [
+        {
+          "channel": "zhihu",
           "rank": 6,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
+      "url": ""
     },
     {
-      "id": "evt-a0000000",
-      "title": "A股行情展望：向上突破概率偏大",
+      "id": "evt-g2000000",
+      "title": "梅拉尼娅发G20合影高市早苗只露头发",
       "category": "society",
-      "hotScore": 0.5525,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7103,
+      "hotScore": 0.56,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.824,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 8,
-          "hot": 4463855,
-          "url": "https://www.toutiao.com/trending/7721002327787995658/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7721002327787995658/"
-    },
-    {
-      "id": "evt-20270000",
-      "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-      "category": "society",
-      "hotScore": 0.5525,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7103,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 8,
+          "channel": "baidu",
+          "rank": 7,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34747239"
+          "url": "https://m.baidu.com/s?word=%E6%A2%85%E6%8B%89%E5%B0%BC%E5%A8%85%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34747239"
+      "url": "https://m.baidu.com/s?word=%E6%A2%85%E6%8B%89%E5%B0%BC%E5%A8%85%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91&sa=fyb_news"
     },
     {
       "id": "evt-13000000",
       "title": "三年亏超1300亿，光伏还要熬多久？",
       "category": "society",
       "hotScore": 0.51,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6933,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.804,
       "sources": [
         {
           "channel": "thepaper",
@@ -188,9 +258,9 @@
       "title": "为什么学校只教 going to，而口语中从来都是 gonna？",
       "category": "society",
       "hotScore": 0.4875,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6843,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.795,
       "sources": [
         {
           "channel": "zhihu",
@@ -204,31 +274,12 @@
     },
     {
       "id": "evt-12000000",
-      "title": "博主骑行12万公里抵南极大陆",
-      "category": "society",
-      "hotScore": 0.4675,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6763,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 10,
-          "hot": 3654695,
-          "url": "https://www.toutiao.com/trending/7720601880942035482/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720601880942035482/"
-    },
-    {
-      "id": "evt-deepse00",
-      "title": "如何看待网传 DeepSeek 推出申请制闭源网络安全模型 deepseek-flash-security？",
+      "title": "如何评价智谱预计将在 12 月推出约 3 万亿参数的 GLM-5.5？",
       "category": "society",
       "hotScore": 0.45,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6693,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.78,
       "sources": [
         {
           "channel": "zhihu",
@@ -239,25 +290,6 @@
       ],
       "summary": "",
       "url": ""
-    },
-    {
-      "id": "evt-50000000",
-      "title": "《复联5》 信息过载",
-      "category": "society",
-      "hotScore": 0.44,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6653,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 10,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B+%E4%BF%A1%E6%81%AF%E8%BF%87%E8%BD%BD&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B+%E4%BF%A1%E6%81%AF%E8%BF%87%E8%BD%BD&sa=fyb_news"
     }
   ]
 }
