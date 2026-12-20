@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:04:26.557Z",
+  "generatedAt": "2026-12-20T22:56:50.168Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -18,7 +18,7 @@
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 14049120,
+          "hot": 15657062,
           "url": "https://www.toutiao.com/trending/7721378162600316443/"
         }
       ],
@@ -37,7 +37,7 @@
         {
           "channel": "toutiao",
           "rank": 2,
-          "hot": 12712169,
+          "hot": 14167095,
           "url": "https://www.toutiao.com/trending/7721304624396766730/"
         }
       ],
@@ -64,8 +64,8 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34747239"
     },
     {
-      "id": "evt-blacklig",
-      "title": "如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？",
+      "id": "evt-c9190000",
+      "title": "现在怎么没有 C919 的消息了？",
       "category": "society",
       "hotScore": 0.7125,
       "freshness": 0.9999,
@@ -102,8 +102,8 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34748002"
     },
     {
-      "id": "evt-deepseek3fs",
-      "title": "DeepSeek 3FS 出来了，大伙咋评价？",
+      "id": "evt-30000000",
+      "title": "郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？",
       "category": "society",
       "hotScore": 0.675,
       "freshness": 0.9999,
@@ -125,7 +125,7 @@
       "title": "87版红楼梦晴雯饰演者安雯去世",
       "category": "society",
       "hotScore": 0.64,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 1,
       "totalScore": 0.856,
       "sources": [
@@ -140,17 +140,17 @@
       "url": "https://m.baidu.com/s?word=87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E9%A5%B0%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E5%8E%BB%E4%B8%96&sa=fyb_news"
     },
     {
-      "id": "evt-c9190000",
-      "title": "现在怎么没有 C919 的消息了？",
+      "id": "evt-ai000000",
+      "title": "AI 视频对日本动漫的冲击到底有多大？",
       "category": "society",
-      "hotScore": 0.6375,
+      "hotScore": 0.5625,
       "freshness": 0.9999,
       "crossSource": 1,
-      "totalScore": 0.855,
+      "totalScore": 0.825,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 4,
+          "rank": 6,
           "hot": 0,
           "url": ""
         }
@@ -159,17 +159,17 @@
       "url": ""
     },
     {
-      "id": "evt-30000000",
-      "title": "郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？",
+      "id": "evt-20a00000",
+      "title": "歼 -20A 完成无战机实现过的垂直环形机动，该动作实战价值体现在哪些方面？",
       "category": "society",
-      "hotScore": 0.6,
+      "hotScore": 0.525,
       "freshness": 0.9999,
       "crossSource": 1,
-      "totalScore": 0.84,
+      "totalScore": 0.81,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 5,
+          "rank": 7,
           "hot": 0,
           "url": ""
         }
@@ -182,7 +182,7 @@
       "title": "梅拉尼娅发G20合影高市早苗只露头发",
       "category": "society",
       "hotScore": 0.52,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 1,
       "totalScore": 0.808,
       "sources": [
@@ -200,15 +200,15 @@
       "id": "evt-27180000",
       "title": "挣2.7亿发1.8亿老板：我来了就发钱",
       "category": "society",
-      "hotScore": 0.51,
+      "hotScore": 0.4675,
       "freshness": 0.9999,
       "crossSource": 1,
-      "totalScore": 0.804,
+      "totalScore": 0.787,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 9,
-          "hot": 6312676,
+          "rank": 10,
+          "hot": 6365686,
           "url": "https://www.toutiao.com/trending/7720469671031455787/"
         }
       ],
@@ -216,23 +216,23 @@
       "url": "https://www.toutiao.com/trending/7720469671031455787/"
     },
     {
-      "id": "evt-12000000",
-      "title": "如何评价智谱预计将在 12 月推出约 3 万亿参数的 GLM-5.5？",
+      "id": "evt-55000000",
+      "title": "55岁沈阳保洁大叔关掉打赏不带货",
       "category": "society",
-      "hotScore": 0.45,
-      "freshness": 0.9999,
+      "hotScore": 0.44,
+      "freshness": 1,
       "crossSource": 1,
-      "totalScore": 0.78,
+      "totalScore": 0.776,
       "sources": [
         {
-          "channel": "zhihu",
-          "rank": 9,
+          "channel": "baidu",
+          "rank": 10,
           "hot": 0,
-          "url": ""
+          "url": "https://m.baidu.com/s?word=55%E5%B2%81%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%B3%E6%8E%89%E6%89%93%E8%B5%8F%E4%B8%8D%E5%B8%A6%E8%B4%A7&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://m.baidu.com/s?word=55%E5%B2%81%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%B3%E6%8E%89%E6%89%93%E8%B5%8F%E4%B8%8D%E5%B8%A6%E8%B4%A7&sa=fyb_news"
     }
   ]
 }
