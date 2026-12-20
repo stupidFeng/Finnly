@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:16:04.742Z",
+  "generatedAt": "2026-12-20T07:21:14.919Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,60 +8,79 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "吴宜泽晋级苏格兰赛决赛",
+      "title": "养老金明年将适当提高",
+      "category": "society",
+      "hotScore": 0.85,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.94,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 1,
+          "hot": 8989101,
+          "url": "https://www.toutiao.com/trending/7720146602496933939/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 11,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%85%BB%E8%80%81%E9%87%91%E6%98%8E%E5%B9%B4%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720146602496933939/"
+    },
+    {
+      "id": "evt-27180000",
+      "title": "挣2.7亿发1.8亿老板：我来了就发钱",
       "category": "society",
       "hotScore": 0.8075,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.923,
+      "crossSource": 0.6309,
+      "totalScore": 0.8123,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 2,
-          "hot": 10352516,
-          "url": "https://www.toutiao.com/trending/7721159517651602987/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 10,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%99%8B%E7%BA%A7%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%B5%9B%E5%86%B3%E8%B5%9B&sa=fyb_news"
+          "hot": 8133675,
+          "url": "https://www.toutiao.com/trending/7720469671031455787/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7721159517651602987/"
+      "url": "https://www.toutiao.com/trending/7720469671031455787/"
     },
     {
-      "id": "evt-25000000",
-      "title": "多地鼓励一周休2.5天",
+      "id": "evt-blacklig",
+      "title": "如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？",
       "category": "society",
-      "hotScore": 0.68,
+      "hotScore": 0.75,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7613,
+      "totalScore": 0.7893,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 5,
-          "hot": 7669333,
-          "url": "https://www.toutiao.com/trending/7720214222348714003/"
+          "channel": "zhihu",
+          "rank": 1,
+          "hot": 0,
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720214222348714003/"
+      "url": ""
     },
     {
       "id": "evt-1010c000",
       "title": "停赛10场、罚款10万元！CBA重罚陈广川",
       "category": "society",
-      "hotScore": 0.68,
+      "hotScore": 0.7225,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7613,
+      "totalScore": 0.7783,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 5,
+          "rank": 4,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34743873"
         }
@@ -70,8 +89,27 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34743873"
     },
     {
-      "id": "evt-35000000",
-      "title": "泽连斯基感谢日本追加35亿美元援助",
+      "id": "evt-deepseek3fs",
+      "title": "DeepSeek 3FS 出来了，大伙咋评价？",
+      "category": "society",
+      "hotScore": 0.7125,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7743,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 2,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-88000000",
+      "title": "未来一周日本发生8级或8级以上大地震概率提高，中领馆提醒",
       "category": "society",
       "hotScore": 0.6375,
       "freshness": 1,
@@ -79,113 +117,18 @@
       "totalScore": 0.7443,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 6,
-          "hot": 6939499,
-          "url": "https://www.toutiao.com/trending/7720963114124182067/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720963114124182067/"
-    },
-    {
-      "id": "evt-50000000",
-      "title": "罗素兄弟直言《复联 5》不是打安全牌的电影，上映前已清楚哪里会有争议，并深思熟虑过，怎样看待这一表态？",
-      "category": "entertainment",
-      "hotScore": 0.525,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6993,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 7,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-openaiai",
-      "title": "怎么看 OpenAI 用 AI 给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升 116%？",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7443,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 4,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-58000000",
-      "title": "导演魏东去世 享年58岁",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7293,
-      "sources": [
-        {
-          "channel": "baidu",
+          "channel": "thepaper",
           "rank": 6,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
     },
     {
-      "id": "evt-00400000",
-      "title": "「004 型航母」会成为全球史上最大战舰吗？",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7293,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 5,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-98500000",
-      "title": "多数985高校已出现本研倒挂现象",
-      "category": "society",
-      "hotScore": 0.595,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7273,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 7,
-          "hot": 6279118,
-          "url": "https://www.toutiao.com/trending/7720818658071364147/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720818658071364147/"
-    },
-    {
-      "id": "evt-11000000",
-      "title": "男子将烟气吹进瓶中11天瓶内挂满油垢",
+      "id": "evt-a0000000",
+      "title": "A股行情展望：向上突破概率偏大",
       "category": "society",
       "hotScore": 0.5525,
       "freshness": 1,
@@ -195,35 +138,35 @@
         {
           "channel": "toutiao",
           "rank": 8,
-          "hot": 5681581,
-          "url": "https://www.toutiao.com/trending/7720595125084144179/"
+          "hot": 4463855,
+          "url": "https://www.toutiao.com/trending/7721002327787995658/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720595125084144179/"
+      "url": "https://www.toutiao.com/trending/7721002327787995658/"
     },
     {
-      "id": "evt-27000000",
-      "title": "澳门回归27周年",
+      "id": "evt-20270000",
+      "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
       "category": "society",
-      "hotScore": 0.52,
+      "hotScore": 0.5525,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6973,
+      "totalScore": 0.7103,
       "sources": [
         {
-          "channel": "baidu",
+          "channel": "thepaper",
           "rank": 8,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34747239"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34747239"
     },
     {
-      "id": "evt-88000000",
-      "title": "未来一周日本发生8级或8级以上大地震概率提高，中领馆提醒",
+      "id": "evt-13000000",
+      "title": "三年亏超1300亿，光伏还要熬多久？",
       "category": "society",
       "hotScore": 0.51,
       "freshness": 1,
@@ -234,15 +177,34 @@
           "channel": "thepaper",
           "rank": 9,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34743134"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34743134"
     },
     {
-      "id": "evt-30000000",
-      "title": "“一杀成名”的路易吉获刑逾35年：“我陷入邪恶逻辑，别把我当英雄”",
+      "id": "evt-going000",
+      "title": "为什么学校只教 going to，而口语中从来都是 gonna？",
+      "category": "society",
+      "hotScore": 0.4875,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6843,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 8,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-12000000",
+      "title": "博主骑行12万公里抵南极大陆",
       "category": "society",
       "hotScore": 0.4675,
       "freshness": 1,
@@ -250,14 +212,52 @@
       "totalScore": 0.6763,
       "sources": [
         {
-          "channel": "thepaper",
+          "channel": "toutiao",
           "rank": 10,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34739324"
+          "hot": 3654695,
+          "url": "https://www.toutiao.com/trending/7720601880942035482/"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34739324"
+      "url": "https://www.toutiao.com/trending/7720601880942035482/"
+    },
+    {
+      "id": "evt-deepse00",
+      "title": "如何看待网传 DeepSeek 推出申请制闭源网络安全模型 deepseek-flash-security？",
+      "category": "society",
+      "hotScore": 0.45,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6693,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 9,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-50000000",
+      "title": "《复联5》 信息过载",
+      "category": "society",
+      "hotScore": 0.44,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6653,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B+%E4%BF%A1%E6%81%AF%E8%BF%87%E8%BD%BD&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B+%E4%BF%A1%E6%81%AF%E8%BF%87%E8%BD%BD&sa=fyb_news"
     }
   ]
 }
