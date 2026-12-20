@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:51:47.090Z",
+  "generatedAt": "2026-12-20T00:16:04.742Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,46 +7,8 @@
   },
   "feed": [
     {
-      "id": "evt-98500000",
-      "title": "多数985高校已出现本研倒挂现象",
-      "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.94,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 1,
-          "hot": 15546687,
-          "url": "https://www.toutiao.com/trending/7720818658071364147/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720818658071364147/"
-    },
-    {
-      "id": "evt-20270000",
-      "title": "2027年硕士研究生考试今日开考，这些新变化值得关注",
-      "category": "society",
-      "hotScore": 0.85,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.94,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 1,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34732981"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34732981"
-    },
-    {
       "id": "evt-00000000",
-      "title": "言短意长丨要求学生直播带货到晚上10点？教学改革不能跑偏",
+      "title": "吴宜泽晋级苏格兰赛决赛",
       "category": "society",
       "hotScore": 0.8075,
       "freshness": 1,
@@ -54,80 +16,105 @@
       "totalScore": 0.923,
       "sources": [
         {
-          "channel": "thepaper",
+          "channel": "toutiao",
           "rank": 2,
+          "hot": 10352516,
+          "url": "https://www.toutiao.com/trending/7721159517651602987/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 10,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34734335"
+          "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%99%8B%E7%BA%A7%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%B5%9B%E5%86%B3%E8%B5%9B&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34734335"
+      "url": "https://www.toutiao.com/trending/7721159517651602987/"
     },
     {
-      "id": "evt-11000000",
-      "title": "男子将烟气吹进瓶中11天瓶内挂满油垢",
+      "id": "evt-25000000",
+      "title": "多地鼓励一周休2.5天",
       "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.889,
+      "hotScore": 0.68,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 4,
-          "hot": 11517269,
-          "url": "https://www.toutiao.com/trending/7720595125084144179/"
+          "rank": 5,
+          "hot": 7669333,
+          "url": "https://www.toutiao.com/trending/7720214222348714003/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720595125084144179/"
+      "url": "https://www.toutiao.com/trending/7720214222348714003/"
     },
     {
-      "id": "evt-00400000",
-      "title": "「004 型航母」会成为全球史上最大战舰吗？",
+      "id": "evt-1010c000",
+      "title": "停赛10场、罚款10万元！CBA重罚陈广川",
       "category": "society",
-      "hotScore": 0.7125,
+      "hotScore": 0.68,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.885,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
       "sources": [
         {
-          "channel": "zhihu",
-          "rank": 2,
+          "channel": "thepaper",
+          "rank": 5,
           "hot": 0,
-          "url": ""
+          "url": "https://www.thepaper.cn/newsDetail_forward_34743873"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://www.thepaper.cn/newsDetail_forward_34743873"
     },
     {
-      "id": "evt-deepseek",
-      "title": "怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？",
-      "category": "society",
-      "hotScore": 0.675,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.87,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 3,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-10000000",
-      "title": "博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？",
+      "id": "evt-35000000",
+      "title": "泽连斯基感谢日本追加35亿美元援助",
       "category": "society",
       "hotScore": 0.6375,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.855,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 6,
+          "hot": 6939499,
+          "url": "https://www.toutiao.com/trending/7720963114124182067/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720963114124182067/"
+    },
+    {
+      "id": "evt-50000000",
+      "title": "罗素兄弟直言《复联 5》不是打安全牌的电影，上映前已清楚哪里会有争议，并深思熟虑过，怎样看待这一表态？",
+      "category": "entertainment",
+      "hotScore": 0.525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6993,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 7,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-openaiai",
+      "title": "怎么看 OpenAI 用 AI 给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升 116%？",
+      "category": "society",
+      "hotScore": 0.6375,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
       "sources": [
         {
           "channel": "zhihu",
@@ -145,8 +132,8 @@
       "category": "society",
       "hotScore": 0.6,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.84,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
       "sources": [
         {
           "channel": "baidu",
@@ -159,55 +146,17 @@
       "url": "https://m.baidu.com/s?word=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news"
     },
     {
-      "id": "evt-88000000",
-      "title": "未来一周日本发生8级或8级以上大地震概率提高，中领馆提醒",
+      "id": "evt-00400000",
+      "title": "「004 型航母」会成为全球史上最大战舰吗？",
       "category": "society",
-      "hotScore": 0.595,
+      "hotScore": 0.6,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.838,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
-    },
-    {
-      "id": "evt-80000000",
-      "title": "日本约80人代表团明起访华",
-      "category": "society",
-      "hotScore": 0.56,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.824,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E7%BA%A680%E4%BA%BA%E4%BB%A3%E8%A1%A8%E5%9B%A2%E6%98%8E%E8%B5%B7%E8%AE%BF%E5%8D%8E&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E7%BA%A680%E4%BA%BA%E4%BB%A3%E8%A1%A8%E5%9B%A2%E6%98%8E%E8%B5%B7%E8%AE%BF%E5%8D%8E&sa=fyb_news"
-    },
-    {
-      "id": "evt-50000000",
-      "title": "如何评价《复仇者联盟 5》中刘思慕饰演的尚气？",
-      "category": "society",
-      "hotScore": 0.525,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.81,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 7,
+          "rank": 5,
           "hot": 0,
           "url": ""
         }
@@ -216,13 +165,51 @@
       "url": ""
     },
     {
+      "id": "evt-98500000",
+      "title": "多数985高校已出现本研倒挂现象",
+      "category": "society",
+      "hotScore": 0.595,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7273,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 7,
+          "hot": 6279118,
+          "url": "https://www.toutiao.com/trending/7720818658071364147/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720818658071364147/"
+    },
+    {
+      "id": "evt-11000000",
+      "title": "男子将烟气吹进瓶中11天瓶内挂满油垢",
+      "category": "society",
+      "hotScore": 0.5525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7103,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 8,
+          "hot": 5681581,
+          "url": "https://www.toutiao.com/trending/7720595125084144179/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720595125084144179/"
+    },
+    {
       "id": "evt-27000000",
       "title": "澳门回归27周年",
       "category": "society",
       "hotScore": 0.52,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.808,
+      "crossSource": 0.6309,
+      "totalScore": 0.6973,
       "sources": [
         {
           "channel": "baidu",
@@ -235,61 +222,42 @@
       "url": "https://m.baidu.com/s?word=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4&sa=fyb_news"
     },
     {
-      "id": "evt-25000000",
-      "title": "多地鼓励一周休2.5天",
+      "id": "evt-88000000",
+      "title": "未来一周日本发生8级或8级以上大地震概率提高，中领馆提醒",
       "category": "society",
       "hotScore": 0.51,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.804,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6933,
       "sources": [
         {
-          "channel": "toutiao",
+          "channel": "thepaper",
           "rank": 9,
-          "hot": 6985577,
-          "url": "https://www.toutiao.com/trending/7720214222348714003/"
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720214222348714003/"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34741308"
     },
     {
       "id": "evt-30000000",
       "title": "“一杀成名”的路易吉获刑逾35年：“我陷入邪恶逻辑，别把我当英雄”",
       "category": "society",
-      "hotScore": 0.51,
+      "hotScore": 0.4675,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.804,
+      "crossSource": 0.6309,
+      "totalScore": 0.6763,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 9,
+          "rank": 10,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34739324"
         }
       ],
       "summary": "",
       "url": "https://www.thepaper.cn/newsDetail_forward_34739324"
-    },
-    {
-      "id": "evt-davi0000",
-      "title": "如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？",
-      "category": "society",
-      "hotScore": 0.4875,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.795,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 8,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
     }
   ]
 }
