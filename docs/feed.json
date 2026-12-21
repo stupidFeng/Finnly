@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:56:50.168Z",
+  "generatedAt": "2026-12-21T03:04:17.170Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,7 +8,7 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "“大睡理论”火到国外",
+      "title": "上海清退几万辆网约车？官方回应",
       "category": "society",
       "hotScore": 0.85,
       "freshness": 0.9999,
@@ -18,16 +18,22 @@
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 15657062,
-          "url": "https://www.toutiao.com/trending/7721378162600316443/"
+          "hot": 13931483,
+          "url": "https://www.toutiao.com/trending/7721539945063517739/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%B8%8A%E6%B5%B7%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6%EF%BC%9F%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7721378162600316443/"
+      "url": "https://www.toutiao.com/trending/7721539945063517739/"
     },
     {
-      "id": "evt-60000000",
-      "title": "60人涉宰销病猪被采取强制措施",
+      "id": "evt-87000000",
+      "title": "87版红楼梦晴雯饰演者安雯去世",
       "category": "society",
       "hotScore": 0.8075,
       "freshness": 0.9999,
@@ -37,21 +43,27 @@
         {
           "channel": "toutiao",
           "rank": 2,
-          "hot": 14167095,
-          "url": "https://www.toutiao.com/trending/7721304624396766730/"
+          "hot": 12605727,
+          "url": "https://www.toutiao.com/trending/7721244859432091689/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 18,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E9%A5%B0%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E5%8E%BB%E4%B8%96&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7721304624396766730/"
+      "url": "https://www.toutiao.com/trending/7721244859432091689/"
     },
     {
       "id": "evt-20270000",
       "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
       "category": "society",
       "hotScore": 0.8075,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.923,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.8123,
       "sources": [
         {
           "channel": "thepaper",
@@ -64,36 +76,17 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34747239"
     },
     {
-      "id": "evt-c9190000",
-      "title": "现在怎么没有 C919 的消息了？",
-      "category": "society",
-      "hotScore": 0.7125,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.885,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 2,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
       "id": "evt-40000000",
       "title": "卸任国家文物局副局长4年后，胡冰通报被查",
       "category": "society",
-      "hotScore": 0.68,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.872,
+      "hotScore": 0.7225,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7783,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 5,
+          "rank": 4,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34748002"
         }
@@ -102,13 +95,13 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34748002"
     },
     {
-      "id": "evt-30000000",
-      "title": "郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？",
+      "id": "evt-20200000",
+      "title": "地方政府隐性债务于 2028 年底前清零，意味着什么？如何解读？",
       "category": "society",
       "hotScore": 0.675,
       "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.87,
+      "crossSource": 0.6309,
+      "totalScore": 0.7593,
       "sources": [
         {
           "channel": "zhihu",
@@ -121,55 +114,17 @@
       "url": ""
     },
     {
-      "id": "evt-87000000",
-      "title": "87版红楼梦晴雯饰演者安雯去世",
+      "id": "evt-13000000",
+      "title": "高位截瘫 13 年消防员朱铭骏去世，年仅 34 岁，你有什么想对他说的？",
       "category": "society",
-      "hotScore": 0.64,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.856,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E9%A5%B0%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E5%8E%BB%E4%B8%96&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E9%A5%B0%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E5%8E%BB%E4%B8%96&sa=fyb_news"
-    },
-    {
-      "id": "evt-ai000000",
-      "title": "AI 视频对日本动漫的冲击到底有多大？",
-      "category": "society",
-      "hotScore": 0.5625,
+      "hotScore": 0.6375,
       "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.825,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 6,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-20a00000",
-      "title": "歼 -20A 完成无战机实现过的垂直环形机动，该动作实战价值体现在哪些方面？",
-      "category": "society",
-      "hotScore": 0.525,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.81,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 7,
+          "rank": 4,
           "hot": 0,
           "url": ""
         }
@@ -179,60 +134,79 @@
     },
     {
       "id": "evt-g2000000",
-      "title": "梅拉尼娅发G20合影高市早苗只露头发",
+      "title": "加总理：G20直接谴责普京者仅约四国",
       "category": "society",
-      "hotScore": 0.52,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.808,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 8,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%A2%85%E6%8B%89%E5%B0%BC%E5%A8%85%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%A2%85%E6%8B%89%E5%B0%BC%E5%A8%85%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91&sa=fyb_news"
-    },
-    {
-      "id": "evt-27180000",
-      "title": "挣2.7亿发1.8亿老板：我来了就发钱",
-      "category": "society",
-      "hotScore": 0.4675,
+      "hotScore": 0.6375,
       "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.787,
+      "crossSource": 0.6309,
+      "totalScore": 0.7442,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 10,
-          "hot": 6365686,
-          "url": "https://www.toutiao.com/trending/7720469671031455787/"
+          "rank": 6,
+          "hot": 8449871,
+          "url": "https://www.toutiao.com/trending/7721568929336197130/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720469671031455787/"
+      "url": "https://www.toutiao.com/trending/7721568929336197130/"
     },
     {
-      "id": "evt-55000000",
-      "title": "55岁沈阳保洁大叔关掉打赏不带货",
+      "id": "evt-80000000",
+      "title": "“80后死亡人数”刷屏 背后谁是推手",
       "category": "society",
-      "hotScore": 0.44,
+      "hotScore": 0.6,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.776,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
       "sources": [
         {
           "channel": "baidu",
-          "rank": 10,
+          "rank": 6,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=55%E5%B2%81%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%B3%E6%8E%89%E6%89%93%E8%B5%8F%E4%B8%8D%E5%B8%A6%E8%B4%A7&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E2%80%9C80%E5%90%8E%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E2%80%9D%E5%88%B7%E5%B1%8F+%E8%83%8C%E5%90%8E%E8%B0%81%E6%98%AF%E6%8E%A8%E6%89%8B&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=55%E5%B2%81%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%B3%E6%8E%89%E6%89%93%E8%B5%8F%E4%B8%8D%E5%B8%A6%E8%B4%A7&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C80%E5%90%8E%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E2%80%9D%E5%88%B7%E5%B1%8F+%E8%83%8C%E5%90%8E%E8%B0%81%E6%98%AF%E6%8E%A8%E6%89%8B&sa=fyb_news"
+    },
+    {
+      "id": "evt-90000000",
+      "title": "安雯9年替夫偿还千万债务",
+      "category": "society",
+      "hotScore": 0.5525,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7102,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 8,
+          "hot": 6918169,
+          "url": "https://www.toutiao.com/trending/7721536916251758143/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7721536916251758143/"
+    },
+    {
+      "id": "evt-c9190000",
+      "title": "现在怎么没有 C919 的消息了？",
+      "category": "society",
+      "hotScore": 0.4125,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6543,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 10,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
     }
   ]
 }
