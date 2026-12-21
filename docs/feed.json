@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:04:17.170Z",
+  "generatedAt": "2026-12-21T11:20:55.365Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,32 +8,7 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "上海清退几万辆网约车？官方回应",
-      "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.94,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 1,
-          "hot": 13931483,
-          "url": "https://www.toutiao.com/trending/7721539945063517739/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%B8%8A%E6%B5%B7%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6%EF%BC%9F%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7721539945063517739/"
-    },
-    {
-      "id": "evt-87000000",
-      "title": "87版红楼梦晴雯饰演者安雯去世",
+      "title": "塞尔维亚前总理武切维奇被捕",
       "category": "society",
       "hotScore": 0.8075,
       "freshness": 0.9999,
@@ -43,63 +18,107 @@
         {
           "channel": "toutiao",
           "rank": 2,
-          "hot": 12605727,
-          "url": "https://www.toutiao.com/trending/7721244859432091689/"
+          "hot": 11931265,
+          "url": "https://www.toutiao.com/trending/7721683516374695999/"
         },
         {
           "channel": "baidu",
-          "rank": 18,
+          "rank": 5,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E9%A5%B0%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E5%8E%BB%E4%B8%96&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%89%8D%E6%80%BB%E7%90%86%E6%AD%A6%E5%88%87%E7%BB%B4%E5%A5%87%E8%A2%AB%E6%8D%95&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7721244859432091689/"
+      "url": "https://www.toutiao.com/trending/7721683516374695999/"
     },
     {
-      "id": "evt-20270000",
-      "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+      "id": "evt-20000000",
+      "title": "中国篮协2人被查",
       "category": "society",
-      "hotScore": 0.8075,
+      "hotScore": 0.85,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.8123,
+      "totalScore": 0.8293,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 1,
+          "hot": 13186087,
+          "url": "https://www.toutiao.com/trending/7721665087395597834/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7721665087395597834/"
+    },
+    {
+      "id": "evt-87000000",
+      "title": "87版《红楼梦》晴雯扮演者安雯因乳腺癌扩散去世，年仅58岁",
+      "category": "society",
+      "hotScore": 0.765,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7953,
       "sources": [
         {
           "channel": "thepaper",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34749809"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34749809"
+    },
+    {
+      "id": "evt-21000000",
+      "title": "如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？",
+      "category": "society",
+      "hotScore": 0.7125,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7743,
+      "sources": [
+        {
+          "channel": "zhihu",
           "rank": 2,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34747239"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34747239"
+      "url": ""
     },
     {
-      "id": "evt-40000000",
-      "title": "卸任国家文物局副局长4年后，胡冰通报被查",
+      "id": "evt-80000000",
+      "title": "“80后死亡超千万”数据不实",
       "category": "society",
-      "hotScore": 0.7225,
+      "hotScore": 0.425,
       "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7783,
+      "crossSource": 1,
+      "totalScore": 0.77,
       "sources": [
         {
-          "channel": "thepaper",
-          "rank": 4,
+          "channel": "toutiao",
+          "rank": 11,
+          "hot": 4850890,
+          "url": "https://www.toutiao.com/trending/7720164113711861302/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 12,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34748002"
+          "url": "https://m.baidu.com/s?word=%E2%80%9C80%E5%90%8E%E6%AD%BB%E4%BA%A1%E8%B6%85%E5%8D%83%E4%B8%87%E2%80%9D%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%AE%9E&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34748002"
+      "url": "https://www.toutiao.com/trending/7720164113711861302/"
     },
     {
       "id": "evt-20200000",
       "title": "地方政府隐性债务于 2028 年底前清零，意味着什么？如何解读？",
       "category": "society",
       "hotScore": 0.675,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.7593,
       "sources": [
@@ -114,11 +133,11 @@
       "url": ""
     },
     {
-      "id": "evt-13000000",
-      "title": "高位截瘫 13 年消防员朱铭骏去世，年仅 34 岁，你有什么想对他说的？",
+      "id": "evt-openaia0",
+      "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
       "category": "society",
       "hotScore": 0.6375,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.7443,
       "sources": [
@@ -133,27 +152,8 @@
       "url": ""
     },
     {
-      "id": "evt-g2000000",
-      "title": "加总理：G20直接谴责普京者仅约四国",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7442,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 6,
-          "hot": 8449871,
-          "url": "https://www.toutiao.com/trending/7721568929336197130/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7721568929336197130/"
-    },
-    {
-      "id": "evt-80000000",
-      "title": "“80后死亡人数”刷屏 背后谁是推手",
+      "id": "evt-ai000000",
+      "title": "做了五年独立游戏被嘲「AI20 分钟搞定、浪费生命」，作者宣布退出行业，对此你怎么看？",
       "category": "society",
       "hotScore": 0.6,
       "freshness": 1,
@@ -161,52 +161,52 @@
       "totalScore": 0.7293,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 6,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E2%80%9C80%E5%90%8E%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E2%80%9D%E5%88%B7%E5%B1%8F+%E8%83%8C%E5%90%8E%E8%B0%81%E6%98%AF%E6%8E%A8%E6%89%8B&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C80%E5%90%8E%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E2%80%9D%E5%88%B7%E5%B1%8F+%E8%83%8C%E5%90%8E%E8%B0%81%E6%98%AF%E6%8E%A8%E6%89%8B&sa=fyb_news"
-    },
-    {
-      "id": "evt-90000000",
-      "title": "安雯9年替夫偿还千万债务",
-      "category": "society",
-      "hotScore": 0.5525,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7102,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 8,
-          "hot": 6918169,
-          "url": "https://www.toutiao.com/trending/7721536916251758143/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7721536916251758143/"
-    },
-    {
-      "id": "evt-c9190000",
-      "title": "现在怎么没有 C919 的消息了？",
-      "category": "society",
-      "hotScore": 0.4125,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.6543,
-      "sources": [
-        {
           "channel": "zhihu",
-          "rank": 10,
+          "rank": 5,
           "hot": 0,
           "url": ""
         }
       ],
       "summary": "",
       "url": ""
+    },
+    {
+      "id": "evt-g0000000",
+      "title": "怎么看谷歌创始人布林说 Gemini 已经开始 RSI，内部模型领先公开两个版本，AI 已经在研发下一代？",
+      "category": "society",
+      "hotScore": 0.5625,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7143,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 6,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-20260000",
+      "title": "2026超强厄尔尼诺年终观察｜最后一船棕榈油",
+      "category": "society",
+      "hotScore": 0.51,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6933,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 9,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34592540"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34592540"
     }
   ]
 }
