@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:54:28.959Z",
+  "generatedAt": "2026-12-22T18:29:15.468Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,81 +7,18 @@
   },
   "feed": [
     {
-      "id": "evt-12000000",
-      "title": "存12万元被点钞机震落1700元",
-      "category": "society",
-      "hotScore": 0.72,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.888,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 7,
-          "hot": 8706344,
-          "url": "https://www.toutiao.com/trending/7721980447664521779/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7721980447664521779/"
-    },
-    {
-      "id": "evt-38000000",
-      "title": "浏阳烟花厂爆炸致38死调查报告公布",
-      "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.8293,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 1,
-          "hot": 15863994,
-          "url": "https://www.toutiao.com/trending/7722051018531278390/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7722051018531278390/"
-    },
-    {
-      "id": "evt-00000000",
-      "title": "大众交通、锦江在线涨停！上海出租汽车新规后首个工作日，影响有多大",
-      "category": "society",
-      "hotScore": 0.85,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.8293,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 1,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34754621"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34754621"
-    },
-    {
       "id": "evt-73000000",
       "title": "浏阳烟花厂爆炸 73名公职人员被问责",
       "category": "society",
-      "hotScore": 0.8075,
+      "hotScore": 0.85,
       "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.8123,
+      "crossSource": 1,
+      "totalScore": 0.94,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 2,
-          "hot": 14354336,
+          "rank": 1,
+          "hot": 18517505,
           "url": "https://www.toutiao.com/trending/7722064289913114122/"
         }
       ],
@@ -89,93 +26,17 @@
       "url": "https://www.toutiao.com/trending/7722064289913114122/"
     },
     {
-      "id": "evt-b0000000",
-      "title": "夜读｜有了B站“速成课”，为什么还要读大学",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.8123,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34751954"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34751954"
-    },
-    {
-      "id": "evt-65000000",
-      "title": "65年来头一遭，联合国为什么连个秘书长都选不出来？｜907编辑部",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7783,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 4,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34753799"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34753799"
-    },
-    {
-      "id": "evt-30000000",
-      "title": "3名副部因浏阳烟花厂爆炸被问责",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7613,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 5,
-          "hot": 10633953,
-          "url": "https://www.toutiao.com/trending/7722055134393696275/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7722055134393696275/"
-    },
-    {
-      "id": "evt-20000000",
-      "title": "饺子店排队超20000桌 黄牛价200元",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7293,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 6,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E9%A5%BA%E5%AD%90%E5%BA%97%E6%8E%92%E9%98%9F%E8%B6%8520000%E6%A1%8C+%E9%BB%84%E7%89%9B%E4%BB%B7200%E5%85%83&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E9%A5%BA%E5%AD%90%E5%BA%97%E6%8E%92%E9%98%9F%E8%B6%8520000%E6%A1%8C+%E9%BB%84%E7%89%9B%E4%BB%B7200%E5%85%83&sa=fyb_news"
-    },
-    {
       "id": "evt-20260000",
       "title": "2026超强厄尔尼诺年终观察｜一粒米的警示",
       "category": "society",
-      "hotScore": 0.595,
+      "hotScore": 0.85,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7273,
+      "crossSource": 1,
+      "totalScore": 0.94,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 7,
+          "rank": 1,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34593819"
         }
@@ -184,13 +45,127 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34593819"
     },
     {
+      "id": "evt-20000000",
+      "title": "知情人：京东注资追觅约20亿",
+      "category": "society",
+      "hotScore": 0.8075,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.923,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 2,
+          "hot": 16755332,
+          "url": "https://www.toutiao.com/trending/7722096940095114794/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7722096940095114794/"
+    },
+    {
+      "id": "evt-00000000",
+      "title": "假扮弱势群体、编造冲突剧情，五类短视频虚假人设乱象被整治",
+      "category": "society",
+      "hotScore": 0.8075,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.923,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 2,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34758899"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34758899"
+    },
+    {
+      "id": "evt-20270000",
+      "title": "2027年养老金上调信号明确",
+      "category": "society",
+      "hotScore": 0.72,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.888,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8A%E8%B0%83%E4%BF%A1%E5%8F%B7%E6%98%8E%E7%A1%AE&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8A%E8%B0%83%E4%BF%A1%E5%8F%B7%E6%98%8E%E7%A1%AE&sa=fyb_news"
+    },
+    {
+      "id": "evt-38000000",
+      "title": "浏阳烟花厂爆炸致38死调查报告公布",
+      "category": "society",
+      "hotScore": 0.68,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.872,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 5,
+          "hot": 12412655,
+          "url": "https://www.toutiao.com/trending/7722051018531278390/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7722051018531278390/"
+    },
+    {
+      "id": "evt-12100000",
+      "title": "存12万元被点钞机震落1700元",
+      "category": "society",
+      "hotScore": 0.64,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.856,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_news"
+    },
+    {
+      "id": "evt-44000000",
+      "title": "如何看待比亚迪「西安号」4472 台新车运抵西班牙港口，卸货 6 天后遭遇风暴海浪侵袭起火受损严重？",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.84,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 5,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
       "id": "evt-41000000",
       "title": "西安庞大乐欣集团 41 名员工替公司贷款 5000 万，公司负责人失联后，员工被银行追债，这些债务该如何处理？",
       "category": "society",
       "hotScore": 0.5625,
       "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7143,
+      "crossSource": 1,
+      "totalScore": 0.825,
       "sources": [
         {
           "channel": "zhihu",
@@ -203,99 +178,61 @@
       "url": ""
     },
     {
-      "id": "evt-11000000",
-      "title": "金饰克价跌破1100元",
+      "id": "evt-ho000000",
+      "title": "东北万能胶水 H₂O原浆",
+      "category": "society",
+      "hotScore": 0.56,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.824,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 7,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%B8%9C%E5%8C%97%E4%B8%87%E8%83%BD%E8%83%B6%E6%B0%B4+H%E2%82%82O%E5%8E%9F%E6%B5%86&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E4%B8%9C%E5%8C%97%E4%B8%87%E8%83%BD%E8%83%B6%E6%B0%B4+H%E2%82%82O%E5%8E%9F%E6%B5%86&sa=fyb_news"
+    },
+    {
+      "id": "evt-12242400",
+      "title": "油价将于12月24日24时调整",
       "category": "society",
       "hotScore": 0.5525,
       "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7103,
+      "crossSource": 1,
+      "totalScore": 0.821,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 8,
-          "hot": 7877826,
-          "url": "https://www.toutiao.com/trending/7721952718147322394/"
+          "hot": 9195521,
+          "url": "https://www.toutiao.com/trending/7722012224952222258/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7721952718147322394/"
+      "url": "https://www.toutiao.com/trending/7722012224952222258/"
     },
     {
-      "id": "evt-37700000",
-      "title": "烟花厂爆炸37人被立案73人被问责",
-      "category": "society",
-      "hotScore": 0.52,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6973,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 8,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B837%E4%BA%BA%E8%A2%AB%E7%AB%8B%E6%A1%8873%E4%BA%BA%E8%A2%AB%E9%97%AE%E8%B4%A3&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B837%E4%BA%BA%E8%A2%AB%E7%AB%8B%E6%A1%8873%E4%BA%BA%E8%A2%AB%E9%97%AE%E8%B4%A3&sa=fyb_news"
-    },
-    {
-      "id": "evt-50000000",
-      "title": "花5000元刷恶意差评就能逼一家店关门，黑灰产链条如何掐断",
+      "id": "evt-90000000",
+      "title": "认识9天就订婚的新娘已婚欠债",
       "category": "society",
       "hotScore": 0.51,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6933,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.804,
       "sources": [
         {
-          "channel": "thepaper",
+          "channel": "toutiao",
           "rank": 9,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34756469"
+          "hot": 8320451,
+          "url": "https://www.toutiao.com/trending/7721967882729521691/"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34756469"
-    },
-    {
-      "id": "evt-10000000",
-      "title": "周雨被禁赛1年",
-      "category": "society",
-      "hotScore": 0.48,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6813,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 9,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%91%A8%E9%9B%A8%E8%A2%AB%E7%A6%81%E8%B5%9B1%E5%B9%B4&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%91%A8%E9%9B%A8%E8%A2%AB%E7%A6%81%E8%B5%9B1%E5%B9%B4&sa=fyb_news"
-    },
-    {
-      "id": "evt-44000000",
-      "title": "如何看待比亚迪「西安号」4472 台新车运抵西班牙港口，卸货 6 天后遭遇风暴海浪侵袭起火受损严重？",
-      "category": "society",
-      "hotScore": 0.45,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6693,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 9,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
+      "url": "https://www.toutiao.com/trending/7721967882729521691/"
     }
   ]
 }
