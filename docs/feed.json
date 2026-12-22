@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:34:04.979Z",
+  "generatedAt": "2026-12-22T02:56:28.037Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,105 +7,42 @@
   },
   "feed": [
     {
-      "id": "evt-deepseek",
-      "title": "DeepSeek将首次向普通用户收费",
+      "id": "evt-00000000",
+      "title": "冬至四不做五不吃",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 1,
       "totalScore": 0.94,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 19457377,
-          "url": "https://www.toutiao.com/trending/7721726483252645418/"
+          "hot": 18221804,
+          "url": "https://www.toutiao.com/trending/7721531651842490411/"
         },
         {
           "channel": "baidu",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=DeepSeek%E5%B0%86%E9%A6%96%E6%AC%A1%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7721726483252645418/"
-    },
-    {
-      "id": "evt-00000000",
-      "title": "塞尔维亚前总理武切维奇被捕",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.889,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 4,
-          "hot": 14414380,
-          "url": "https://www.toutiao.com/trending/7721683516374695999/"
-        },
-        {
-          "channel": "zhihu",
-          "rank": 5,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7721683516374695999/"
-    },
-    {
-      "id": "evt-12210000",
-      "title": "如何看待 12.21 日重置后 gpt6.3astra 的严重降智现象？",
-      "category": "society",
-      "hotScore": 0.7125,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7743,
-      "sources": [
-        {
-          "channel": "zhihu",
           "rank": 2,
           "hot": 0,
-          "url": ""
+          "url": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E5%9B%9B%E4%B8%8D%E5%81%9A%E4%BA%94%E4%B8%8D%E5%90%83&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-52290000",
-      "title": "宝马5系国补裸车价22.98万？客服回应",
-      "category": "society",
-      "hotScore": 0.64,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7453,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%AE%9D%E9%A9%AC5%E7%B3%BB%E5%9B%BD%E8%A1%A5%E8%A3%B8%E8%BD%A6%E4%BB%B722.98%E4%B8%87%EF%BC%9F%E5%AE%A2%E6%9C%8D%E5%9B%9E%E5%BA%94&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%AE%9D%E9%A9%AC5%E7%B3%BB%E5%9B%BD%E8%A1%A5%E8%A3%B8%E8%BD%A6%E4%BB%B722.98%E4%B8%87%EF%BC%9F%E5%AE%A2%E6%9C%8D%E5%9B%9E%E5%BA%94&sa=fyb_news"
+      "url": "https://www.toutiao.com/trending/7721531651842490411/"
     },
     {
       "id": "evt-b0000000",
       "title": "夜读｜有了B站“速成课”，为什么还要读大学",
       "category": "society",
-      "hotScore": 0.6375,
+      "hotScore": 0.765,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7443,
+      "totalScore": 0.7953,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 6,
+          "rank": 3,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34751954"
         }
@@ -114,106 +51,30 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34751954"
     },
     {
-      "id": "evt-20270000",
-      "title": "专家：2027年普通人可能没那么卷了",
-      "category": "society",
-      "hotScore": 0.595,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7273,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 7,
-          "hot": 10678435,
-          "url": "https://www.toutiao.com/trending/7721654276379905586/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7721654276379905586/"
-    },
-    {
-      "id": "evt-80000000",
-      "title": "如何看待央视辟谣「80 后死亡过千万」？",
-      "category": "society",
-      "hotScore": 0.5625,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7143,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 6,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-52200000",
-      "title": "曝宝马5系国补后裸车22.98万",
-      "category": "society",
-      "hotScore": 0.5525,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7103,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 8,
-          "hot": 9662247,
-          "url": "https://www.toutiao.com/trending/7720563217521476134/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720563217521476134/"
-    },
-    {
-      "id": "evt-20260000",
-      "title": "2026超强厄尔尼诺年终观察｜最后一船棕榈油",
-      "category": "society",
-      "hotScore": 0.5525,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7103,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 8,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34592540"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34592540"
-    },
-    {
-      "id": "evt-20150000",
-      "title": "金价会重演2015年历史吗",
+      "id": "evt-20280000",
+      "title": "杜特尔特家族在2028大选还有机会吗",
       "category": "society",
       "hotScore": 0.51,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.6933,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 9,
-          "hot": 8742763,
-          "url": "https://www.toutiao.com/trending/7721732716986633766/"
+          "hot": 8187584,
+          "url": "https://www.toutiao.com/trending/7721930652497183283/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7721732716986633766/"
+      "url": "https://www.toutiao.com/trending/7721930652497183283/"
     },
     {
-      "id": "evt-openaia0",
-      "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
+      "id": "evt-ai000000",
+      "title": "有哪些事，即使 AI 做得比你好，你也不愿意交给 AI？",
       "category": "society",
       "hotScore": 0.45,
-      "freshness": 0.9999,
+      "freshness": 1,
       "crossSource": 0.6309,
       "totalScore": 0.6693,
       "sources": [
@@ -228,23 +89,23 @@
       "url": ""
     },
     {
-      "id": "evt-ai000000",
-      "title": "AI 批量解决数学难题后，大众从最初震惊瘫坐到如今习以为常，是不是已经对 AI 刷题麻木了？",
+      "id": "evt-80000000",
+      "title": "“80后死亡超千万”数据不实",
       "category": "society",
-      "hotScore": 0.4125,
-      "freshness": 0.9999,
+      "hotScore": 0.425,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6543,
+      "totalScore": 0.6593,
       "sources": [
         {
-          "channel": "zhihu",
-          "rank": 10,
-          "hot": 0,
-          "url": ""
+          "channel": "toutiao",
+          "rank": 11,
+          "hot": 6703427,
+          "url": "https://www.toutiao.com/trending/7720164113711861302/"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://www.toutiao.com/trending/7720164113711861302/"
     }
   ]
 }
