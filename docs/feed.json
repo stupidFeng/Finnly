@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:00:11.167Z",
+  "generatedAt": "2026-12-23T15:36:43.041Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,45 +8,70 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "商务部回应处罚两家在华日资企业",
+      "title": "山西运城一厂区发生爆炸",
       "category": "society",
-      "hotScore": 0.85,
+      "hotScore": 0.8075,
       "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.8293,
+      "crossSource": 1,
+      "totalScore": 0.923,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 1,
-          "hot": 14562359,
-          "url": "https://www.toutiao.com/trending/7722361641240628772/"
+          "rank": 2,
+          "hot": 8928183,
+          "url": "https://www.toutiao.com/trending/7722515078544625215/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722361641240628772/"
+      "url": "https://www.toutiao.com/trending/7722515078544625215/"
     },
     {
-      "id": "evt-17000000",
-      "title": "媒体评1700元“震落”点钞机后",
+      "id": "evt-50000000",
+      "title": "明年或有超 5000 万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？",
       "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
+      "hotScore": 0.7125,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7783,
+      "totalScore": 0.7743,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 4,
-          "hot": 10788061,
-          "url": "https://www.toutiao.com/trending/7722341717432746523/"
+          "channel": "zhihu",
+          "rank": 2,
+          "hot": 0,
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722341717432746523/"
+      "url": ""
     },
     {
-      "id": "evt-20270000",
-      "title": "丰田计划2027年全球生产1000万辆汽车",
+      "id": "evt-12000000",
+      "title": "女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称是震动滑落，真有这么巧吗？",
+      "category": "society",
+      "hotScore": 0.675,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7593,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 3,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-80000000",
+      "title": "得癌的人多半和这8个坏习惯有关",
       "category": "society",
       "hotScore": 0.6375,
       "freshness": 0.9999,
@@ -56,12 +81,69 @@
         {
           "channel": "toutiao",
           "rank": 6,
-          "hot": 8832517,
-          "url": "https://www.toutiao.com/trending/7722062718513512484/"
+          "hot": 5984740,
+          "url": "https://www.toutiao.com/trending/7722406434910437403/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722062718513512484/"
+      "url": "https://www.toutiao.com/trending/7722406434910437403/"
+    },
+    {
+      "id": "evt-40000000",
+      "title": "男子想一夜暴富 偷4万元彩票刮到天亮",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E6%83%B3%E4%B8%80%E5%A4%9C%E6%9A%B4%E5%AF%8C+%E5%81%B74%E4%B8%87%E5%85%83%E5%BD%A9%E7%A5%A8%E5%88%AE%E5%88%B0%E5%A4%A9%E4%BA%AE&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E6%83%B3%E4%B8%80%E5%A4%9C%E6%9A%B4%E5%AF%8C+%E5%81%B74%E4%B8%87%E5%85%83%E5%BD%A9%E7%A5%A8%E5%88%AE%E5%88%B0%E5%A4%A9%E4%BA%AE&sa=fyb_news"
+    },
+    {
+      "id": "evt-deepseekv41f",
+      "title": "Deepseek V4.1-Flash-1214 好用吗？",
+      "category": "society",
+      "hotScore": 0.5625,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7143,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 6,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-19500000",
+      "title": "1950年的长津湖为什么那么冷",
+      "category": "society",
+      "hotScore": 0.51,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6933,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 9,
+          "hot": 4433604,
+          "url": "https://www.toutiao.com/trending/7722262310018007059/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7722262310018007059/"
     },
     {
       "id": "evt-60000000",
@@ -81,25 +163,6 @@
       ],
       "summary": "",
       "url": "https://www.thepaper.cn/newsDetail_forward_34765151"
-    },
-    {
-      "id": "evt-20260000",
-      "title": "美国国会通过《2026 年出口管制现代化法案》，意味着什么？",
-      "category": "society",
-      "hotScore": 0.45,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6693,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 9,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
     }
   ]
 }
