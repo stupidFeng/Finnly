@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:03:14.571Z",
+  "generatedAt": "2026-12-23T08:00:11.167Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,7 +8,7 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "明年养老金上调多少怎么调",
+      "title": "商务部回应处罚两家在华日资企业",
       "category": "society",
       "hotScore": 0.85,
       "freshness": 0.9999,
@@ -18,54 +18,16 @@
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 12500291,
-          "url": "https://www.toutiao.com/trending/7721561818304462886/"
+          "hot": 14562359,
+          "url": "https://www.toutiao.com/trending/7722361641240628772/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7721561818304462886/"
+      "url": "https://www.toutiao.com/trending/7722361641240628772/"
     },
     {
-      "id": "evt-20260000",
-      "title": "2026超强厄尔尼诺年终观察｜一粒米的警示",
-      "category": "society",
-      "hotScore": 0.85,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.8293,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 1,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34593819"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34593819"
-    },
-    {
-      "id": "evt-match000",
-      "title": "美国 MATCH 法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？",
-      "category": "society",
-      "hotScore": 0.75,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7893,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 1,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-60000000",
-      "title": "马拉多纳死亡案6人被判过失杀人",
+      "id": "evt-17000000",
+      "title": "媒体评1700元“震落”点钞机后",
       "category": "society",
       "hotScore": 0.7225,
       "freshness": 0.9999,
@@ -75,92 +37,35 @@
         {
           "channel": "toutiao",
           "rank": 4,
-          "hot": 9260443,
-          "url": "https://www.toutiao.com/trending/7721969530972454950/"
+          "hot": 10788061,
+          "url": "https://www.toutiao.com/trending/7722341717432746523/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7721969530972454950/"
+      "url": "https://www.toutiao.com/trending/7722341717432746523/"
     },
     {
-      "id": "evt-12100000",
-      "title": "存12万元被点钞机震落1700元",
+      "id": "evt-20270000",
+      "title": "丰田计划2027年全球生产1000万辆汽车",
       "category": "society",
-      "hotScore": 0.6,
+      "hotScore": 0.6375,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7293,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 6,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_news"
-    },
-    {
-      "id": "evt-16000000",
-      "title": "星舰第 16 次发射助推器与上面级全部回收成功，系人类首次完整回收轨道级火箭成功实现「双捕获」，意味着啥？",
-      "category": "society",
-      "hotScore": 0.5625,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7143,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 6,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-73000000",
-      "title": "浏阳烟花厂爆炸 73名公职人员被问责",
-      "category": "society",
-      "hotScore": 0.5525,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7103,
+      "totalScore": 0.7443,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 8,
-          "hot": 6207461,
-          "url": "https://www.toutiao.com/trending/7722064289913114122/"
+          "rank": 6,
+          "hot": 8832517,
+          "url": "https://www.toutiao.com/trending/7722062718513512484/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722064289913114122/"
+      "url": "https://www.toutiao.com/trending/7722062718513512484/"
     },
     {
-      "id": "evt-spacex00",
-      "title": "SpaceX“筷子”夹完助推器夹飞船",
-      "category": "society",
-      "hotScore": 0.52,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.6973,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 8,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=SpaceX%E2%80%9C%E7%AD%B7%E5%AD%90%E2%80%9D%E5%A4%B9%E5%AE%8C%E5%8A%A9%E6%8E%A8%E5%99%A8%E5%A4%B9%E9%A3%9E%E8%88%B9&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=SpaceX%E2%80%9C%E7%AD%B7%E5%AD%90%E2%80%9D%E5%A4%B9%E5%AE%8C%E5%8A%A9%E6%8E%A8%E5%99%A8%E5%A4%B9%E9%A3%9E%E8%88%B9&sa=fyb_news"
-    },
-    {
-      "id": "evt-10000000",
-      "title": "言短意长｜大病筹款10万患者仅得1.5万，平台难辞其责",
+      "id": "evt-60000000",
+      "title": "马拉多纳死亡案宣判：6名医护人员都有罪，最高被判10年",
       "category": "society",
       "hotScore": 0.51,
       "freshness": 1,
@@ -171,11 +76,30 @@
           "channel": "thepaper",
           "rank": 9,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34758023"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34765151"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34758023"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34765151"
+    },
+    {
+      "id": "evt-20260000",
+      "title": "美国国会通过《2026 年出口管制现代化法案》，意味着什么？",
+      "category": "society",
+      "hotScore": 0.45,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6693,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 9,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
     }
   ]
 }
