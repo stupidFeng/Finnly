@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:29:15.468Z",
+  "generatedAt": "2026-12-23T00:03:14.571Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,23 +7,23 @@
   },
   "feed": [
     {
-      "id": "evt-73000000",
-      "title": "浏阳烟花厂爆炸 73名公职人员被问责",
+      "id": "evt-00000000",
+      "title": "明年养老金上调多少怎么调",
       "category": "society",
       "hotScore": 0.85,
       "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.94,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 18517505,
-          "url": "https://www.toutiao.com/trending/7722064289913114122/"
+          "hot": 12500291,
+          "url": "https://www.toutiao.com/trending/7721561818304462886/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722064289913114122/"
+      "url": "https://www.toutiao.com/trending/7721561818304462886/"
     },
     {
       "id": "evt-20260000",
@@ -31,8 +31,8 @@
       "category": "society",
       "hotScore": 0.85,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.94,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "thepaper",
@@ -45,112 +45,17 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34593819"
     },
     {
-      "id": "evt-20000000",
-      "title": "知情人：京东注资追觅约20亿",
+      "id": "evt-match000",
+      "title": "美国 MATCH 法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？",
       "category": "society",
-      "hotScore": 0.8075,
+      "hotScore": 0.75,
       "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.923,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 2,
-          "hot": 16755332,
-          "url": "https://www.toutiao.com/trending/7722096940095114794/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7722096940095114794/"
-    },
-    {
-      "id": "evt-00000000",
-      "title": "假扮弱势群体、编造冲突剧情，五类短视频虚假人设乱象被整治",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.923,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34758899"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34758899"
-    },
-    {
-      "id": "evt-20270000",
-      "title": "2027年养老金上调信号明确",
-      "category": "society",
-      "hotScore": 0.72,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.888,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8A%E8%B0%83%E4%BF%A1%E5%8F%B7%E6%98%8E%E7%A1%AE&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8A%E8%B0%83%E4%BF%A1%E5%8F%B7%E6%98%8E%E7%A1%AE&sa=fyb_news"
-    },
-    {
-      "id": "evt-38000000",
-      "title": "浏阳烟花厂爆炸致38死调查报告公布",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.872,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 5,
-          "hot": 12412655,
-          "url": "https://www.toutiao.com/trending/7722051018531278390/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7722051018531278390/"
-    },
-    {
-      "id": "evt-12100000",
-      "title": "存12万元被点钞机震落1700元",
-      "category": "society",
-      "hotScore": 0.64,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.856,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_news"
-    },
-    {
-      "id": "evt-44000000",
-      "title": "如何看待比亚迪「西安号」4472 台新车运抵西班牙港口，卸货 6 天后遭遇风暴海浪侵袭起火受损严重？",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.84,
+      "crossSource": 0.6309,
+      "totalScore": 0.7893,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 5,
+          "rank": 1,
           "hot": 0,
           "url": ""
         }
@@ -159,13 +64,51 @@
       "url": ""
     },
     {
-      "id": "evt-41000000",
-      "title": "西安庞大乐欣集团 41 名员工替公司贷款 5000 万，公司负责人失联后，员工被银行追债，这些债务该如何处理？",
+      "id": "evt-60000000",
+      "title": "马拉多纳死亡案6人被判过失杀人",
+      "category": "society",
+      "hotScore": 0.7225,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7783,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 4,
+          "hot": 9260443,
+          "url": "https://www.toutiao.com/trending/7721969530972454950/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7721969530972454950/"
+    },
+    {
+      "id": "evt-12100000",
+      "title": "存12万元被点钞机震落1700元",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_news"
+    },
+    {
+      "id": "evt-16000000",
+      "title": "星舰第 16 次发射助推器与上面级全部回收成功，系人类首次完整回收轨道级火箭成功实现「双捕获」，意味着啥？",
       "category": "society",
       "hotScore": 0.5625,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.825,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7143,
       "sources": [
         {
           "channel": "zhihu",
@@ -178,61 +121,61 @@
       "url": ""
     },
     {
-      "id": "evt-ho000000",
-      "title": "东北万能胶水 H₂O原浆",
-      "category": "society",
-      "hotScore": 0.56,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.824,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%B8%9C%E5%8C%97%E4%B8%87%E8%83%BD%E8%83%B6%E6%B0%B4+H%E2%82%82O%E5%8E%9F%E6%B5%86&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%B8%9C%E5%8C%97%E4%B8%87%E8%83%BD%E8%83%B6%E6%B0%B4+H%E2%82%82O%E5%8E%9F%E6%B5%86&sa=fyb_news"
-    },
-    {
-      "id": "evt-12242400",
-      "title": "油价将于12月24日24时调整",
+      "id": "evt-73000000",
+      "title": "浏阳烟花厂爆炸 73名公职人员被问责",
       "category": "society",
       "hotScore": 0.5525,
       "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.821,
+      "crossSource": 0.6309,
+      "totalScore": 0.7103,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 8,
-          "hot": 9195521,
-          "url": "https://www.toutiao.com/trending/7722012224952222258/"
+          "hot": 6207461,
+          "url": "https://www.toutiao.com/trending/7722064289913114122/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722012224952222258/"
+      "url": "https://www.toutiao.com/trending/7722064289913114122/"
     },
     {
-      "id": "evt-90000000",
-      "title": "认识9天就订婚的新娘已婚欠债",
+      "id": "evt-spacex00",
+      "title": "SpaceX“筷子”夹完助推器夹飞船",
       "category": "society",
-      "hotScore": 0.51,
+      "hotScore": 0.52,
       "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.804,
+      "crossSource": 0.6309,
+      "totalScore": 0.6973,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 9,
-          "hot": 8320451,
-          "url": "https://www.toutiao.com/trending/7721967882729521691/"
+          "channel": "baidu",
+          "rank": 8,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=SpaceX%E2%80%9C%E7%AD%B7%E5%AD%90%E2%80%9D%E5%A4%B9%E5%AE%8C%E5%8A%A9%E6%8E%A8%E5%99%A8%E5%A4%B9%E9%A3%9E%E8%88%B9&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7721967882729521691/"
+      "url": "https://m.baidu.com/s?word=SpaceX%E2%80%9C%E7%AD%B7%E5%AD%90%E2%80%9D%E5%A4%B9%E5%AE%8C%E5%8A%A9%E6%8E%A8%E5%99%A8%E5%A4%B9%E9%A3%9E%E8%88%B9&sa=fyb_news"
+    },
+    {
+      "id": "evt-10000000",
+      "title": "言短意长｜大病筹款10万患者仅得1.5万，平台难辞其责",
+      "category": "society",
+      "hotScore": 0.51,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6933,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 9,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34758023"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34758023"
     }
   ]
 }
