@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:03:01.111Z",
+  "generatedAt": "2026-12-24T18:03:05.500Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,27 +7,27 @@
   },
   "feed": [
     {
-      "id": "evt-80000000",
-      "title": "今晚调油价 系年内第8次下降",
+      "id": "evt-15200000",
+      "title": "1.5厘米肺结节2年后确诊肺癌",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 1,
       "totalScore": 0.94,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 13428162,
-          "url": "https://www.toutiao.com/trending/7722761928359022122/"
+          "hot": 17902041,
+          "url": "https://www.toutiao.com/trending/7722755426093121586/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722761928359022122/"
+      "url": "https://www.toutiao.com/trending/7722755426093121586/"
     },
     {
       "id": "evt-00000000",
-      "title": "郭二娃被执行死刑：曾从看守所脱逃，“纸面服刑”",
+      "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
       "category": "society",
       "hotScore": 0.85,
       "freshness": 1,
@@ -38,15 +38,15 @@
           "channel": "thepaper",
           "rank": 1,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34770350"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34777651"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34770350"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34777651"
     },
     {
-      "id": "evt-12500000",
-      "title": "125名志愿军战斗姿势冻死在阵地",
+      "id": "evt-50000000",
+      "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
       "category": "society",
       "hotScore": 0.8075,
       "freshness": 1,
@@ -54,37 +54,37 @@
       "totalScore": 0.923,
       "sources": [
         {
-          "channel": "toutiao",
+          "channel": "thepaper",
           "rank": 2,
-          "hot": 12150304,
-          "url": "https://www.toutiao.com/trending/7722512077776011786/"
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34774249"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722512077776011786/"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34774249"
     },
     {
-      "id": "evt-40000000",
-      "title": "4名大学生高速教科书式救火",
+      "id": "evt-20270000",
+      "title": "2027年度载人航天飞行任务清单来了",
       "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 1,
+      "hotScore": 0.765,
+      "freshness": 0.9999,
       "crossSource": 1,
-      "totalScore": 0.889,
+      "totalScore": 0.906,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 4,
-          "hot": 9947827,
-          "url": "https://www.toutiao.com/trending/7722781984862519858/"
+          "rank": 3,
+          "hot": 14656951,
+          "url": "https://www.toutiao.com/trending/7722353780305690643/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722781984862519858/"
+      "url": "https://www.toutiao.com/trending/7722353780305690643/"
     },
     {
-      "id": "evt-46000000",
-      "title": "在海上失踪的46岁船员和他背后的家庭",
+      "id": "evt-18000000",
+      "title": "日本前自卫官被判18个月监禁，自称受“神明”指引持刀闯中国使馆",
       "category": "society",
       "hotScore": 0.7225,
       "freshness": 1,
@@ -95,18 +95,37 @@
           "channel": "thepaper",
           "rank": 4,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34770756"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34774596"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34770756"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34774596"
     },
     {
-      "id": "evt-23320000",
-      "title": "字节跳动 23.32 亿元上海再拿地，规划建筑面积超 10 万㎡，字节为何再布局上海？此番大动作释放哪些信号？",
+      "id": "evt-10000000",
+      "title": "中国小学生数量前10省份出炉",
+      "category": "society",
+      "hotScore": 0.72,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.888,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%95%B0%E9%87%8F%E5%89%8D10%E7%9C%81%E4%BB%BD%E5%87%BA%E7%82%89&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%95%B0%E9%87%8F%E5%89%8D10%E7%9C%81%E4%BB%BD%E5%87%BA%E7%82%89&sa=fyb_news"
+    },
+    {
+      "id": "evt-qclaw000",
+      "title": "腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？",
       "category": "society",
       "hotScore": 0.7125,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 1,
       "totalScore": 0.885,
       "sources": [
@@ -121,103 +140,84 @@
       "url": ""
     },
     {
-      "id": "evt-qclaw000",
-      "title": "腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？",
+      "id": "evt-16000000",
+      "title": "1.6万亿增量市场来了",
       "category": "society",
-      "hotScore": 0.675,
+      "hotScore": 0.68,
       "freshness": 1,
       "crossSource": 1,
-      "totalScore": 0.87,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 3,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-ai000000",
-      "title": "周鸿祎：AI不能只是巨头的财富盛宴",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.855,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 6,
-          "hot": 8144592,
-          "url": "https://www.toutiao.com/trending/7722804426284469786/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7722804426284469786/"
-    },
-    {
-      "id": "evt-52200000",
-      "title": "曝宝马 5 系国补后裸车 22.98 万，是真的吗？这种极限低价宣传是诚意还是噱头？",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.855,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 4,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-20000000",
-      "title": "上2个月课发现体育老师是冬奥冠军",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.84,
+      "totalScore": 0.872,
       "sources": [
         {
           "channel": "baidu",
-          "rank": 6,
+          "rank": 4,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%B8%8A2%E4%B8%AA%E6%9C%88%E8%AF%BE%E5%8F%91%E7%8E%B0%E4%BD%93%E8%82%B2%E8%80%81%E5%B8%88%E6%98%AF%E5%86%AC%E5%A5%A5%E5%86%A0%E5%86%9B&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=1.6%E4%B8%87%E4%BA%BF%E5%A2%9E%E9%87%8F%E5%B8%82%E5%9C%BA%E6%9D%A5%E4%BA%86&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%B8%8A2%E4%B8%AA%E6%9C%88%E8%AF%BE%E5%8F%91%E7%8E%B0%E4%BD%93%E8%82%B2%E8%80%81%E5%B8%88%E6%98%AF%E5%86%AC%E5%A5%A5%E5%86%A0%E5%86%9B&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=1.6%E4%B8%87%E4%BA%BF%E5%A2%9E%E9%87%8F%E5%B8%82%E5%9C%BA%E6%9D%A5%E4%BA%86&sa=fyb_news"
     },
     {
-      "id": "evt-10c00000",
-      "title": "孟加拉国官宣采购歼-10CE",
+      "id": "evt-27000000",
+      "title": "一通电话救下全村27条人命",
       "category": "society",
-      "hotScore": 0.595,
+      "hotScore": 0.64,
       "freshness": 1,
       "crossSource": 1,
-      "totalScore": 0.838,
+      "totalScore": 0.856,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%B8%80%E9%80%9A%E7%94%B5%E8%AF%9D%E6%95%91%E4%B8%8B%E5%85%A8%E6%9D%9127%E6%9D%A1%E4%BA%BA%E5%91%BD&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E4%B8%80%E9%80%9A%E7%94%B5%E8%AF%9D%E6%95%91%E4%B8%8B%E5%85%A8%E6%9D%9127%E6%9D%A1%E4%BA%BA%E5%91%BD&sa=fyb_news"
+    },
+    {
+      "id": "evt-deepseek",
+      "title": "如何看待 Deepseek 拿着最少的卡却被抱着最大的期望？",
+      "category": "society",
+      "hotScore": 0.5625,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.825,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 6,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-80000000",
+      "title": "俄80岁退役上将向普京请战",
+      "category": "society",
+      "hotScore": 0.5525,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.821,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 7,
-          "hot": 7369532,
-          "url": "https://www.toutiao.com/trending/7722780491450945074/"
+          "rank": 8,
+          "hot": 8889890,
+          "url": "https://www.toutiao.com/trending/7722790876912845339/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722780491450945074/"
+      "url": "https://www.toutiao.com/trending/7722790876912845339/"
     },
     {
-      "id": "evt-50000000",
-      "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
+      "id": "evt-20000000",
+      "title": "今年育儿补贴已发放超过2900万人，明年1月4日开启新一年度申请",
       "category": "society",
       "hotScore": 0.5525,
       "freshness": 1,
@@ -228,34 +228,15 @@
           "channel": "thepaper",
           "rank": 8,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34774249"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34773970"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34774249"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34773970"
     },
     {
-      "id": "evt-18000000",
-      "title": "日本前自卫官被判18个月监禁，自称受“神明”指引持刀闯中国使馆",
-      "category": "society",
-      "hotScore": 0.51,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.804,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 9,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34774596"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34774596"
-    },
-    {
-      "id": "evt-98000000",
-      "title": "98年大学老师辞职手搓“白菜”小洋裙",
+      "id": "evt-19900000",
+      "title": "山姆199元控温羽绒马甲又卖爆了",
       "category": "society",
       "hotScore": 0.44,
       "freshness": 1,
@@ -266,11 +247,11 @@
           "channel": "baidu",
           "rank": 10,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=98%E5%B9%B4%E5%A4%A7%E5%AD%A6%E8%80%81%E5%B8%88%E8%BE%9E%E8%81%8C%E6%89%8B%E6%90%93%E2%80%9C%E7%99%BD%E8%8F%9C%E2%80%9D%E5%B0%8F%E6%B4%8B%E8%A3%99&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E5%B1%B1%E5%A7%86199%E5%85%83%E6%8E%A7%E6%B8%A9%E7%BE%BD%E7%BB%92%E9%A9%AC%E7%94%B2%E5%8F%88%E5%8D%96%E7%88%86%E4%BA%86&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=98%E5%B9%B4%E5%A4%A7%E5%AD%A6%E8%80%81%E5%B8%88%E8%BE%9E%E8%81%8C%E6%89%8B%E6%90%93%E2%80%9C%E7%99%BD%E8%8F%9C%E2%80%9D%E5%B0%8F%E6%B4%8B%E8%A3%99&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%B1%B1%E5%A7%86199%E5%85%83%E6%8E%A7%E6%B8%A9%E7%BE%BD%E7%BB%92%E9%A9%AC%E7%94%B2%E5%8F%88%E5%8D%96%E7%88%86%E4%BA%86&sa=fyb_news"
     }
   ]
 }
