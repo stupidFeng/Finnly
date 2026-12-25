@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:50:20.439Z",
+  "generatedAt": "2026-12-25T03:50:17.974Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,61 +7,23 @@
   },
   "feed": [
     {
-      "id": "evt-15200000",
-      "title": "1.5厘米肺结节2年后确诊肺癌",
-      "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.94,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 1,
-          "hot": 17513189,
-          "url": "https://www.toutiao.com/trending/7722755426093121586/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7722755426093121586/"
-    },
-    {
       "id": "evt-00000000",
-      "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
+      "title": "多地统一医保最低缴费年限男30女25年",
       "category": "society",
       "hotScore": 0.85,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.94,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 1,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34777651"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34777651"
-    },
-    {
-      "id": "evt-20270000",
-      "title": "2027年度载人航天飞行任务清单来了",
-      "category": "society",
-      "hotScore": 0.765,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.906,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 3,
-          "hot": 14338587,
-          "url": "https://www.toutiao.com/trending/7722353780305690643/"
+          "rank": 1,
+          "hot": 10304784,
+          "url": "https://www.toutiao.com/trending/7721933983583391295/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722353780305690643/"
+      "url": "https://www.toutiao.com/trending/7721933983583391295/"
     },
     {
       "id": "evt-70000000",
@@ -69,8 +31,8 @@
       "category": "society",
       "hotScore": 0.765,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.906,
+      "crossSource": 0.6309,
+      "totalScore": 0.7953,
       "sources": [
         {
           "channel": "thepaper",
@@ -86,14 +48,14 @@
       "id": "evt-deepseek",
       "title": "如何看待 Deepseek 拿着最少的卡却被抱着最大的期望？",
       "category": "society",
-      "hotScore": 0.75,
+      "hotScore": 0.7125,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.9,
+      "crossSource": 0.6309,
+      "totalScore": 0.7743,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 1,
+          "rank": 2,
           "hot": 0,
           "url": ""
         }
@@ -102,70 +64,76 @@
       "url": ""
     },
     {
-      "id": "evt-50000000",
-      "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.889,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 4,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34774249"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34774249"
-    },
-    {
-      "id": "evt-16000000",
-      "title": "1.6万亿增量市场来了",
+      "id": "evt-48000000",
+      "title": "城市更新近4.8万个项目落地",
       "category": "society",
       "hotScore": 0.68,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.872,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
       "sources": [
         {
           "channel": "baidu",
           "rank": 4,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=1.6%E4%B8%87%E4%BA%BF%E5%A2%9E%E9%87%8F%E5%B8%82%E5%9C%BA%E6%9D%A5%E4%BA%86&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=1.6%E4%B8%87%E4%BA%BF%E5%A2%9E%E9%87%8F%E5%B8%82%E5%9C%BA%E6%9D%A5%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_news"
     },
     {
-      "id": "evt-27000000",
-      "title": "一通电话救下全村27条人命",
-      "category": "society",
-      "hotScore": 0.64,
+      "id": "evt-gdp10000",
+      "title": "人均GDP超10万元意味着什么",
+      "category": "economy",
+      "hotScore": 0.4,
       "freshness": 1,
       "crossSource": 1,
-      "totalScore": 0.856,
+      "totalScore": 0.76,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 5,
+          "channel": "thepaper",
+          "rank": 12,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%B8%80%E9%80%9A%E7%94%B5%E8%AF%9D%E6%95%91%E4%B8%8B%E5%85%A8%E6%9D%9127%E6%9D%A1%E4%BA%BA%E5%91%BD&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34782030"
+        },
+        {
+          "channel": "baidu",
+          "rank": 11,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%BA%BA%E5%9D%87GDP%E8%B6%8510%E4%B8%87%E5%85%83%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%B8%80%E9%80%9A%E7%94%B5%E8%AF%9D%E6%95%91%E4%B8%8B%E5%85%A8%E6%9D%9127%E6%9D%A1%E4%BA%BA%E5%91%BD&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34782030"
     },
     {
-      "id": "evt-ai000000",
-      "title": "曝字节跳动前 AI 负责人吴永辉即将离职，理由为「个人原因」，为何选择在此时离职？可能将由谁接替他的职位？",
+      "id": "evt-a0000000",
+      "title": "A股再现大肉签中一签赚超11万",
+      "category": "society",
+      "hotScore": 0.68,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 5,
+          "hot": 6907503,
+          "url": "https://www.toutiao.com/trending/7723051719784926770/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723051719784926770/"
+    },
+    {
+      "id": "evt-14000000",
+      "title": "机车返厂维修 14 天未解决，张雪当场开除技师，如何看待这一管理方式？",
       "category": "society",
       "hotScore": 0.6375,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.855,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
       "sources": [
         {
           "channel": "zhihu",
@@ -178,42 +146,80 @@
       "url": ""
     },
     {
-      "id": "evt-18000000",
-      "title": "日本前自卫官被判18个月监禁，自称受“神明”指引持刀闯中国使馆",
+      "id": "evt-90000000",
+      "title": "90 岁华尔街大鳄伊坎身家从 261 亿美元缩至不足 10 亿，其激进做空投资逻辑存在哪些问题？",
       "category": "society",
-      "hotScore": 0.6375,
+      "hotScore": 0.6,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.855,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
       "sources": [
         {
-          "channel": "thepaper",
-          "rank": 6,
+          "channel": "zhihu",
+          "rank": 5,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34774596"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34774596"
+      "url": ""
     },
     {
-      "id": "evt-20000000",
-      "title": "今年育儿补贴已发放超过2900万人，明年1月4日开启新一年度申请",
+      "id": "evt-ai000000",
+      "title": "美国重击之下我们的AI还能打吗",
       "category": "society",
-      "hotScore": 0.51,
+      "hotScore": 0.595,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.804,
+      "crossSource": 0.6309,
+      "totalScore": 0.7273,
       "sources": [
         {
-          "channel": "thepaper",
-          "rank": 9,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34773970"
+          "channel": "toutiao",
+          "rank": 7,
+          "hot": 5655385,
+          "url": "https://www.toutiao.com/trending/7723058617171054123/"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34773970"
+      "url": "https://www.toutiao.com/trending/7723058617171054123/"
+    },
+    {
+      "id": "evt-30000000",
+      "title": "医保缴费最低年限 男30年女25年",
+      "category": "society",
+      "hotScore": 0.52,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6973,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 8,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E6%9C%80%E4%BD%8E%E5%B9%B4%E9%99%90+%E7%94%B730%E5%B9%B4%E5%A5%B325%E5%B9%B4&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E6%9C%80%E4%BD%8E%E5%B9%B4%E9%99%90+%E7%94%B730%E5%B9%B4%E5%A5%B325%E5%B9%B4&sa=fyb_news"
+    },
+    {
+      "id": "evt-cybertruc",
+      "title": "特斯拉Cybertruck即将在美国停产",
+      "category": "society",
+      "hotScore": 0.4675,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6763,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 10,
+          "hot": 4189612,
+          "url": "https://www.toutiao.com/trending/7721933983583571519/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7721933983583571519/"
     }
   ]
 }
