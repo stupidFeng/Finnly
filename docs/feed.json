@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:14:04.436Z",
+  "generatedAt": "2026-12-25T18:03:07.402Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,93 +7,105 @@
   },
   "feed": [
     {
-      "id": "evt-00000000",
-      "title": "一牧场女工的慢性布病之困：不能劳动，却无法认定劳动能力障碍等级",
+      "id": "evt-22000000",
+      "title": "警方通报 22 岁女子许某某高坠死亡，排除刑案可能，哪些信息值得关注？",
       "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9999,
+      "hotScore": 0.75,
+      "freshness": 1,
       "crossSource": 1,
-      "totalScore": 0.94,
+      "totalScore": 0.9,
       "sources": [
         {
           "channel": "thepaper",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34788248"
+        },
+        {
+          "channel": "zhihu",
           "rank": 1,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34778310"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34778310"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34788248"
     },
     {
-      "id": "evt-13300000",
-      "title": "毛泽东同志诞辰133周年",
+      "id": "evt-00000000",
+      "title": "人民日报评上海打车新规",
+      "category": "society",
+      "hotScore": 0.6375,
+      "freshness": 1,
+      "crossSource": 1,
+      "totalScore": 0.855,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 6,
+          "hot": 4446311,
+          "url": "https://www.toutiao.com/trending/7717133749548224034/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 8,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7717133749548224034/"
+    },
+    {
+      "id": "evt-a3100000",
+      "title": "奥迪A3跌破10万",
       "category": "society",
       "hotScore": 0.8075,
-      "freshness": 0.9998,
-      "crossSource": 1,
-      "totalScore": 0.9229,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.8123,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 2,
-          "hot": 5734351,
-          "url": "https://www.toutiao.com/trending/7722751331399795226/"
+          "hot": 6633117,
+          "url": "https://www.toutiao.com/trending/7722877677032243738/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722751331399795226/"
+      "url": "https://www.toutiao.com/trending/7722877677032243738/"
     },
     {
       "id": "evt-20260000",
-      "title": "近观2026 自立自强",
+      "title": "如何看待京东 2026 年终奖计划曝光，采销全年平均 26 薪、约 90% 员工可拿到全薪及以上？",
       "category": "society",
-      "hotScore": 0.8,
+      "hotScore": 0.7125,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.92,
+      "crossSource": 0.6309,
+      "totalScore": 0.7743,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 1,
+          "channel": "zhihu",
+          "rank": 2,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E8%BF%91%E8%A7%822026+%E8%87%AA%E7%AB%8B%E8%87%AA%E5%BC%BA&sa=fyb_news"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E8%BF%91%E8%A7%822026+%E8%87%AA%E7%AB%8B%E8%87%AA%E5%BC%BA&sa=fyb_news"
-    },
-    {
-      "id": "evt-25000000",
-      "title": "零下25℃停暖普京质问官员钱去哪了",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9998,
-      "crossSource": 1,
-      "totalScore": 0.8889,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 4,
-          "hot": 4694889,
-          "url": "https://www.toutiao.com/trending/7723102990684454938/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723102990684454938/"
+      "url": ""
     },
     {
       "id": "evt-gdp10000",
       "title": "经济日报：人均GDP超10万元意味什么",
       "category": "economy",
-      "hotScore": 0.595,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.838,
+      "hotScore": 0.5525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7103,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 7,
+          "rank": 8,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34782030"
         }
@@ -102,17 +114,36 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34782030"
     },
     {
-      "id": "evt-14000000",
-      "title": "机车返厂维修 14 天未解决，张雪当场开除技师，如何看待这一管理方式？",
+      "id": "evt-29929990",
+      "title": "299元和2999元的羽绒服差在哪",
       "category": "society",
-      "hotScore": 0.675,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.87,
+      "hotScore": 0.68,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 5,
+          "hot": 4913934,
+          "url": "https://www.toutiao.com/trending/7723235048769457714/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723235048769457714/"
+    },
+    {
+      "id": "evt-anthropic",
+      "title": "Anthropic 被曝「焚书」训练 AI，在东亚收书超 850 吨，扫后即焚式训练会对人类文明造成什么伤害？",
+      "category": "society",
+      "hotScore": 0.6375,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 3,
+          "rank": 4,
           "hot": 0,
           "url": ""
         }
@@ -125,9 +156,9 @@
       "title": "新国标充电宝卖到400元，贵在哪、值不值",
       "category": "society",
       "hotScore": 0.6375,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.855,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
       "sources": [
         {
           "channel": "thepaper",
@@ -140,74 +171,36 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34753987"
     },
     {
-      "id": "evt-50000000",
-      "title": "老兵回忆长津湖战役：-50℃冻掉脚趾",
+      "id": "evt-ai000000",
+      "title": "马斯克：明年AI将几乎全方面超越人类",
       "category": "society",
-      "hotScore": 0.595,
-      "freshness": 0.9998,
-      "crossSource": 1,
-      "totalScore": 0.8379,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 7,
-          "hot": 3478059,
-          "url": "https://www.toutiao.com/trending/7723027437939998770/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723027437939998770/"
-    },
-    {
-      "id": "evt-13000000",
-      "title": "男子收 1300 万拆迁款后被抓，羁押 541 天终判无罪，法院瞒着他到村委会宣读道歉公告，该做法合理吗？",
-      "category": "society",
-      "hotScore": 0.5625,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.825,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 6,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-20000000",
-      "title": "京东年终奖 20薪",
-      "category": "society",
-      "hotScore": 0.56,
+      "hotScore": 0.6,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.824,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
       "sources": [
         {
           "channel": "baidu",
-          "rank": 7,
+          "rank": 6,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%BA%AC%E4%B8%9C%E5%B9%B4%E7%BB%88%E5%A5%96+20%E8%96%AA&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%87%A0%E4%B9%8E%E5%85%A8%E6%96%B9%E9%9D%A2%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%BA%AC%E4%B8%9C%E5%B9%B4%E7%BB%88%E5%A5%96+20%E8%96%AA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%87%A0%E4%B9%8E%E5%85%A8%E6%96%B9%E9%9D%A2%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB&sa=fyb_news"
     },
     {
       "id": "evt-ict00000",
       "title": "“中兴通讯ICT学院”十年账：一所山区高校的2445万元仲裁",
       "category": "society",
-      "hotScore": 0.5525,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.821,
+      "hotScore": 0.51,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6933,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 8,
+          "rank": 9,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34769788"
         }
@@ -216,61 +209,61 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34769788"
     },
     {
-      "id": "evt-48000000",
-      "title": "4名大学生救火保住8辆车获1万元奖金",
+      "id": "evt-85000000",
+      "title": "85岁的罗文姬仍是韩剧一线",
       "category": "society",
-      "hotScore": 0.5525,
-      "freshness": 0.9998,
-      "crossSource": 1,
-      "totalScore": 0.8209,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 8,
-          "hot": 3147078,
-          "url": "https://www.toutiao.com/trending/7723072633109086771/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723072633109086771/"
-    },
-    {
-      "id": "evt-99990000",
-      "title": "王兴兴出资9.999万 成立新合伙企业",
-      "category": "society",
-      "hotScore": 0.52,
+      "hotScore": 0.48,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.808,
+      "crossSource": 0.6309,
+      "totalScore": 0.6813,
       "sources": [
         {
           "channel": "baidu",
-          "rank": 8,
+          "rank": 9,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E7%8E%8B%E5%85%B4%E5%85%B4%E5%87%BA%E8%B5%849.999%E4%B8%87+%E6%88%90%E7%AB%8B%E6%96%B0%E5%90%88%E4%BC%99%E4%BC%81%E4%B8%9A&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=85%E5%B2%81%E7%9A%84%E7%BD%97%E6%96%87%E5%A7%AC%E4%BB%8D%E6%98%AF%E9%9F%A9%E5%89%A7%E4%B8%80%E7%BA%BF&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%8E%8B%E5%85%B4%E5%85%B4%E5%87%BA%E8%B5%849.999%E4%B8%87+%E6%88%90%E7%AB%8B%E6%96%B0%E5%90%88%E4%BC%99%E4%BC%81%E4%B8%9A&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=85%E5%B2%81%E7%9A%84%E7%BD%97%E6%96%87%E5%A7%AC%E4%BB%8D%E6%98%AF%E9%9F%A9%E5%89%A7%E4%B8%80%E7%BA%BF&sa=fyb_news"
     },
     {
-      "id": "evt-ai000000",
-      "title": "休憩的不平等：AI短剧，还是纯过日子？",
+      "id": "evt-app00000",
+      "title": "下载养老APP可领高额养老金是谣言",
       "category": "society",
       "hotScore": 0.425,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.77,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6593,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 11,
+          "hot": 2696824,
+          "url": "https://www.toutiao.com/trending/7722372439648370738/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7722372439648370738/"
+    },
+    {
+      "id": "evt-70000000",
+      "title": "最低零下7℃！上海这波降温为何来得这么猛",
+      "category": "society",
+      "hotScore": 0.425,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6593,
       "sources": [
         {
           "channel": "thepaper",
           "rank": 11,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34695129"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34786531"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34695129"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34786531"
     }
   ]
 }
