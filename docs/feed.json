@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:43:27.723Z",
+  "generatedAt": "2026-12-26T17:06:45.994Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,147 +7,134 @@
   },
   "feed": [
     {
-      "id": "evt-45000000",
-      "title": "四川泸州市发生4.5级地震",
+      "id": "evt-00000000",
+      "title": "大批美军机飞抵古巴附近的佛州",
       "category": "society",
-      "hotScore": 0.76,
-      "freshness": 0.9998,
+      "hotScore": 0.8075,
+      "freshness": 0.9999,
       "crossSource": 1,
-      "totalScore": 0.9039,
+      "totalScore": 0.923,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 6,
-          "hot": 6587231,
-          "url": "https://www.toutiao.com/trending/7723379324594028563/"
+          "rank": 2,
+          "hot": 15188335,
+          "url": "https://www.toutiao.com/trending/7723598258932551206/"
         },
         {
           "channel": "baidu",
-          "rank": 2,
+          "rank": 8,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%B7%9E%E5%B8%82%E5%8F%91%E7%94%9F4.5%E7%BA%A7%E5%9C%B0%E9%9C%87&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E5%A4%A7%E6%89%B9%E7%BE%8E%E5%86%9B%E6%9C%BA%E9%A3%9E%E6%8A%B5%E5%8F%A4%E5%B7%B4%E9%99%84%E8%BF%91%E7%9A%84%E4%BD%9B%E5%B7%9E&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7723379324594028563/"
+      "url": "https://www.toutiao.com/trending/7723598258932551206/"
     },
     {
-      "id": "evt-00000000",
-      "title": "李敏毛新宇等赴毛主席纪念堂缅怀",
+      "id": "evt-39900000",
+      "title": "超市39.9元一斤卤牛腱子竟是纯猪肉",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 0.9998,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.8292,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 10860508,
-          "url": "https://www.toutiao.com/trending/7723517711703736859/"
+          "hot": 16785706,
+          "url": "https://www.toutiao.com/trending/7723555302344032819/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7723517711703736859/"
+      "url": "https://www.toutiao.com/trending/7723555302344032819/"
     },
     {
-      "id": "evt-22000000",
-      "title": "深圳警方通报：22岁女子许某某高坠死亡，排除刑案可能",
+      "id": "evt-30000000",
+      "title": "楼上楼下因噪音纠纷3年报警250多次",
       "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9998,
-      "crossSource": 0.6309,
-      "totalScore": 0.8292,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 1,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34788248"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34788248"
-    },
-    {
-      "id": "evt-ai000000",
-      "title": "“焚书”训AI美国公司遭抵制",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 0.9998,
-      "crossSource": 0.6309,
-      "totalScore": 0.8122,
+      "hotScore": 0.56,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.824,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 2,
-          "hot": 9826994,
-          "url": "https://www.toutiao.com/trending/7722720017770430474/"
+          "rank": 8,
+          "hot": 8335535,
+          "url": "https://www.toutiao.com/trending/7723523218557796914/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 7,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E6%A5%BC%E4%B8%8A%E6%A5%BC%E4%B8%8B%E5%9B%A0%E5%99%AA%E9%9F%B3%E7%BA%A0%E7%BA%B73%E5%B9%B4%E6%8A%A5%E8%AD%A6250%E5%A4%9A%E6%AC%A1&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722720017770430474/"
+      "url": "https://www.toutiao.com/trending/7723523218557796914/"
     },
     {
       "id": "evt-20260000",
-      "title": "2026这些突破振奋人心",
+      "title": "2026年这些纪录被刷新",
       "category": "society",
       "hotScore": 0.765,
-      "freshness": 0.9998,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7952,
+      "totalScore": 0.7953,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 3,
-          "hot": 8891832,
-          "url": "https://www.toutiao.com/trending/7723505175540846131/"
+          "hot": 13742974,
+          "url": "https://www.toutiao.com/trending/7723578316179164699/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7723505175540846131/"
+      "url": "https://www.toutiao.com/trending/7723578316179164699/"
     },
     {
-      "id": "evt-24000000",
-      "title": "24岁电竞选手汪鑫脑出血进ICU",
+      "id": "evt-20272021",
+      "title": "2027年日历和2021年一模一样",
+      "category": "society",
+      "hotScore": 0.76,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7933,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 2,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news"
+    },
+    {
+      "id": "evt-aiant000",
+      "title": "中国AI公司拒绝向Anthropic授权",
       "category": "society",
       "hotScore": 0.7225,
-      "freshness": 0.9998,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7782,
+      "totalScore": 0.7783,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 4,
-          "hot": 8045662,
-          "url": "https://www.toutiao.com/trending/7723525355230727716/"
+          "hot": 12435157,
+          "url": "https://www.toutiao.com/trending/7723045829933727782/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7723525355230727716/"
+      "url": "https://www.toutiao.com/trending/7723045829933727782/"
     },
     {
-      "id": "evt-70000000",
-      "title": "最低零下7℃！上海这波降温为何来得这么猛",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9998,
-      "crossSource": 0.6309,
-      "totalScore": 0.7782,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 4,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34786531"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34786531"
-    },
-    {
-      "id": "evt-20000000",
-      "title": "这部老剧 凭什么火了20年",
+      "id": "evt-an000000",
+      "title": "多家中国公司出手抵制Anthropic",
       "category": "society",
       "hotScore": 0.72,
       "freshness": 1,
@@ -158,144 +145,125 @@
           "channel": "baidu",
           "rank": 3,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E8%BF%99%E9%83%A8%E8%80%81%E5%89%A7+%E5%87%AD%E4%BB%80%E4%B9%88%E7%81%AB%E4%BA%8620%E5%B9%B4&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E8%BF%99%E9%83%A8%E8%80%81%E5%89%A7+%E5%87%AD%E4%BB%80%E4%B9%88%E7%81%AB%E4%BA%8620%E5%B9%B4&sa=fyb_news"
-    },
-    {
-      "id": "evt-spacex00",
-      "title": "SpaceX 一员工病痛中轻生，其家属称其每周工作 80 小时无时间接受治疗，哪些信息值得关注？",
-      "category": "society",
-      "hotScore": 0.7125,
-      "freshness": 0.9998,
-      "crossSource": 0.6309,
-      "totalScore": 0.7742,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 2,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-deepseek",
-      "title": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 0.9998,
-      "crossSource": 0.6309,
-      "totalScore": 0.7442,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 4,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-v0000000",
-      "title": "两名财经大V被查",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7293,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 6,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%B8%A4%E5%90%8D%E8%B4%A2%E7%BB%8F%E5%A4%A7V%E8%A2%AB%E6%9F%A5&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%B8%A4%E5%90%8D%E8%B4%A2%E7%BB%8F%E5%A4%A7V%E8%A2%AB%E6%9F%A5&sa=fyb_news"
-    },
-    {
-      "id": "evt-aiant000",
-      "title": "中国AI公司拒绝向Anthropic授权",
-      "category": "society",
-      "hotScore": 0.595,
-      "freshness": 0.9998,
-      "crossSource": 0.6309,
-      "totalScore": 0.7272,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 7,
-          "hot": 5960373,
-          "url": "https://www.toutiao.com/trending/7723045829933727782/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723045829933727782/"
-    },
-    {
-      "id": "evt-40000000",
-      "title": "4架无人机抬棺 官方最新回应",
-      "category": "society",
-      "hotScore": 0.56,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7133,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA+%E5%AE%98%E6%96%B9%E6%9C%80%E6%96%B0%E5%9B%9E%E5%BA%94&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA+%E5%AE%98%E6%96%B9%E6%9C%80%E6%96%B0%E5%9B%9E%E5%BA%94&sa=fyb_news"
-    },
-    {
-      "id": "evt-60000000",
-      "title": "换个后视镜花了近 6000 元，为什么新能源车买得起修不起？",
-      "category": "society",
-      "hotScore": 0.525,
-      "freshness": 0.9998,
-      "crossSource": 0.6309,
-      "totalScore": 0.6992,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 7,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
+      "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic&sa=fyb_news"
     },
     {
       "id": "evt-18931000",
       "title": "历史上的今天｜1893年12月26日，毛泽东同志诞辰",
       "category": "society",
-      "hotScore": 0.4675,
-      "freshness": 0.9998,
+      "hotScore": 0.68,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6762,
+      "totalScore": 0.7613,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 10,
+          "rank": 5,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34760895"
         }
       ],
       "summary": "",
       "url": "https://www.thepaper.cn/newsDetail_forward_34760895"
+    },
+    {
+      "id": "evt-deepseek",
+      "title": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？",
+      "category": "society",
+      "hotScore": 0.675,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7593,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 3,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-18140000",
+      "title": "18层楼14个楼层有鞋柜",
+      "category": "society",
+      "hotScore": 0.64,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7453,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C&sa=fyb_news"
+    },
+    {
+      "id": "evt-50000000",
+      "title": "日本同意多承担超50%驻日美军经费",
+      "category": "society",
+      "hotScore": 0.6375,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 6,
+          "hot": 10181045,
+          "url": "https://www.toutiao.com/trending/7723178297035342345/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723178297035342345/"
+    },
+    {
+      "id": "evt-deepsee0",
+      "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
+      "category": "society",
+      "hotScore": 0.525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6993,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 7,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-20270000",
+      "title": "专家辟谣2027是无春年不宜婚嫁",
+      "category": "society",
+      "hotScore": 0.425,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6593,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 11,
+          "hot": 6175116,
+          "url": "https://www.toutiao.com/trending/7723229963591352383/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723229963591352383/"
     }
   ]
 }
