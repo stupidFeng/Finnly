@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:47:49.285Z",
+  "generatedAt": "2026-12-26T10:43:27.723Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,86 +7,61 @@
   },
   "feed": [
     {
-      "id": "evt-95000000",
-      "title": "女生担心被哥嫂吃绝户提前立遗嘱",
+      "id": "evt-45000000",
+      "title": "四川泸州市发生4.5级地震",
       "category": "society",
-      "hotScore": 0.64,
-      "freshness": 0.9999,
+      "hotScore": 0.76,
+      "freshness": 0.9998,
       "crossSource": 1,
-      "totalScore": 0.856,
+      "totalScore": 0.9039,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 8,
-          "hot": 4720578,
-          "url": "https://www.toutiao.com/trending/7723057348142547494/"
+          "rank": 6,
+          "hot": 6587231,
+          "url": "https://www.toutiao.com/trending/7723379324594028563/"
         },
         {
           "channel": "baidu",
-          "rank": 5,
+          "rank": 2,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%A5%B3%E7%94%9F%E6%8B%85%E5%BF%83%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E6%8F%90%E5%89%8D%E7%AB%8B%E9%81%97%E5%98%B1&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%B7%9E%E5%B8%82%E5%8F%91%E7%94%9F4.5%E7%BA%A7%E5%9C%B0%E9%9C%87&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7723057348142547494/"
+      "url": "https://www.toutiao.com/trending/7723379324594028563/"
     },
     {
       "id": "evt-00000000",
-      "title": "安雯账号发讣告：丧事从简 谢绝吊唁",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.84,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 17,
-          "hot": 1919244,
-          "url": "https://www.toutiao.com/trending/7723405740353785363/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 6,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%AE%89%E9%9B%AF%E8%B4%A6%E5%8F%B7%E5%8F%91%E8%AE%A3%E5%91%8A%EF%BC%9A%E4%B8%A7%E4%BA%8B%E4%BB%8E%E7%AE%80+%E8%B0%A2%E7%BB%9D%E5%90%8A%E5%94%81&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723405740353785363/"
-    },
-    {
-      "id": "evt-40000000",
-      "title": "女子一周内累计变现4公斤黄金",
+      "title": "李敏毛新宇等赴毛主席纪念堂缅怀",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 0.9999,
+      "freshness": 0.9998,
       "crossSource": 0.6309,
       "totalScore": 0.8292,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 9506078,
-          "url": "https://www.toutiao.com/trending/7722667583408783411/"
+          "hot": 10860508,
+          "url": "https://www.toutiao.com/trending/7723517711703736859/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722667583408783411/"
+      "url": "https://www.toutiao.com/trending/7723517711703736859/"
     },
     {
       "id": "evt-22000000",
       "title": "深圳警方通报：22岁女子许某某高坠死亡，排除刑案可能",
       "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 0.9999,
+      "hotScore": 0.85,
+      "freshness": 0.9998,
       "crossSource": 0.6309,
-      "totalScore": 0.8123,
+      "totalScore": 0.8292,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 2,
+          "rank": 1,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34788248"
         }
@@ -96,12 +71,202 @@
     },
     {
       "id": "evt-ai000000",
-      "title": "华谊要拍 AI 电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI 电影能救华谊吗？",
-      "category": "entertainment",
-      "hotScore": 0.525,
+      "title": "“焚书”训AI美国公司遭抵制",
+      "category": "society",
+      "hotScore": 0.8075,
+      "freshness": 0.9998,
+      "crossSource": 0.6309,
+      "totalScore": 0.8122,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 2,
+          "hot": 9826994,
+          "url": "https://www.toutiao.com/trending/7722720017770430474/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7722720017770430474/"
+    },
+    {
+      "id": "evt-20260000",
+      "title": "2026这些突破振奋人心",
+      "category": "society",
+      "hotScore": 0.765,
+      "freshness": 0.9998,
+      "crossSource": 0.6309,
+      "totalScore": 0.7952,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 3,
+          "hot": 8891832,
+          "url": "https://www.toutiao.com/trending/7723505175540846131/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723505175540846131/"
+    },
+    {
+      "id": "evt-24000000",
+      "title": "24岁电竞选手汪鑫脑出血进ICU",
+      "category": "society",
+      "hotScore": 0.7225,
+      "freshness": 0.9998,
+      "crossSource": 0.6309,
+      "totalScore": 0.7782,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 4,
+          "hot": 8045662,
+          "url": "https://www.toutiao.com/trending/7723525355230727716/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723525355230727716/"
+    },
+    {
+      "id": "evt-70000000",
+      "title": "最低零下7℃！上海这波降温为何来得这么猛",
+      "category": "society",
+      "hotScore": 0.7225,
+      "freshness": 0.9998,
+      "crossSource": 0.6309,
+      "totalScore": 0.7782,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 4,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34786531"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34786531"
+    },
+    {
+      "id": "evt-20000000",
+      "title": "这部老剧 凭什么火了20年",
+      "category": "society",
+      "hotScore": 0.72,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6993,
+      "totalScore": 0.7773,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E8%BF%99%E9%83%A8%E8%80%81%E5%89%A7+%E5%87%AD%E4%BB%80%E4%B9%88%E7%81%AB%E4%BA%8620%E5%B9%B4&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E8%BF%99%E9%83%A8%E8%80%81%E5%89%A7+%E5%87%AD%E4%BB%80%E4%B9%88%E7%81%AB%E4%BA%8620%E5%B9%B4&sa=fyb_news"
+    },
+    {
+      "id": "evt-spacex00",
+      "title": "SpaceX 一员工病痛中轻生，其家属称其每周工作 80 小时无时间接受治疗，哪些信息值得关注？",
+      "category": "society",
+      "hotScore": 0.7125,
+      "freshness": 0.9998,
+      "crossSource": 0.6309,
+      "totalScore": 0.7742,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 2,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-deepseek",
+      "title": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？",
+      "category": "society",
+      "hotScore": 0.6375,
+      "freshness": 0.9998,
+      "crossSource": 0.6309,
+      "totalScore": 0.7442,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 4,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-v0000000",
+      "title": "两名财经大V被查",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%B8%A4%E5%90%8D%E8%B4%A2%E7%BB%8F%E5%A4%A7V%E8%A2%AB%E6%9F%A5&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E4%B8%A4%E5%90%8D%E8%B4%A2%E7%BB%8F%E5%A4%A7V%E8%A2%AB%E6%9F%A5&sa=fyb_news"
+    },
+    {
+      "id": "evt-aiant000",
+      "title": "中国AI公司拒绝向Anthropic授权",
+      "category": "society",
+      "hotScore": 0.595,
+      "freshness": 0.9998,
+      "crossSource": 0.6309,
+      "totalScore": 0.7272,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 7,
+          "hot": 5960373,
+          "url": "https://www.toutiao.com/trending/7723045829933727782/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723045829933727782/"
+    },
+    {
+      "id": "evt-40000000",
+      "title": "4架无人机抬棺 官方最新回应",
+      "category": "society",
+      "hotScore": 0.56,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7133,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 7,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA+%E5%AE%98%E6%96%B9%E6%9C%80%E6%96%B0%E5%9B%9E%E5%BA%94&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA+%E5%AE%98%E6%96%B9%E6%9C%80%E6%96%B0%E5%9B%9E%E5%BA%94&sa=fyb_news"
+    },
+    {
+      "id": "evt-60000000",
+      "title": "换个后视镜花了近 6000 元，为什么新能源车买得起修不起？",
+      "category": "society",
+      "hotScore": 0.525,
+      "freshness": 0.9998,
+      "crossSource": 0.6309,
+      "totalScore": 0.6992,
       "sources": [
         {
           "channel": "zhihu",
@@ -114,118 +279,23 @@
       "url": ""
     },
     {
-      "id": "evt-spacex00",
-      "title": "SpaceX 一员工病痛中轻生，其家属称其每周工作 80 小时无时间接受治疗，哪些信息值得关注？",
+      "id": "evt-18931000",
+      "title": "历史上的今天｜1893年12月26日，毛泽东同志诞辰",
       "category": "society",
-      "hotScore": 0.75,
-      "freshness": 1,
+      "hotScore": 0.4675,
+      "freshness": 0.9998,
       "crossSource": 0.6309,
-      "totalScore": 0.7893,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 1,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-2627nba0",
-      "title": "2627 赛季 NBA 常规赛 76 人 126:104 湖人，詹姆斯布朗尼上演首次父子对决，如何评价这场比赛？",
-      "category": "society",
-      "hotScore": 0.7125,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7743,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 2,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-20260000",
-      "title": "2026这些突破振奋人心",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7613,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 4,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83&sa=fyb_news"
-    },
-    {
-      "id": "evt-70000000",
-      "title": "最低零下7℃！上海这波降温为何来得这么猛",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7613,
+      "totalScore": 0.6762,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 5,
+          "rank": 10,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34786531"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34760895"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34786531"
-    },
-    {
-      "id": "evt-60000000",
-      "title": "换个后视镜花了近 6000 元，为什么新能源车买得起修不起？",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7443,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 4,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-19000000",
-      "title": "有数·统计年鉴里的中国｜19省份交通事故死亡人数下降，全国非机动车死亡却接近翻倍",
-      "category": "society",
-      "hotScore": 0.51,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.6933,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 9,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34719205"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34719205"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34760895"
     }
   ]
 }
