@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:37:22.994Z",
+  "generatedAt": "2026-12-26T03:47:49.285Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,20 +7,121 @@
   },
   "feed": [
     {
+      "id": "evt-95000000",
+      "title": "女生担心被哥嫂吃绝户提前立遗嘱",
+      "category": "society",
+      "hotScore": 0.64,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.856,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 8,
+          "hot": 4720578,
+          "url": "https://www.toutiao.com/trending/7723057348142547494/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%A5%B3%E7%94%9F%E6%8B%85%E5%BF%83%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E6%8F%90%E5%89%8D%E7%AB%8B%E9%81%97%E5%98%B1&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723057348142547494/"
+    },
+    {
+      "id": "evt-00000000",
+      "title": "安雯账号发讣告：丧事从简 谢绝吊唁",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.84,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 17,
+          "hot": 1919244,
+          "url": "https://www.toutiao.com/trending/7723405740353785363/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%AE%89%E9%9B%AF%E8%B4%A6%E5%8F%B7%E5%8F%91%E8%AE%A3%E5%91%8A%EF%BC%9A%E4%B8%A7%E4%BA%8B%E4%BB%8E%E7%AE%80+%E8%B0%A2%E7%BB%9D%E5%90%8A%E5%94%81&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723405740353785363/"
+    },
+    {
+      "id": "evt-40000000",
+      "title": "女子一周内累计变现4公斤黄金",
+      "category": "society",
+      "hotScore": 0.85,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.8292,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 1,
+          "hot": 9506078,
+          "url": "https://www.toutiao.com/trending/7722667583408783411/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7722667583408783411/"
+    },
+    {
       "id": "evt-22000000",
-      "title": "警方通报 22 岁女子许某某高坠死亡，排除刑案可能，哪些信息值得关注？",
+      "title": "深圳警方通报：22岁女子许某某高坠死亡，排除刑案可能",
       "category": "society",
       "hotScore": 0.8075,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.923,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.8123,
       "sources": [
         {
           "channel": "thepaper",
           "rank": 2,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34788248"
-        },
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34788248"
+    },
+    {
+      "id": "evt-ai000000",
+      "title": "华谊要拍 AI 电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI 电影能救华谊吗？",
+      "category": "entertainment",
+      "hotScore": 0.525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6993,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 7,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-spacex00",
+      "title": "SpaceX 一员工病痛中轻生，其家属称其每周工作 80 小时无时间接受治疗，哪些信息值得关注？",
+      "category": "society",
+      "hotScore": 0.75,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7893,
+      "sources": [
         {
           "channel": "zhihu",
           "rank": 1,
@@ -29,96 +130,52 @@
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34788248"
+      "url": ""
     },
     {
-      "id": "evt-00000000",
-      "title": "人民日报评上海打车新规",
+      "id": "evt-2627nba0",
+      "title": "2627 赛季 NBA 常规赛 76 人 126:104 湖人，詹姆斯布朗尼上演首次父子对决，如何评价这场比赛？",
       "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.855,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 6,
-          "hot": 5042583,
-          "url": "https://www.toutiao.com/trending/7717133749548224034/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 6,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7717133749548224034/"
-    },
-    {
-      "id": "evt-41000000",
-      "title": "文班圣诞夜爆砍41分 马刺力擒尼克斯",
-      "category": "society",
-      "hotScore": 0.8075,
+      "hotScore": 0.7125,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.8123,
+      "totalScore": 0.7743,
       "sources": [
         {
-          "channel": "toutiao",
+          "channel": "zhihu",
           "rank": 2,
-          "hot": 7522650,
-          "url": "https://www.toutiao.com/trending/7723378136276012595/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723378136276012595/"
-    },
-    {
-      "id": "evt-20290000",
-      "title": "全国高中学龄人口2029年达峰",
-      "category": "society",
-      "hotScore": 0.72,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7773,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 3,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%85%A8%E5%9B%BD%E9%AB%98%E4%B8%AD%E5%AD%A6%E9%BE%84%E4%BA%BA%E5%8F%A32029%E5%B9%B4%E8%BE%BE%E5%B3%B0&sa=fyb_news"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%85%A8%E5%9B%BD%E9%AB%98%E4%B8%AD%E5%AD%A6%E9%BE%84%E4%BA%BA%E5%8F%A32029%E5%B9%B4%E8%BE%BE%E5%B3%B0&sa=fyb_news"
+      "url": ""
     },
     {
-      "id": "evt-29929990",
-      "title": "299元和2999元的羽绒服差在哪",
+      "id": "evt-20260000",
+      "title": "2026这些突破振奋人心",
       "category": "society",
       "hotScore": 0.68,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.7613,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 5,
-          "hot": 5572916,
-          "url": "https://www.toutiao.com/trending/7723235048769457714/"
+          "channel": "baidu",
+          "rank": 4,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7723235048769457714/"
+      "url": "https://m.baidu.com/s?word=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83&sa=fyb_news"
     },
     {
       "id": "evt-70000000",
       "title": "最低零下7℃！上海这波降温为何来得这么猛",
       "category": "society",
       "hotScore": 0.68,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.7613,
       "sources": [
@@ -133,17 +190,17 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34786531"
     },
     {
-      "id": "evt-anthropic",
-      "title": "Anthropic 被曝「焚书」训练 AI，在东亚收书超 850 吨，扫后即焚式训练会对人类文明造成什么伤害？",
+      "id": "evt-60000000",
+      "title": "换个后视镜花了近 6000 元，为什么新能源车买得起修不起？",
       "category": "society",
-      "hotScore": 0.675,
+      "hotScore": 0.6375,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7593,
+      "totalScore": 0.7443,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 3,
+          "rank": 4,
           "hot": 0,
           "url": ""
         }
@@ -152,49 +209,11 @@
       "url": ""
     },
     {
-      "id": "evt-ai000000",
-      "title": "马斯克：明年AI将几乎全方面超越人类",
-      "category": "society",
-      "hotScore": 0.56,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7133,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%87%A0%E4%B9%8E%E5%85%A8%E6%96%B9%E9%9D%A2%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%87%A0%E4%B9%8E%E5%85%A8%E6%96%B9%E9%9D%A2%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB&sa=fyb_news"
-    },
-    {
-      "id": "evt-a3100000",
-      "title": "奥迪A3跌破10万",
+      "id": "evt-19000000",
+      "title": "有数·统计年鉴里的中国｜19省份交通事故死亡人数下降，全国非机动车死亡却接近翻倍",
       "category": "society",
       "hotScore": 0.51,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6933,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 9,
-          "hot": 3735637,
-          "url": "https://www.toutiao.com/trending/7722877677032243738/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7722877677032243738/"
-    },
-    {
-      "id": "evt-40000000",
-      "title": "新国标充电宝卖到400元，贵在哪、值不值",
-      "category": "society",
-      "hotScore": 0.51,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.6933,
       "sources": [
@@ -202,87 +221,11 @@
           "channel": "thepaper",
           "rank": 9,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34753987"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34719205"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34753987"
-    },
-    {
-      "id": "evt-18000000",
-      "title": "18岁小伙打零工攒钱骑电摩到韶山",
-      "category": "society",
-      "hotScore": 0.4675,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6763,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 10,
-          "hot": 3380144,
-          "url": "https://www.toutiao.com/trending/7723183455681315355/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723183455681315355/"
-    },
-    {
-      "id": "evt-app00000",
-      "title": "下载养老APP可领高额养老金是谣言",
-      "category": "society",
-      "hotScore": 0.425,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6593,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 11,
-          "hot": 3058481,
-          "url": "https://www.toutiao.com/trending/7722372439648370738/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7722372439648370738/"
-    },
-    {
-      "id": "evt-ict00000",
-      "title": "“中兴通讯ICT学院”十年账：一所山区高校的2445万元仲裁",
-      "category": "society",
-      "hotScore": 0.425,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6593,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 11,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34769788"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34769788"
-    },
-    {
-      "id": "evt-rts00000",
-      "title": "RTS 四天王：红警、星际、帝国、魔兽，你会把黄金时代最佳 RTS 颁给谁？",
-      "category": "society",
-      "hotScore": 0.4125,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6543,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 10,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
+      "url": "https://www.thepaper.cn/newsDetail_forward_34719205"
     }
   ]
 }
