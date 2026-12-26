@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:06:45.994Z",
+  "generatedAt": "2026-12-26T21:12:37.124Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,18 +7,43 @@
   },
   "feed": [
     {
-      "id": "evt-00000000",
-      "title": "大批美军机飞抵古巴附近的佛州",
+      "id": "evt-20272021",
+      "title": "2027年日历和2021年一模一样",
       "category": "society",
-      "hotScore": 0.8075,
+      "hotScore": 0.76,
       "freshness": 0.9999,
       "crossSource": 1,
-      "totalScore": 0.923,
+      "totalScore": 0.904,
       "sources": [
         {
           "channel": "toutiao",
+          "rank": 5,
+          "hot": 11510948,
+          "url": "https://www.toutiao.com/trending/7723215274363273766/"
+        },
+        {
+          "channel": "baidu",
           "rank": 2,
-          "hot": 15188335,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723215274363273766/"
+    },
+    {
+      "id": "evt-00000000",
+      "title": "大批美军机飞抵古巴附近的佛州",
+      "category": "society",
+      "hotScore": 0.7225,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.889,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 4,
+          "hot": 12721565,
           "url": "https://www.toutiao.com/trending/7723598258932551206/"
         },
         {
@@ -43,7 +68,7 @@
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 16785706,
+          "hot": 17172317,
           "url": "https://www.toutiao.com/trending/7723555302344032819/"
         }
       ],
@@ -61,8 +86,8 @@
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 8,
-          "hot": 8335535,
+          "rank": 13,
+          "hot": 5172202,
           "url": "https://www.toutiao.com/trending/7723523218557796914/"
         },
         {
@@ -76,6 +101,25 @@
       "url": "https://www.toutiao.com/trending/7723523218557796914/"
     },
     {
+      "id": "evt-aiant000",
+      "title": "中国AI公司拒绝向Anthropic授权",
+      "category": "society",
+      "hotScore": 0.8075,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.8123,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 2,
+          "hot": 15538155,
+          "url": "https://www.toutiao.com/trending/7723045829933727782/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723045829933727782/"
+    },
+    {
       "id": "evt-20260000",
       "title": "2026年这些纪录被刷新",
       "category": "society",
@@ -87,50 +131,12 @@
         {
           "channel": "toutiao",
           "rank": 3,
-          "hot": 13742974,
+          "hot": 14059504,
           "url": "https://www.toutiao.com/trending/7723578316179164699/"
         }
       ],
       "summary": "",
       "url": "https://www.toutiao.com/trending/7723578316179164699/"
-    },
-    {
-      "id": "evt-20272021",
-      "title": "2027年日历和2021年一模一样",
-      "category": "society",
-      "hotScore": 0.76,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7933,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news"
-    },
-    {
-      "id": "evt-aiant000",
-      "title": "中国AI公司拒绝向Anthropic授权",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7783,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 4,
-          "hot": 12435157,
-          "url": "https://www.toutiao.com/trending/7723045829933727782/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723045829933727782/"
     },
     {
       "id": "evt-an000000",
@@ -152,30 +158,11 @@
       "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic&sa=fyb_news"
     },
     {
-      "id": "evt-18931000",
-      "title": "历史上的今天｜1893年12月26日，毛泽东同志诞辰",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7613,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34760895"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34760895"
-    },
-    {
       "id": "evt-deepseek",
       "title": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？",
       "category": "society",
       "hotScore": 0.675,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.7593,
       "sources": [
@@ -190,27 +177,8 @@
       "url": ""
     },
     {
-      "id": "evt-18140000",
-      "title": "18层楼14个楼层有鞋柜",
-      "category": "society",
-      "hotScore": 0.64,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7453,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C&sa=fyb_news"
-    },
-    {
-      "id": "evt-50000000",
-      "title": "日本同意多承担超50%驻日美军经费",
+      "id": "evt-24000000",
+      "title": "总在凌晨2-4点醒？可能是身体在求救",
       "category": "society",
       "hotScore": 0.6375,
       "freshness": 0.9999,
@@ -220,25 +188,82 @@
         {
           "channel": "toutiao",
           "rank": 6,
-          "hot": 10181045,
-          "url": "https://www.toutiao.com/trending/7723178297035342345/"
+          "hot": 10415536,
+          "url": "https://www.toutiao.com/trending/7723571652273061926/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7723178297035342345/"
+      "url": "https://www.toutiao.com/trending/7723571652273061926/"
     },
     {
-      "id": "evt-deepsee0",
-      "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
+      "id": "evt-18140000",
+      "title": "18层楼14个楼层有鞋柜",
       "category": "society",
-      "hotScore": 0.525,
+      "hotScore": 0.6,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6993,
+      "totalScore": 0.7293,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C&sa=fyb_news"
+    },
+    {
+      "id": "evt-43000000",
+      "title": "娃哈哈停摆43天谁受影响最大",
+      "category": "society",
+      "hotScore": 0.595,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7273,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 7,
+          "hot": 9424367,
+          "url": "https://www.toutiao.com/trending/7723615935675764251/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723615935675764251/"
+    },
+    {
+      "id": "evt-18931000",
+      "title": "历史上的今天｜1893年12月26日，毛泽东同志诞辰",
+      "category": "society",
+      "hotScore": 0.595,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7273,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 7,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34760895"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34760895"
+    },
+    {
+      "id": "evt-20000000",
+      "title": "米哈游要求 20 余家平台停止旗下游戏账号交易，该举措能遏制初始号黑灰产吗？",
+      "category": "society",
+      "hotScore": 0.45,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6693,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 7,
+          "rank": 9,
           "hot": 0,
           "url": ""
         }
@@ -258,7 +283,7 @@
         {
           "channel": "toutiao",
           "rank": 11,
-          "hot": 6175116,
+          "hot": 6317342,
           "url": "https://www.toutiao.com/trending/7723229963591352383/"
         }
       ],
