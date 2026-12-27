@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:05:54.169Z",
+  "generatedAt": "2026-12-27T07:57:21.534Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,307 +7,213 @@
   },
   "feed": [
     {
-      "id": "evt-70000000",
-      "title": "上海近7000人赶考网约车证",
+      "id": "evt-00000000",
+      "title": "幽门螺杆菌致癌量排第一",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 0.9997,
-      "crossSource": 1,
-      "totalScore": 0.9399,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 6795481,
-          "url": "https://www.toutiao.com/trending/7722696412919808019/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%B8%8A%E6%B5%B7%E8%BF%917000%E4%BA%BA%E8%B5%B6%E8%80%83%E7%BD%91%E7%BA%A6%E8%BD%A6%E8%AF%81&sa=fyb_news"
+          "hot": 8584682,
+          "url": "https://www.toutiao.com/trending/7723428213858402342/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722696412919808019/"
+      "url": "https://www.toutiao.com/trending/7723428213858402342/"
     },
     {
-      "id": "evt-00000000",
-      "title": "雷军直播忘关礼物功能 脸上特效乱飞",
+      "id": "evt-60000000",
+      "title": "美国为何60年来极限施压古巴",
       "category": "society",
       "hotScore": 0.8075,
-      "freshness": 0.9997,
-      "crossSource": 1,
-      "totalScore": 0.9229,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.8123,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 2,
-          "hot": 6148806,
-          "url": "https://www.toutiao.com/trending/7723112240483746330/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 14,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E9%9B%B7%E5%86%9B%E7%9B%B4%E6%92%AD%E5%BF%98%E5%85%B3%E7%A4%BC%E7%89%A9%E5%8A%9F%E8%83%BD+%E8%84%B8%E4%B8%8A%E7%89%B9%E6%95%88%E4%B9%B1%E9%A3%9E&sa=fyb_news"
+          "hot": 7767742,
+          "url": "https://www.toutiao.com/trending/7723876452495609395/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7723112240483746330/"
-    },
-    {
-      "id": "evt-39900000",
-      "title": "39.9元一斤的卤牛肉竟是纯猪肉",
-      "category": "society",
-      "hotScore": 0.5525,
-      "freshness": 0.9997,
-      "crossSource": 1,
-      "totalScore": 0.8209,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 8,
-          "hot": 3374536,
-          "url": "https://www.toutiao.com/trending/7723555302344032819/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 8,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=39.9%E5%85%83%E4%B8%80%E6%96%A4%E7%9A%84%E5%8D%A4%E7%89%9B%E8%82%89%E7%AB%9F%E6%98%AF%E7%BA%AF%E7%8C%AA%E8%82%89&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723555302344032819/"
+      "url": "https://www.toutiao.com/trending/7723876452495609395/"
     },
     {
       "id": "evt-20260000",
-      "title": "2026年这些纪录被刷新",
+      "title": "习近平主席的2026外交足迹",
       "category": "society",
-      "hotScore": 0.765,
-      "freshness": 0.9997,
-      "crossSource": 0.6309,
-      "totalScore": 0.7952,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 3,
-          "hot": 5563670,
-          "url": "https://www.toutiao.com/trending/7723578316179164699/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723578316179164699/"
-    },
-    {
-      "id": "evt-30000000",
-      "title": "30项硬举措！护航民营经济再出招",
-      "category": "economy",
-      "hotScore": 0.68,
+      "hotScore": 0.8,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7613,
+      "totalScore": 0.8093,
       "sources": [
         {
           "channel": "baidu",
-          "rank": 4,
+          "rank": 1,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%EF%BC%81%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E5%86%8D%E5%87%BA%E6%8B%9B&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%842026%E5%A4%96%E4%BA%A4%E8%B6%B3%E8%BF%B9&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%EF%BC%81%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E5%86%8D%E5%87%BA%E6%8B%9B&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%842026%E5%A4%96%E4%BA%A4%E8%B6%B3%E8%BF%B9&sa=fyb_news"
     },
     {
-      "id": "evt-50000000",
-      "title": "罗素兄弟回应《复联 5》负面评价，称影片面向儿童观众，超级英雄电影究竟应该拍给谁看？",
-      "category": "entertainment",
-      "hotScore": 0.675,
-      "freshness": 0.9997,
+      "id": "evt-20000000",
+      "title": "缠斗近200年 美国为何死咬古巴不放",
+      "category": "society",
+      "hotScore": 0.76,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7592,
+      "totalScore": 0.7933,
       "sources": [
         {
-          "channel": "zhihu",
-          "rank": 3,
+          "channel": "baidu",
+          "rank": 2,
           "hot": 0,
-          "url": ""
+          "url": "https://m.baidu.com/s?word=%E7%BC%A0%E6%96%97%E8%BF%91200%E5%B9%B4+%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%AD%BB%E5%92%AC%E5%8F%A4%E5%B7%B4%E4%B8%8D%E6%94%BE&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://m.baidu.com/s?word=%E7%BC%A0%E6%96%97%E8%BF%91200%E5%B9%B4+%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%AD%BB%E5%92%AC%E5%8F%A4%E5%B7%B4%E4%B8%8D%E6%94%BE&sa=fyb_news"
+    },
+    {
+      "id": "evt-a0000000",
+      "title": "A股下周迎来红包雨",
+      "category": "society",
+      "hotScore": 0.72,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7773,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=A%E8%82%A1%E4%B8%8B%E5%91%A8%E8%BF%8E%E6%9D%A5%E7%BA%A2%E5%8C%85%E9%9B%A8&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=A%E8%82%A1%E4%B8%8B%E5%91%A8%E8%BF%8E%E6%9D%A5%E7%BA%A2%E5%8C%85%E9%9B%A8&sa=fyb_news"
     },
     {
       "id": "evt-13600000",
       "title": "13 岁少年遭 6 名同龄人殴打，警方称视频灭失，两个月后却在同学群传播，派出所是否存在失职？应担哪些责任？",
       "category": "society",
-      "hotScore": 0.75,
-      "freshness": 0.9997,
-      "crossSource": 0.6309,
-      "totalScore": 0.7892,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 1,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-aiant000",
-      "title": "中国AI公司拒绝向Anthropic授权",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 0.9997,
-      "crossSource": 0.6309,
-      "totalScore": 0.7612,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 5,
-          "hot": 4555147,
-          "url": "https://www.toutiao.com/trending/7723045829933727782/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723045829933727782/"
-    },
-    {
-      "id": "evt-24000000",
-      "title": "总在凌晨2-4点醒？可能是身体在求救",
-      "category": "society",
-      "hotScore": 0.595,
-      "freshness": 0.9997,
-      "crossSource": 0.6309,
-      "totalScore": 0.7272,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 7,
-          "hot": 3729439,
-          "url": "https://www.toutiao.com/trending/7723571652273061926/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723571652273061926/"
-    },
-    {
-      "id": "evt-claudecod",
-      "title": "怎么看 Claude Code 作者称半年没读代码，认为最好的工程师是问对问题的人，逐步淘汰传统编程面试？",
-      "category": "society",
-      "hotScore": 0.525,
-      "freshness": 0.9997,
-      "crossSource": 0.6309,
-      "totalScore": 0.6992,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 7,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-25000000",
-      "title": "马斯克明年计划采购 2500 亿美元的英伟达芯片，全世界买英伟达都要排队，凭什么他可以大量采购？",
-      "category": "society",
-      "hotScore": 0.4875,
-      "freshness": 0.9997,
-      "crossSource": 0.6309,
-      "totalScore": 0.6842,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 8,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-20272021",
-      "title": "2027年日历和2021年一模一样",
-      "category": "society",
-      "hotScore": 0.48,
+      "hotScore": 0.7125,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6813,
+      "totalScore": 0.7743,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 2,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-36000000",
+      "title": "36岁网红小李教练心梗去世",
+      "category": "society",
+      "hotScore": 0.64,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7453,
       "sources": [
         {
           "channel": "baidu",
-          "rank": 9,
+          "rank": 5,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=36%E5%B2%81%E7%BD%91%E7%BA%A2%E5%B0%8F%E6%9D%8E%E6%95%99%E7%BB%83%E5%BF%83%E6%A2%97%E5%8E%BB%E4%B8%96&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=36%E5%B2%81%E7%BD%91%E7%BA%A2%E5%B0%8F%E6%9D%8E%E6%95%99%E7%BB%83%E5%BF%83%E6%A2%97%E5%8E%BB%E4%B8%96&sa=fyb_news"
     },
     {
       "id": "evt-ai000000",
-      "title": "多家银企直联账户遭AI攻击",
+      "title": "黑客借助 AI 攻击多家银企直联支付账户，有企业被盗百万元，将造成哪些影响？企业安全防护体系还能应对吗？",
       "category": "society",
-      "hotScore": 0.4675,
-      "freshness": 0.9997,
+      "hotScore": 0.6375,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6762,
+      "totalScore": 0.7443,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 10,
-          "hot": 2762836,
-          "url": "https://www.toutiao.com/trending/7723172286731255851/"
+          "channel": "zhihu",
+          "rank": 4,
+          "hot": 0,
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7723172286731255851/"
+      "url": ""
     },
     {
-      "id": "evt-80000000",
-      "title": "流失80载国宝终合璧，子弹库帛书《四时令》回归祖国",
+      "id": "evt-10001000",
+      "title": "“我不敢花1000却敢花100个9块9”",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%88%91%E4%B8%8D%E6%95%A2%E8%8A%B11000%E5%8D%B4%E6%95%A2%E8%8A%B1100%E4%B8%AA9%E5%9D%979%E2%80%9D&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%88%91%E4%B8%8D%E6%95%A2%E8%8A%B11000%E5%8D%B4%E6%95%A2%E8%8A%B1100%E4%B8%AA9%E5%9D%979%E2%80%9D&sa=fyb_news"
+    },
+    {
+      "id": "evt-11200000",
+      "title": "如何看待前 11 月 20 万元以上汽车品牌销量出炉，小米以 38.79 万辆超过宝马，位居第二，仅次于特斯拉？",
+      "category": "society",
+      "hotScore": 0.5625,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7143,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 6,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-28600000",
+      "title": "普京签署总统令征兵28.6万人，释放何种信号？",
       "category": "society",
       "hotScore": 0.4675,
-      "freshness": 0.9997,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6762,
+      "totalScore": 0.6763,
       "sources": [
         {
           "channel": "thepaper",
           "rank": 10,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34791340"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34793440"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34791340"
-    },
-    {
-      "id": "evt-an000000",
-      "title": "多家中国公司出手抵制Anthropic",
-      "category": "society",
-      "hotScore": 0.44,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6653,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 10,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34793440"
     }
   ]
 }
