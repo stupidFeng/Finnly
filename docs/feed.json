@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:12:37.124Z",
+  "generatedAt": "2026-12-27T01:05:54.169Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,131 +7,93 @@
   },
   "feed": [
     {
-      "id": "evt-20272021",
-      "title": "2027年日历和2021年一模一样",
+      "id": "evt-70000000",
+      "title": "上海近7000人赶考网约车证",
       "category": "society",
-      "hotScore": 0.76,
-      "freshness": 0.9999,
+      "hotScore": 0.85,
+      "freshness": 0.9997,
       "crossSource": 1,
-      "totalScore": 0.904,
+      "totalScore": 0.9399,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 5,
-          "hot": 11510948,
-          "url": "https://www.toutiao.com/trending/7723215274363273766/"
+          "rank": 1,
+          "hot": 6795481,
+          "url": "https://www.toutiao.com/trending/7722696412919808019/"
         },
         {
           "channel": "baidu",
           "rank": 2,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E4%B8%8A%E6%B5%B7%E8%BF%917000%E4%BA%BA%E8%B5%B6%E8%80%83%E7%BD%91%E7%BA%A6%E8%BD%A6%E8%AF%81&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7723215274363273766/"
+      "url": "https://www.toutiao.com/trending/7722696412919808019/"
     },
     {
       "id": "evt-00000000",
-      "title": "大批美军机飞抵古巴附近的佛州",
+      "title": "雷军直播忘关礼物功能 脸上特效乱飞",
       "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
+      "hotScore": 0.8075,
+      "freshness": 0.9997,
       "crossSource": 1,
-      "totalScore": 0.889,
+      "totalScore": 0.9229,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 4,
-          "hot": 12721565,
-          "url": "https://www.toutiao.com/trending/7723598258932551206/"
+          "rank": 2,
+          "hot": 6148806,
+          "url": "https://www.toutiao.com/trending/7723112240483746330/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 14,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E9%9B%B7%E5%86%9B%E7%9B%B4%E6%92%AD%E5%BF%98%E5%85%B3%E7%A4%BC%E7%89%A9%E5%8A%9F%E8%83%BD+%E8%84%B8%E4%B8%8A%E7%89%B9%E6%95%88%E4%B9%B1%E9%A3%9E&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723112240483746330/"
+    },
+    {
+      "id": "evt-39900000",
+      "title": "39.9元一斤的卤牛肉竟是纯猪肉",
+      "category": "society",
+      "hotScore": 0.5525,
+      "freshness": 0.9997,
+      "crossSource": 1,
+      "totalScore": 0.8209,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 8,
+          "hot": 3374536,
+          "url": "https://www.toutiao.com/trending/7723555302344032819/"
         },
         {
           "channel": "baidu",
           "rank": 8,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%A4%A7%E6%89%B9%E7%BE%8E%E5%86%9B%E6%9C%BA%E9%A3%9E%E6%8A%B5%E5%8F%A4%E5%B7%B4%E9%99%84%E8%BF%91%E7%9A%84%E4%BD%9B%E5%B7%9E&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723598258932551206/"
-    },
-    {
-      "id": "evt-39900000",
-      "title": "超市39.9元一斤卤牛腱子竟是纯猪肉",
-      "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.8293,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 1,
-          "hot": 17172317,
-          "url": "https://www.toutiao.com/trending/7723555302344032819/"
+          "url": "https://m.baidu.com/s?word=39.9%E5%85%83%E4%B8%80%E6%96%A4%E7%9A%84%E5%8D%A4%E7%89%9B%E8%82%89%E7%AB%9F%E6%98%AF%E7%BA%AF%E7%8C%AA%E8%82%89&sa=fyb_news"
         }
       ],
       "summary": "",
       "url": "https://www.toutiao.com/trending/7723555302344032819/"
     },
     {
-      "id": "evt-30000000",
-      "title": "楼上楼下因噪音纠纷3年报警250多次",
-      "category": "society",
-      "hotScore": 0.56,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.824,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 13,
-          "hot": 5172202,
-          "url": "https://www.toutiao.com/trending/7723523218557796914/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%A5%BC%E4%B8%8A%E6%A5%BC%E4%B8%8B%E5%9B%A0%E5%99%AA%E9%9F%B3%E7%BA%A0%E7%BA%B73%E5%B9%B4%E6%8A%A5%E8%AD%A6250%E5%A4%9A%E6%AC%A1&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723523218557796914/"
-    },
-    {
-      "id": "evt-aiant000",
-      "title": "中国AI公司拒绝向Anthropic授权",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.8123,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 2,
-          "hot": 15538155,
-          "url": "https://www.toutiao.com/trending/7723045829933727782/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723045829933727782/"
-    },
-    {
       "id": "evt-20260000",
       "title": "2026年这些纪录被刷新",
       "category": "society",
       "hotScore": 0.765,
-      "freshness": 0.9999,
+      "freshness": 0.9997,
       "crossSource": 0.6309,
-      "totalScore": 0.7953,
+      "totalScore": 0.7952,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 3,
-          "hot": 14059504,
+          "hot": 5563670,
           "url": "https://www.toutiao.com/trending/7723578316179164699/"
         }
       ],
@@ -139,32 +101,32 @@
       "url": "https://www.toutiao.com/trending/7723578316179164699/"
     },
     {
-      "id": "evt-an000000",
-      "title": "多家中国公司出手抵制Anthropic",
-      "category": "society",
-      "hotScore": 0.72,
+      "id": "evt-30000000",
+      "title": "30项硬举措！护航民营经济再出招",
+      "category": "economy",
+      "hotScore": 0.68,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7773,
+      "totalScore": 0.7613,
       "sources": [
         {
           "channel": "baidu",
-          "rank": 3,
+          "rank": 4,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%EF%BC%81%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E5%86%8D%E5%87%BA%E6%8B%9B&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%EF%BC%81%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E5%86%8D%E5%87%BA%E6%8B%9B&sa=fyb_news"
     },
     {
-      "id": "evt-deepseek",
-      "title": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？",
-      "category": "society",
+      "id": "evt-50000000",
+      "title": "罗素兄弟回应《复联 5》负面评价，称影片面向儿童观众，超级英雄电影究竟应该拍给谁看？",
+      "category": "entertainment",
       "hotScore": 0.675,
-      "freshness": 0.9999,
+      "freshness": 0.9997,
       "crossSource": 0.6309,
-      "totalScore": 0.7593,
+      "totalScore": 0.7592,
       "sources": [
         {
           "channel": "zhihu",
@@ -177,18 +139,56 @@
       "url": ""
     },
     {
-      "id": "evt-24000000",
-      "title": "总在凌晨2-4点醒？可能是身体在求救",
+      "id": "evt-13600000",
+      "title": "13 岁少年遭 6 名同龄人殴打，警方称视频灭失，两个月后却在同学群传播，派出所是否存在失职？应担哪些责任？",
       "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 0.9999,
+      "hotScore": 0.75,
+      "freshness": 0.9997,
       "crossSource": 0.6309,
-      "totalScore": 0.7443,
+      "totalScore": 0.7892,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 1,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-aiant000",
+      "title": "中国AI公司拒绝向Anthropic授权",
+      "category": "society",
+      "hotScore": 0.68,
+      "freshness": 0.9997,
+      "crossSource": 0.6309,
+      "totalScore": 0.7612,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 6,
-          "hot": 10415536,
+          "rank": 5,
+          "hot": 4555147,
+          "url": "https://www.toutiao.com/trending/7723045829933727782/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723045829933727782/"
+    },
+    {
+      "id": "evt-24000000",
+      "title": "总在凌晨2-4点醒？可能是身体在求救",
+      "category": "society",
+      "hotScore": 0.595,
+      "freshness": 0.9997,
+      "crossSource": 0.6309,
+      "totalScore": 0.7272,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 7,
+          "hot": 3729439,
           "url": "https://www.toutiao.com/trending/7723571652273061926/"
         }
       ],
@@ -196,74 +196,17 @@
       "url": "https://www.toutiao.com/trending/7723571652273061926/"
     },
     {
-      "id": "evt-18140000",
-      "title": "18层楼14个楼层有鞋柜",
+      "id": "evt-claudecod",
+      "title": "怎么看 Claude Code 作者称半年没读代码，认为最好的工程师是问对问题的人，逐步淘汰传统编程面试？",
       "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
+      "hotScore": 0.525,
+      "freshness": 0.9997,
       "crossSource": 0.6309,
-      "totalScore": 0.7293,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 6,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C&sa=fyb_news"
-    },
-    {
-      "id": "evt-43000000",
-      "title": "娃哈哈停摆43天谁受影响最大",
-      "category": "society",
-      "hotScore": 0.595,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7273,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 7,
-          "hot": 9424367,
-          "url": "https://www.toutiao.com/trending/7723615935675764251/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723615935675764251/"
-    },
-    {
-      "id": "evt-18931000",
-      "title": "历史上的今天｜1893年12月26日，毛泽东同志诞辰",
-      "category": "society",
-      "hotScore": 0.595,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7273,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 7,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34760895"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34760895"
-    },
-    {
-      "id": "evt-20000000",
-      "title": "米哈游要求 20 余家平台停止旗下游戏账号交易，该举措能遏制初始号黑灰产吗？",
-      "category": "society",
-      "hotScore": 0.45,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.6693,
+      "totalScore": 0.6992,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 9,
+          "rank": 7,
           "hot": 0,
           "url": ""
         }
@@ -272,23 +215,99 @@
       "url": ""
     },
     {
-      "id": "evt-20270000",
-      "title": "专家辟谣2027是无春年不宜婚嫁",
+      "id": "evt-25000000",
+      "title": "马斯克明年计划采购 2500 亿美元的英伟达芯片，全世界买英伟达都要排队，凭什么他可以大量采购？",
       "category": "society",
-      "hotScore": 0.425,
-      "freshness": 0.9999,
+      "hotScore": 0.4875,
+      "freshness": 0.9997,
       "crossSource": 0.6309,
-      "totalScore": 0.6593,
+      "totalScore": 0.6842,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 11,
-          "hot": 6317342,
-          "url": "https://www.toutiao.com/trending/7723229963591352383/"
+          "channel": "zhihu",
+          "rank": 8,
+          "hot": 0,
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7723229963591352383/"
+      "url": ""
+    },
+    {
+      "id": "evt-20272021",
+      "title": "2027年日历和2021年一模一样",
+      "category": "society",
+      "hotScore": 0.48,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6813,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 9,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news"
+    },
+    {
+      "id": "evt-ai000000",
+      "title": "多家银企直联账户遭AI攻击",
+      "category": "society",
+      "hotScore": 0.4675,
+      "freshness": 0.9997,
+      "crossSource": 0.6309,
+      "totalScore": 0.6762,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 10,
+          "hot": 2762836,
+          "url": "https://www.toutiao.com/trending/7723172286731255851/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723172286731255851/"
+    },
+    {
+      "id": "evt-80000000",
+      "title": "流失80载国宝终合璧，子弹库帛书《四时令》回归祖国",
+      "category": "society",
+      "hotScore": 0.4675,
+      "freshness": 0.9997,
+      "crossSource": 0.6309,
+      "totalScore": 0.6762,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34791340"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34791340"
+    },
+    {
+      "id": "evt-an000000",
+      "title": "多家中国公司出手抵制Anthropic",
+      "category": "society",
+      "hotScore": 0.44,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6653,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic&sa=fyb_news"
     }
   ]
 }
