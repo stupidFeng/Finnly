@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:59:57.962Z",
+  "generatedAt": "2026-12-27T20:15:50.479Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -17,8 +17,8 @@
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 17,
-          "hot": 1419866,
+          "rank": 16,
+          "hot": 2024309,
           "url": "https://www.toutiao.com/trending/7720899469977911817/"
         },
         {
@@ -38,12 +38,12 @@
       "hotScore": 0.765,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7953,
+      "totalScore": 0.7952,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 3,
-          "hot": 5757841,
+          "hot": 7427790,
           "url": "https://www.toutiao.com/trending/7723575584827375635/"
         }
       ],
@@ -51,11 +51,68 @@
       "url": "https://www.toutiao.com/trending/7723575584827375635/"
     },
     {
+      "id": "evt-79000000",
+      "title": "蒙古国 79% 国土被积雪覆盖遭遇白灾，为什么这次白灾这么严重？可采取哪些针对性减灾措施？",
+      "category": "society",
+      "hotScore": 0.75,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7893,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 1,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-36000000",
+      "title": "36岁百万粉丝网红小李教练心梗去世",
+      "category": "society",
+      "hotScore": 0.7225,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7782,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 4,
+          "hot": 6720943,
+          "url": "https://www.toutiao.com/trending/7723609023072862771/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723609023072862771/"
+    },
+    {
+      "id": "evt-39900000",
+      "title": "演员张磊称399元苹果与4元的味道一样",
+      "category": "entertainment",
+      "hotScore": 0.8075,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.8122,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 2,
+          "hot": 8208978,
+          "url": "https://www.toutiao.com/trending/7723936622832501298/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723936622832501298/"
+    },
+    {
       "id": "evt-12271900",
       "title": "比亚迪于 12 月 27 日 19:00 举行智能化发布会，有哪些值得关注的亮点？",
       "category": "society",
       "hotScore": 0.7125,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.7743,
       "sources": [
@@ -70,36 +127,17 @@
       "url": ""
     },
     {
-      "id": "evt-ai000000",
-      "title": "维普回应AI生成率检测结果悬殊争议：检测报告仅供参考，不应替代人工判断",
+      "id": "evt-cp330000",
+      "title": "上海警方通报 CP33 漫展伤人事件，一未成年因索要周边未果持刀砍摊主，涉事人将面临哪些处罚？",
       "category": "society",
-      "hotScore": 0.68,
-      "freshness": 1,
+      "hotScore": 0.675,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7613,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34795804"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34795804"
-    },
-    {
-      "id": "evt-79000000",
-      "title": "蒙古国 79% 国土被积雪覆盖遭遇白灾，为什么这次白灾这么严重？可采取哪些针对性减灾措施？",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7443,
+      "totalScore": 0.7593,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 4,
+          "rank": 3,
           "hot": 0,
           "url": ""
         }
@@ -108,8 +146,27 @@
       "url": ""
     },
     {
-      "id": "evt-39000000",
-      "title": "任珠峰被查 曾因39死火灾被问责",
+      "id": "evt-ai000000",
+      "title": "维普回应AI生成率检测结果悬殊争议：检测报告仅供参考，不应替代人工判断",
+      "category": "society",
+      "hotScore": 0.6375,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34795804"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34795804"
+    },
+    {
+      "id": "evt-10000000",
+      "title": "“我的孩子只剩两块10厘米碎片”",
       "category": "society",
       "hotScore": 0.6,
       "freshness": 1,
@@ -120,18 +177,18 @@
           "channel": "baidu",
           "rank": 6,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%BB%BB%E7%8F%A0%E5%B3%B0%E8%A2%AB%E6%9F%A5+%E6%9B%BE%E5%9B%A039%E6%AD%BB%E7%81%AB%E7%81%BE%E8%A2%AB%E9%97%AE%E8%B4%A3&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%88%91%E7%9A%84%E5%AD%A9%E5%AD%90%E5%8F%AA%E5%89%A9%E4%B8%A4%E5%9D%9710%E5%8E%98%E7%B1%B3%E7%A2%8E%E7%89%87%E2%80%9D&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%BB%BB%E7%8F%A0%E5%B3%B0%E8%A2%AB%E6%9F%A5+%E6%9B%BE%E5%9B%A039%E6%AD%BB%E7%81%AB%E7%81%BE%E8%A2%AB%E9%97%AE%E8%B4%A3&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%88%91%E7%9A%84%E5%AD%A9%E5%AD%90%E5%8F%AA%E5%89%A9%E4%B8%A4%E5%9D%9710%E5%8E%98%E7%B1%B3%E7%A2%8E%E7%89%87%E2%80%9D&sa=fyb_news"
     },
     {
-      "id": "evt-20272000",
-      "title": "网传英伟达 2027 年 2 月开售 RTX6090 配 32GB 显存，你会为大显存升级显卡吗？",
+      "id": "evt-20270000",
+      "title": "有网友发现 2027 年日历和 2021 年一模一样，为啥会出现这种情况？有多罕见？",
       "category": "society",
       "hotScore": 0.6,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.7293,
       "sources": [
@@ -152,12 +209,12 @@
       "hotScore": 0.595,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7273,
+      "totalScore": 0.7272,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 7,
-          "hot": 3859596,
+          "hot": 4978997,
           "url": "https://www.toutiao.com/trending/7723876452495609395/"
         }
       ],
@@ -165,11 +222,30 @@
       "url": "https://www.toutiao.com/trending/7723876452495609395/"
     },
     {
-      "id": "evt-20270000",
-      "title": "有网友发现 2027 年日历和 2021 年一模一样，为啥会出现这种情况？有多罕见？",
+      "id": "evt-deepseekharn",
+      "title": "DeepSeek Harness 0.4.0 首个候选版本发布，新增会话全文搜索等，哪些亮点值得关注？",
+      "category": "society",
+      "hotScore": 0.5625,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7143,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 6,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-20272000",
+      "title": "网传英伟达 2027 年 2 月开售 RTX6090 配 32GB 显存，你会为大显存升级显卡吗？",
       "category": "society",
       "hotScore": 0.525,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.6993,
       "sources": [
@@ -184,8 +260,8 @@
       "url": ""
     },
     {
-      "id": "evt-10000000",
-      "title": "深圳100女子冠军因充电线被取消成绩",
+      "id": "evt-65000000",
+      "title": "全球仍有约6.5亿人无法获得食物",
       "category": "society",
       "hotScore": 0.52,
       "freshness": 1,
@@ -196,24 +272,24 @@
           "channel": "baidu",
           "rank": 8,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%B7%B1%E5%9C%B3100%E5%A5%B3%E5%AD%90%E5%86%A0%E5%86%9B%E5%9B%A0%E5%85%85%E7%94%B5%E7%BA%BF%E8%A2%AB%E5%8F%96%E6%B6%88%E6%88%90%E7%BB%A9&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E5%85%A8%E7%90%83%E4%BB%8D%E6%9C%89%E7%BA%A66.5%E4%BA%BF%E4%BA%BA%E6%97%A0%E6%B3%95%E8%8E%B7%E5%BE%97%E9%A3%9F%E7%89%A9&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%B7%B1%E5%9C%B3100%E5%A5%B3%E5%AD%90%E5%86%A0%E5%86%9B%E5%9B%A0%E5%85%85%E7%94%B5%E7%BA%BF%E8%A2%AB%E5%8F%96%E6%B6%88%E6%88%90%E7%BB%A9&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%85%A8%E7%90%83%E4%BB%8D%E6%9C%89%E7%BA%A66.5%E4%BA%BF%E4%BA%BA%E6%97%A0%E6%B3%95%E8%8E%B7%E5%BE%97%E9%A3%9F%E7%89%A9&sa=fyb_news"
     },
     {
       "id": "evt-12000000",
       "title": "气候资讯｜12月全球前沿气候科学研究&极端天气气候事件",
       "category": "society",
-      "hotScore": 0.51,
+      "hotScore": 0.4675,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6933,
+      "totalScore": 0.6763,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 9,
+          "rank": 10,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34753332"
         }
