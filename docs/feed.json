@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:27:07.131Z",
+  "generatedAt": "2026-12-29T04:03:37.951Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -7,115 +7,46 @@
   },
   "feed": [
     {
-      "id": "evt-00000000",
-      "title": "古巴宣布与美国断交",
+      "id": "evt-20270000",
+      "title": "2027年元旦将冷冷冷冷开场",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.94,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 46421726,
-          "url": "https://www.toutiao.com/trending/7724355036360314406/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4&sa=fyb_news"
+          "hot": 72425003,
+          "url": "https://www.toutiao.com/trending/7724544711037501483/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7724355036360314406/"
+      "url": "https://www.toutiao.com/trending/7724544711037501483/"
     },
     {
-      "id": "evt-10000000",
-      "title": "试卷上问「10℃ 的两倍是多少」，侄子写「293.15℃」被老师判「错」，怎么办？",
+      "id": "evt-00000000",
+      "title": "外交部发言人就美国对古巴发动打击答记者问",
       "category": "society",
-      "hotScore": 0.7125,
+      "hotScore": 0.85,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7743,
+      "totalScore": 0.8293,
       "sources": [
         {
-          "channel": "zhihu",
-          "rank": 2,
+          "channel": "thepaper",
+          "rank": 1,
           "hot": 0,
-          "url": ""
+          "url": "https://www.thepaper.cn/newsDetail_forward_34803616"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://www.thepaper.cn/newsDetail_forward_34803616"
     },
     {
-      "id": "evt-20000000",
-      "title": "“四川泸县地震致2死”不实",
-      "category": "society",
-      "hotScore": 0.425,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.77,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 11,
-          "hot": 17077598,
-          "url": "https://www.toutiao.com/trending/7722653686832549412/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 12,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%8E%BF%E5%9C%B0%E9%9C%87%E8%87%B42%E6%AD%BB%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7722653686832549412/"
-    },
-    {
-      "id": "evt-deepseek",
-      "title": "DeepSeek研究员：明年AI将强到无法想象",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7613,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 5,
-          "hot": 31117413,
-          "url": "https://www.toutiao.com/trending/7724325123490057770/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7724325123490057770/"
-    },
-    {
-      "id": "evt-60000000",
-      "title": "如果每天给你 60000 块，代价是一辈子要去学校上学，你愿意吗？",
-      "category": "society",
-      "hotScore": 0.675,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7593,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 3,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-20260000",
-      "title": "澎湃回声2026｜“抗生素”牛蛙报道后：从塘头到市场设立 “四道检测关”，牛蛙单价回到高点",
+      "id": "evt-22000000",
+      "title": "22 岁女生将自己患糖尿病、痛风等归咎于「碎片化信息」，她的复盘中有哪些医学误区？",
       "category": "society",
       "hotScore": 0.6375,
       "freshness": 1,
@@ -123,27 +54,65 @@
       "totalScore": 0.7443,
       "sources": [
         {
-          "channel": "thepaper",
-          "rank": 6,
+          "channel": "zhihu",
+          "rank": 4,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34700823"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34700823"
+      "url": ""
     },
     {
-      "id": "evt-pc000000",
-      "title": "华为何刚坦言鸿蒙 PC 体验仍有较大差距，发货量仅 130 万台，为什么国产操作系统做电脑生态比手机更难？",
+      "id": "evt-80000000",
+      "title": "美军今年已对至少8国动武",
       "category": "society",
-      "hotScore": 0.45,
+      "hotScore": 0.5525,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7103,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 8,
+          "hot": 35965192,
+          "url": "https://www.toutiao.com/trending/7724528398164495898/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7724528398164495898/"
+    },
+    {
+      "id": "evt-c0000000",
+      "title": "C罗呼吁世界各国停止战争",
+      "category": "society",
+      "hotScore": 0.51,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6933,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 9,
+          "hot": 32542651,
+          "url": "https://www.toutiao.com/trending/7723805178767605796/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7723805178767605796/"
+    },
+    {
+      "id": "evt-72000000",
+      "title": "7 岁姐姐推倒 2 岁妹妹，致其缝了四针，妈妈崩溃称「已是第二次」，这种情况应该怎么教育引导孩子？",
+      "category": "society",
+      "hotScore": 0.4875,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6693,
+      "totalScore": 0.6843,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 9,
+          "rank": 8,
           "hot": 0,
           "url": ""
         }
