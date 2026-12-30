@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:23:39.979Z",
+  "generatedAt": "2026-12-30T11:25:49.719Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,73 +8,60 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "习近平将发表新年贺词",
-      "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.94,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 1,
-          "hot": 30341468,
-          "url": "https://www.toutiao.com/trending/7724910410935091236/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7724910410935091236/"
-    },
-    {
-      "id": "evt-22400000",
-      "title": "新人在海底捞花2.2万办40桌婚宴",
+      "title": "洪磊任外交部副部长",
       "category": "society",
       "hotScore": 0.8075,
       "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.923,
+      "crossSource": 0.7925,
+      "totalScore": 0.8607,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 2,
-          "hot": 27454095,
-          "url": "https://www.toutiao.com/trending/7722079876047700518/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7722079876047700518/"
-    },
-    {
-      "id": "evt-20260000",
-      "title": "2026“向东看” 世界看到了什么",
-      "category": "society",
-      "hotScore": 0.8,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.92,
-      "sources": [
+          "hot": 27610194,
+          "url": "https://www.toutiao.com/trending/7725020768161038390/"
+        },
         {
           "channel": "baidu",
-          "rank": 1,
+          "rank": 6,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=2026%E2%80%9C%E5%90%91%E4%B8%9C%E7%9C%8B%E2%80%9D+%E4%B8%96%E7%95%8C%E7%9C%8B%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E6%B4%AA%E7%A3%8A%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=2026%E2%80%9C%E5%90%91%E4%B8%9C%E7%9C%8B%E2%80%9D+%E4%B8%96%E7%95%8C%E7%9C%8B%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_news"
+      "url": "https://www.toutiao.com/trending/7725020768161038390/"
+    },
+    {
+      "id": "evt-80000000",
+      "title": "中国第三个800公里地铁城市来了",
+      "category": "society",
+      "hotScore": 0.85,
+      "freshness": 0.9999,
+      "crossSource": 0.5,
+      "totalScore": 0.79,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 1,
+          "hot": 30513983,
+          "url": "https://www.toutiao.com/trending/7725012934664916523/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7725012934664916523/"
     },
     {
       "id": "evt-20000000",
       "title": "澎湃早晚报·年终呈现丨2026，时代近景与我们的生活",
       "category": "society",
-      "hotScore": 0.765,
+      "hotScore": 0.8075,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.906,
+      "crossSource": 0.5,
+      "totalScore": 0.773,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 3,
+          "rank": 2,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34766787"
         }
@@ -83,55 +70,36 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34766787"
     },
     {
-      "id": "evt-20270000",
-      "title": "2027 年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会？",
+      "id": "evt-20260000",
+      "title": "2026总书记治国理政的难忘瞬间",
       "category": "society",
-      "hotScore": 0.75,
+      "hotScore": 0.8,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.9,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 1,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-10000000",
-      "title": "公立医院护士年终奖10万 四川回应",
-      "category": "society",
-      "hotScore": 0.72,
-      "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.888,
+      "crossSource": 0.5,
+      "totalScore": 0.77,
       "sources": [
         {
           "channel": "baidu",
-          "rank": 3,
+          "rank": 1,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%85%AC%E7%AB%8B%E5%8C%BB%E9%99%A2%E6%8A%A4%E5%A3%AB%E5%B9%B4%E7%BB%88%E5%A5%9610%E4%B8%87+%E5%9B%9B%E5%B7%9D%E5%9B%9E%E5%BA%94&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=2026%E6%80%BB%E4%B9%A6%E8%AE%B0%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%9A%84%E9%9A%BE%E5%BF%98%E7%9E%AC%E9%97%B4&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%85%AC%E7%AB%8B%E5%8C%BB%E9%99%A2%E6%8A%A4%E5%A3%AB%E5%B9%B4%E7%BB%88%E5%A5%9610%E4%B8%87+%E5%9B%9B%E5%B7%9D%E5%9B%9E%E5%BA%94&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=2026%E6%80%BB%E4%B9%A6%E8%AE%B0%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%9A%84%E9%9A%BE%E5%BF%98%E7%9E%AC%E9%97%B4&sa=fyb_news"
     },
     {
-      "id": "evt-na000000",
-      "title": "如何看待北大院士团队 Nature 子刊论文 11285 个数据可被随机数生成器逐值复现？",
-      "category": "society",
-      "hotScore": 0.675,
+      "id": "evt-rtx50000",
+      "title": "英伟达 RTX50 系列上市首年 Steam 占比破 10%，为何普及速度远超前三代？",
+      "category": "economy",
+      "hotScore": 0.4875,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.87,
+      "crossSource": 0.5,
+      "totalScore": 0.645,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 3,
+          "rank": 8,
           "hot": 0,
           "url": ""
         }
@@ -140,13 +108,51 @@
       "url": ""
     },
     {
-      "id": "evt-89000000",
-      "title": "怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需 EUV 的 AI 算力道路？",
+      "id": "evt-20270000",
+      "title": "2027年员工工资发放时间规定",
+      "category": "society",
+      "hotScore": 0.76,
+      "freshness": 1,
+      "crossSource": 0.5,
+      "totalScore": 0.754,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 2,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8F%91%E6%94%BE%E6%97%B6%E9%97%B4%E8%A7%84%E5%AE%9A&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8F%91%E6%94%BE%E6%97%B6%E9%97%B4%E8%A7%84%E5%AE%9A&sa=fyb_news"
+    },
+    {
+      "id": "evt-2026chi0",
+      "title": "2026刷屏海外的“China+”",
+      "category": "society",
+      "hotScore": 0.68,
+      "freshness": 1,
+      "crossSource": 0.5,
+      "totalScore": 0.722,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 4,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=2026%E5%88%B7%E5%B1%8F%E6%B5%B7%E5%A4%96%E7%9A%84%E2%80%9CChina%2B%E2%80%9D&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=2026%E5%88%B7%E5%B1%8F%E6%B5%B7%E5%A4%96%E7%9A%84%E2%80%9CChina%2B%E2%80%9D&sa=fyb_news"
+    },
+    {
+      "id": "evt-ec000000",
+      "title": "如何看待浙大 × 腾讯混元 ECCV 论文 Stream3D-VLM 被指数据造假，作者承认并撤稿？",
       "category": "society",
       "hotScore": 0.6,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.84,
+      "crossSource": 0.5,
+      "totalScore": 0.69,
       "sources": [
         {
           "channel": "zhihu",
@@ -159,32 +165,32 @@
       "url": ""
     },
     {
-      "id": "evt-15000000",
-      "title": "追梦15年勇士生涯结束",
+      "id": "evt-45000000",
+      "title": "俄称今年乌军损失超45万人",
       "category": "society",
       "hotScore": 0.595,
       "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.838,
+      "crossSource": 0.5,
+      "totalScore": 0.688,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 7,
-          "hot": 16651750,
-          "url": "https://www.toutiao.com/trending/7724818647356981810/"
+          "hot": 16746429,
+          "url": "https://www.toutiao.com/trending/7724881699418964019/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7724818647356981810/"
+      "url": "https://www.toutiao.com/trending/7724881699418964019/"
     },
     {
-      "id": "evt-95000000",
-      "title": "95 岁劳尔·卡斯特罗放话宁死不被美军俘虏，他为何此时作出强硬表态？古巴正面临怎样的内外部压力？",
+      "id": "evt-50000000",
+      "title": "人民日报评《复联 5》称「作品沦为自言自语，技术沦为机械表演」，你的观感一致吗？",
       "category": "society",
       "hotScore": 0.5625,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.825,
+      "crossSource": 0.5,
+      "totalScore": 0.675,
       "sources": [
         {
           "channel": "zhihu",
@@ -197,42 +203,42 @@
       "url": ""
     },
     {
-      "id": "evt-62500000",
-      "title": "每天只睡6小时 25岁小伙确诊尿毒症",
+      "id": "evt-20300000",
+      "title": "国家卫健委：到2030年力争实现65至74岁老年人存留牙数达24颗及以上",
       "category": "society",
-      "hotScore": 0.52,
+      "hotScore": 0.5525,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.808,
+      "crossSource": 0.5,
+      "totalScore": 0.671,
       "sources": [
         {
-          "channel": "baidu",
+          "channel": "thepaper",
           "rank": 8,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%AF%8F%E5%A4%A9%E5%8F%AA%E7%9D%A16%E5%B0%8F%E6%97%B6+25%E5%B2%81%E5%B0%8F%E4%BC%99%E7%A1%AE%E8%AF%8A%E5%B0%BF%E6%AF%92%E7%97%87&sa=fyb_news"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34812827"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%AF%8F%E5%A4%A9%E5%8F%AA%E7%9D%A16%E5%B0%8F%E6%97%B6+25%E5%B2%81%E5%B0%8F%E4%BC%99%E7%A1%AE%E8%AF%8A%E5%B0%BF%E6%AF%92%E7%97%87&sa=fyb_news"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34812827"
     },
     {
-      "id": "evt-gemini00",
-      "title": "谷歌 Gemini 测试环境遭入侵、两款 AI 模型代码被窃，相关企业该如何强化防护？",
+      "id": "evt-10000000",
+      "title": "言短意长｜“质保五年”是商标？“10-9枚”是减号？别把文字游戏玩成生意经",
       "category": "society",
-      "hotScore": 0.4875,
+      "hotScore": 0.4675,
       "freshness": 1,
-      "crossSource": 1,
-      "totalScore": 0.795,
+      "crossSource": 0.5,
+      "totalScore": 0.637,
       "sources": [
         {
-          "channel": "zhihu",
-          "rank": 8,
+          "channel": "thepaper",
+          "rank": 10,
           "hot": 0,
-          "url": ""
+          "url": "https://www.thepaper.cn/newsDetail_forward_34811223"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://www.thepaper.cn/newsDetail_forward_34811223"
     }
   ]
 }
