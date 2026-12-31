@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:36:36.364Z",
+  "generatedAt": "2026-12-31T22:56:28.561Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -11,14 +11,14 @@
       "title": "新年贺词金句来了",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 1,
       "totalScore": 0.94,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 4188004,
+          "hot": 5011289,
           "url": "https://www.toutiao.com/trending/7725429856795872787/"
         },
         {
@@ -36,7 +36,7 @@
       "title": "A股2026年收官：三大股指全线收涨，超4700股飘红",
       "category": "society",
       "hotScore": 0.8075,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.8123,
       "sources": [
@@ -74,9 +74,9 @@
       "title": "2026 年最后的夜晚，你在哪里度过？用什么方式和这一年说再见？",
       "category": "society",
       "hotScore": 0.7125,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7743,
+      "totalScore": 0.7742,
       "sources": [
         {
           "channel": "zhihu",
@@ -93,14 +93,14 @@
       "title": "带着热爱和期许一起奔赴2027",
       "category": "society",
       "hotScore": 0.68,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7613,
+      "totalScore": 0.7612,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 5,
-          "hot": 2807303,
+          "hot": 3359167,
           "url": "https://www.toutiao.com/trending/7725440638249963027/"
         }
       ],
@@ -131,9 +131,9 @@
       "title": "一对新人在海底捞办 40 桌婚宴只花 2.2 万元，酒店 20 桌就要 16 万元，年轻人的选择会改变婚宴行业吗？",
       "category": "society",
       "hotScore": 0.5625,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7143,
+      "totalScore": 0.7142,
       "sources": [
         {
           "channel": "zhihu",
@@ -150,9 +150,9 @@
       "title": "华为 Mate90 系列降价，最高减一千元，你怎么看手机国补取消后厂家自行降价？其他厂商会跟进降价吗？",
       "category": "society",
       "hotScore": 0.4875,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.6843,
+      "totalScore": 0.6842,
       "sources": [
         {
           "channel": "zhihu",
@@ -182,6 +182,25 @@
       ],
       "summary": "",
       "url": "https://m.baidu.com/s?word=%E5%91%A8%E4%BC%A0%E9%9B%84%E5%94%B1%E3%80%8A%E8%8A%B1%E9%A6%99%E3%80%8B+DNA%E5%8A%A8%E4%BA%86&sa=fyb_news"
+    },
+    {
+      "id": "evt-2026ai00",
+      "title": "2026最后一课 | AI过剩时代的文化生产，人仍是万物的尺度",
+      "category": "society",
+      "hotScore": 0.425,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6593,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 11,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34823019"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34823019"
     }
   ]
 }
