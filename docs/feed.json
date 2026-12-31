@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:44:05.476Z",
+  "generatedAt": "2026-12-31T08:46:45.136Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,158 +8,146 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "外卖补贴「十条」落地，平台不得强制商家骑手承担补贴成本，商家、骑手和消费者将受到哪些影响？",
+      "title": "中方回应“特朗普签署中国汽车禁令”",
       "category": "society",
-      "hotScore": 0.7225,
+      "hotScore": 0.8075,
       "freshness": 1,
       "crossSource": 1,
-      "totalScore": 0.889,
+      "totalScore": 0.923,
       "sources": [
         {
-          "channel": "thepaper",
-          "rank": 4,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34816936"
+          "channel": "toutiao",
+          "rank": 2,
+          "hot": 7774660,
+          "url": "https://www.toutiao.com/trending/7725364479608753693/"
         },
         {
+          "channel": "baidu",
+          "rank": 17,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E7%BD%B2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E7%A6%81%E4%BB%A4%E2%80%9D&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7725364479608753693/"
+    },
+    {
+      "id": "evt-20270000",
+      "title": "2027年全国两会召开时间公布",
+      "category": "society",
+      "hotScore": 0.85,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 1,
+          "hot": 8592328,
+          "url": "https://www.toutiao.com/trending/7725362616503340584/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7725362616503340584/"
+    },
+    {
+      "id": "evt-10000000",
+      "title": "才知道10元纸币里藏着一个“秘密”",
+      "category": "society",
+      "hotScore": 0.72,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7773,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 3,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E6%89%8D%E7%9F%A5%E9%81%9310%E5%85%83%E7%BA%B8%E5%B8%81%E9%87%8C%E8%97%8F%E7%9D%80%E4%B8%80%E4%B8%AA%E2%80%9C%E7%A7%98%E5%AF%86%E2%80%9D&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E6%89%8D%E7%9F%A5%E9%81%9310%E5%85%83%E7%BA%B8%E5%B8%81%E9%87%8C%E8%97%8F%E7%9D%80%E4%B8%80%E4%B8%AA%E2%80%9C%E7%A7%98%E5%AF%86%E2%80%9D&sa=fyb_news"
+    },
+    {
+      "id": "evt-40000000",
+      "title": "一对新人在海底捞办 40 桌婚宴只花 2.2 万元，酒店 20 桌就要 16 万元，年轻人的选择会改变婚宴行业吗？",
+      "category": "society",
+      "hotScore": 0.7125,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7743,
+      "sources": [
+        {
           "channel": "zhihu",
-          "rank": 6,
+          "rank": 2,
           "hot": 0,
           "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34816936"
+      "url": ""
     },
     {
-      "id": "evt-31000000",
-      "title": "31国发言 仅一国完全支持美国",
+      "id": "evt-20260000",
+      "title": "澎湃回声2026｜江西鄱阳高标准农田问题后续：整改见成效，种粮大户称晚稻亩产1300斤",
       "category": "society",
-      "hotScore": 0.64,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.856,
+      "hotScore": 0.68,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 7,
-          "hot": 5126335,
-          "url": "https://www.toutiao.com/trending/7724346368914882594/"
-        },
+          "channel": "thepaper",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34815995"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34815995"
+    },
+    {
+      "id": "evt-20000000",
+      "title": "姑姑20年前旧衣被侄女穿火了",
+      "category": "society",
+      "hotScore": 0.64,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7453,
+      "sources": [
         {
           "channel": "baidu",
           "rank": 5,
           "hot": 0,
-          "url": "https://m.baidu.com/s?word=31%E5%9B%BD%E5%8F%91%E8%A8%80+%E4%BB%85%E4%B8%80%E5%9B%BD%E5%AE%8C%E5%85%A8%E6%94%AF%E6%8C%81%E7%BE%8E%E5%9B%BD&sa=fyb_news"
+          "url": "https://m.baidu.com/s?word=%E5%A7%91%E5%A7%9120%E5%B9%B4%E5%89%8D%E6%97%A7%E8%A1%A3%E8%A2%AB%E4%BE%84%E5%A5%B3%E7%A9%BF%E7%81%AB%E4%BA%86&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7724346368914882594/"
+      "url": "https://m.baidu.com/s?word=%E5%A7%91%E5%A7%9120%E5%B9%B4%E5%89%8D%E6%97%A7%E8%A1%A3%E8%A2%AB%E4%BE%84%E5%A5%B3%E7%A9%BF%E7%81%AB%E4%BA%86&sa=fyb_news"
     },
     {
-      "id": "evt-20260000",
-      "title": "2026年最后一天",
+      "id": "evt-60000000",
+      "title": "金饰价较年内高点暴跌超665元",
       "category": "society",
-      "hotScore": 0.6,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.84,
+      "hotScore": 0.5525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7103,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 9,
-          "hot": 4197088,
-          "url": "https://www.toutiao.com/trending/7724184903721517097/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 6,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9&sa=fyb_news"
+          "rank": 8,
+          "hot": 4266824,
+          "url": "https://www.toutiao.com/trending/7725289463877747251/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7724184903721517097/"
+      "url": "https://www.toutiao.com/trending/7725289463877747251/"
     },
     {
-      "id": "evt-36000000",
-      "title": "广东男子在漠河零下 36℃室外露营过夜被民警劝阻，嘴硬称自己能负责，极寒户外露营该注意什么？",
-      "category": "society",
-      "hotScore": 0.675,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7593,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 3,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-80000000",
-      "title": "8台跨年演唱会今晚启幕",
-      "category": "entertainment",
-      "hotScore": 0.48,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6813,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 9,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=8%E5%8F%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E4%BB%8A%E6%99%9A%E5%90%AF%E5%B9%95&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=8%E5%8F%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E4%BB%8A%E6%99%9A%E5%90%AF%E5%B9%95&sa=fyb_news"
-    },
-    {
-      "id": "evt-29724890",
-      "title": "297万到2489万！明星偷逃税的代价",
-      "category": "entertainment",
-      "hotScore": 0.4,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6493,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 11,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=297%E4%B8%87%E5%88%B02489%E4%B8%87%EF%BC%81%E6%98%8E%E6%98%9F%E5%81%B7%E9%80%83%E7%A8%8E%E7%9A%84%E4%BB%A3%E4%BB%B7&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=297%E4%B8%87%E5%88%B02489%E4%B8%87%EF%BC%81%E6%98%8E%E6%98%9F%E5%81%B7%E9%80%83%E7%A8%8E%E7%9A%84%E4%BB%A3%E4%BB%B7&sa=fyb_news"
-    },
-    {
-      "id": "evt-12300000",
-      "title": "如何评价周杰伦 12 月 30 日零点发布的新的单曲《摇滚圣徒》？",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7443,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 4,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-v8000000",
-      "title": "港媒报道香港禁止尊界 V800 入境，召回完成后重启审批，具体是什么情况？",
+      "id": "evt-a2026000",
+      "title": "A 股 2026 年收官，如何评价 2026 年的大 A 表现？有哪些惊喜和遗憾？",
       "category": "society",
       "hotScore": 0.4875,
       "freshness": 1,
@@ -177,42 +165,23 @@
       "url": ""
     },
     {
-      "id": "evt-99ai0000",
-      "title": "99%AI 开发的国产独立游戏《装备大师》发售后卖了 5w+ 份，对此你怎么看？",
+      "id": "evt-71000000",
+      "title": "71岁爷爷重拾手艺为孙女钩织七星斗篷",
       "category": "society",
-      "hotScore": 0.45,
+      "hotScore": 0.48,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6693,
+      "totalScore": 0.6813,
       "sources": [
         {
-          "channel": "zhihu",
+          "channel": "baidu",
           "rank": 9,
           "hot": 0,
-          "url": ""
+          "url": "https://m.baidu.com/s?word=71%E5%B2%81%E7%88%B7%E7%88%B7%E9%87%8D%E6%8B%BE%E6%89%8B%E8%89%BA%E4%B8%BA%E5%AD%99%E5%A5%B3%E9%92%A9%E7%BB%87%E4%B8%83%E6%98%9F%E6%96%97%E7%AF%B7&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-20300000",
-      "title": "国家卫健委：到2030年力争实现65至74岁老年人存留牙数达24颗及以上",
-      "category": "society",
-      "hotScore": 0.425,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6593,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 11,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34812827"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34812827"
+      "url": "https://m.baidu.com/s?word=71%E5%B2%81%E7%88%B7%E7%88%B7%E9%87%8D%E6%8B%BE%E6%89%8B%E8%89%BA%E4%B8%BA%E5%AD%99%E5%A5%B3%E9%92%A9%E7%BB%87%E4%B8%83%E6%98%9F%E6%96%97%E7%AF%B7&sa=fyb_news"
     }
   ]
 }
