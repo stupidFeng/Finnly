@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:09:08.937Z",
+  "generatedAt": "2027-01-01T21:52:52.536Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -18,12 +18,12 @@
         {
           "channel": "toutiao",
           "rank": 2,
-          "hot": 11238276,
+          "hot": 11795115,
           "url": "https://www.toutiao.com/trending/7725280914133008410/"
         },
         {
           "channel": "baidu",
-          "rank": 20,
+          "rank": 10,
           "hot": 0,
           "url": "https://m.baidu.com/s?word=%E5%93%88%E6%A2%85%E5%86%85%E4%BC%8A%E9%81%87%E5%AE%B3%E6%9B%B4%E5%A4%9A%E5%86%85%E5%B9%95%E6%8A%AB%E9%9C%B2+%E4%BA%B2%E4%BF%A1%E8%A2%AB%E6%9F%A5&sa=fyb_news"
         }
@@ -32,56 +32,18 @@
       "url": "https://www.toutiao.com/trending/7725280914133008410/"
     },
     {
-      "id": "evt-20270000",
-      "title": "在北京站听见2027新年愿望",
+      "id": "evt-12900000",
+      "title": "129万抗癌针纳入医保后降价超100万",
       "category": "society",
       "hotScore": 0.85,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.8293,
+      "totalScore": 0.8292,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 12420216,
-          "url": "https://www.toutiao.com/trending/7725445213400891420/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7725445213400891420/"
-    },
-    {
-      "id": "evt-12306000",
-      "title": "12306优化候补购票，新增“接受夜间兑现”功能",
-      "category": "society",
-      "hotScore": 0.765,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7953,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34832162"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34832162"
-    },
-    {
-      "id": "evt-12900000",
-      "title": "129万抗癌针纳入医保后降价超100万",
-      "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7783,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 4,
-          "hot": 9201122,
+          "hot": 13035618,
           "url": "https://www.toutiao.com/trending/7724663208174321702/"
         }
       ],
@@ -89,42 +51,23 @@
       "url": "https://www.toutiao.com/trending/7724663208174321702/"
     },
     {
-      "id": "evt-ai000000",
-      "title": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
-      "category": "entertainment",
-      "hotScore": 0.68,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7613,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34833005"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34833005"
-    },
-    {
-      "id": "evt-30060000",
-      "title": "单粒价格从300元降至62元，一款罕见病药的新年破冰",
+      "id": "evt-app00000",
+      "title": "个税APP改叫“个人税费”：从“税”到“费”，变的是什么",
       "category": "society",
-      "hotScore": 0.7225,
-      "freshness": 1,
+      "hotScore": 0.8075,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7783,
+      "totalScore": 0.8123,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 4,
+          "rank": 2,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34786415"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34809003"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34786415"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34809003"
     },
     {
       "id": "evt-44200000",
@@ -146,13 +89,108 @@
       "url": "https://m.baidu.com/s?word=%E6%BC%A0%E6%B2%B3-44.2%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94%E7%8E%B0%E4%BA%91%E6%B5%B7%E5%A5%87%E8%A7%82&sa=fyb_news"
     },
     {
-      "id": "evt-20260000",
-      "title": "如何评价 2026 年小米汽车全年交付量超过 43 万台？",
+      "id": "evt-ai000000",
+      "title": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
+      "category": "entertainment",
+      "hotScore": 0.7225,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7783,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 4,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34833005"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34833005"
+    },
+    {
+      "id": "evt-20270000",
+      "title": "给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么？",
+      "category": "society",
+      "hotScore": 0.7125,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7742,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 2,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-12306000",
+      "title": "12306优化候补购票，新增“接受夜间兑现”功能",
+      "category": "society",
+      "hotScore": 0.68,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7613,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34832162"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34832162"
+    },
+    {
+      "id": "evt-12600000",
+      "title": "126岁长寿奶奶作息表",
+      "category": "society",
+      "hotScore": 0.68,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7612,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 5,
+          "hot": 8738036,
+          "url": "https://www.toutiao.com/trending/7725733562629177865/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7725733562629177865/"
+    },
+    {
+      "id": "evt-30060000",
+      "title": "单粒价格从300元降至62元，一款罕见病药的新年破冰",
       "category": "society",
       "hotScore": 0.6375,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.7443,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 6,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34786415"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34786415"
+    },
+    {
+      "id": "evt-38100000",
+      "title": "进价 381 元的羽绒服胖东来仅售 399 元，这种薄利定价模式值得其他零售品牌参考吗？",
+      "category": "society",
+      "hotScore": 0.6375,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7442,
       "sources": [
         {
           "channel": "zhihu",
@@ -165,55 +203,74 @@
       "url": ""
     },
     {
-      "id": "evt-12600000",
-      "title": "126岁长寿奶奶作息表",
+      "id": "evt-20264600",
+      "title": "比亚迪 2026 年销量 460.57 万压线超过去年，如何看待这一成绩？",
       "category": "society",
-      "hotScore": 0.51,
+      "hotScore": 0.6,
       "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.6933,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 9,
-          "hot": 5580763,
-          "url": "https://www.toutiao.com/trending/7725733562629177865/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7725733562629177865/"
-    },
-    {
-      "id": "evt-app00000",
-      "title": "个税APP改叫“个人税费”：从“税”到“费”，变的是什么",
-      "category": "society",
-      "hotScore": 0.51,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6933,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 9,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34809003"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34809003"
-    },
-    {
-      "id": "evt-38100000",
-      "title": "进价 381 元的羽绒服胖东来仅售 399 元，这种薄利定价模式值得其他零售品牌参考吗？",
-      "category": "society",
-      "hotScore": 0.45,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6693,
+      "totalScore": 0.7292,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 9,
+          "rank": 5,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-20260000",
+      "title": "2026 年，你有哪些开智时刻，获得了怎样的「大结果」？",
+      "category": "society",
+      "hotScore": 0.5625,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7142,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 6,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-gt000000",
+      "title": "高铁G改T对限高人员有何影响",
+      "category": "society",
+      "hotScore": 0.5525,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7102,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 8,
+          "hot": 6473296,
+          "url": "https://www.toutiao.com/trending/7722808382793433609/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7722808382793433609/"
+    },
+    {
+      "id": "evt-anthropi",
+      "title": "怎么看待 Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？",
+      "category": "society",
+      "hotScore": 0.525,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.6992,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 7,
           "hot": 0,
           "url": ""
         }
