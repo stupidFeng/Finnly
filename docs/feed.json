@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:19:38.435Z",
+  "generatedAt": "2027-01-02T10:57:54.997Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,26 +8,26 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "直击美以重启伊朗战争最新进展",
+      "title": "伊朗革命卫队总司令通过伊媒发声",
       "category": "society",
       "hotScore": 0.85,
-      "freshness": 1,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
       "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
           "rank": 1,
-          "hot": 13516470,
-          "url": "https://www.toutiao.com/trending/7725029975225204745/"
+          "hot": 50725923,
+          "url": "https://www.toutiao.com/trending/7726139646182166025/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7725029975225204745/"
+      "url": "https://www.toutiao.com/trending/7726139646182166025/"
     },
     {
-      "id": "evt-12900000",
-      "title": "129万抗癌针纳入医保后降价超100万",
+      "id": "evt-20260000",
+      "title": "新势力2026销量成绩单：零跑跨过百万辆，小鹏、小米、蔚来均创历史新高",
       "category": "society",
       "hotScore": 0.8075,
       "freshness": 1,
@@ -35,37 +35,43 @@
       "totalScore": 0.8123,
       "sources": [
         {
-          "channel": "toutiao",
+          "channel": "thepaper",
           "rank": 2,
-          "hot": 12230207,
-          "url": "https://www.toutiao.com/trending/7724663208174321702/"
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34834341"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7724663208174321702/"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34834341"
     },
     {
-      "id": "evt-12306000",
-      "title": "12306优化候补购票，新增“接受夜间兑现”功能",
+      "id": "evt-3b660000",
+      "title": "龙芯3B6600首次公开",
       "category": "society",
-      "hotScore": 0.765,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7953,
+      "hotScore": 0.51,
+      "freshness": 0.9999,
+      "crossSource": 1,
+      "totalScore": 0.804,
       "sources": [
         {
-          "channel": "thepaper",
-          "rank": 3,
+          "channel": "toutiao",
+          "rank": 9,
+          "hot": 22792626,
+          "url": "https://www.toutiao.com/trending/7726068460979225097/"
+        },
+        {
+          "channel": "baidu",
+          "rank": 9,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34832162"
+          "url": "https://m.baidu.com/s?word=%E9%BE%99%E8%8A%AF3B6600%E9%A6%96%E6%AC%A1%E5%85%AC%E5%BC%80&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34832162"
+      "url": "https://www.toutiao.com/trending/7726068460979225097/"
     },
     {
-      "id": "evt-30060000",
-      "title": "单粒价格从300元降至62元，一款罕见病药的新年破冰",
+      "id": "evt-2027a000",
+      "title": "十大券商把脉2027年A股：结构性机会增多，下半年震荡向上概率更大",
       "category": "society",
       "hotScore": 0.7225,
       "freshness": 1,
@@ -76,110 +82,91 @@
           "channel": "thepaper",
           "rank": 4,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34786415"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34829481"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34786415"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34829481"
+    },
+    {
+      "id": "evt-54k00000",
+      "title": "曝《复联 5》4K 完整版网络泄露，是真的吗？这类泄露会对票房和发行造成多大影响？",
+      "category": "entertainment",
+      "hotScore": 0.525,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6993,
+      "sources": [
+        {
+          "channel": "zhihu",
+          "rank": 7,
+          "hot": 0,
+          "url": ""
+        }
+      ],
+      "summary": "",
+      "url": ""
+    },
+    {
+      "id": "evt-10000000",
+      "title": "王传福向经销商发放近10亿元红包",
+      "category": "society",
+      "hotScore": 0.6375,
+      "freshness": 0.9999,
+      "crossSource": 0.6309,
+      "totalScore": 0.7443,
+      "sources": [
+        {
+          "channel": "toutiao",
+          "rank": 6,
+          "hot": 30766828,
+          "url": "https://www.toutiao.com/trending/7725444155925250082/"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7725444155925250082/"
     },
     {
       "id": "evt-ai000000",
-      "title": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
-      "category": "entertainment",
-      "hotScore": 0.8075,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.8123,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34833005"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34833005"
-    },
-    {
-      "id": "evt-20260000",
-      "title": "新势力2026销量成绩单：零跑跨过百万辆，小鹏、小米、蔚来均创历史新高",
+      "title": "博主用 AI 视频「复活」因与母亲吵架而自杀的孩子向其道歉，这种做法合适吗？AI 创作的伦理边界应如何划定？",
       "category": "society",
-      "hotScore": 0.68,
+      "hotScore": 0.4875,
       "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7613,
+      "totalScore": 0.6843,
       "sources": [
         {
-          "channel": "thepaper",
-          "rank": 5,
+          "channel": "zhihu",
+          "rank": 8,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34834341"
+          "url": ""
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34834341"
+      "url": ""
     },
     {
-      "id": "evt-30000000",
-      "title": "伊朗向以色列发射超30枚弹道导弹",
+      "id": "evt-60000000",
+      "title": "女员工生娃每胎企业奖励6万",
       "category": "society",
-      "hotScore": 0.64,
-      "freshness": 1,
+      "hotScore": 0.4675,
+      "freshness": 0.9999,
       "crossSource": 0.6309,
-      "totalScore": 0.7453,
+      "totalScore": 0.6763,
       "sources": [
         {
-          "channel": "baidu",
-          "rank": 5,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E5%90%91%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%91%E5%B0%84%E8%B6%8530%E6%9E%9A%E5%BC%B9%E9%81%93%E5%AF%BC%E5%BC%B9&sa=fyb_news"
+          "channel": "toutiao",
+          "rank": 10,
+          "hot": 20623621,
+          "url": "https://www.toutiao.com/trending/7725776035983294464/"
         }
       ],
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E5%90%91%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%91%E5%B0%84%E8%B6%8530%E6%9E%9A%E5%BC%B9%E9%81%93%E5%AF%BC%E5%BC%B9&sa=fyb_news"
+      "url": "https://www.toutiao.com/trending/7725776035983294464/"
     },
     {
-      "id": "evt-20270000",
-      "title": "2027首个生娃红包：无痛分娩全国报销",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7293,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 6,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=2027%E9%A6%96%E4%B8%AA%E7%94%9F%E5%A8%83%E7%BA%A2%E5%8C%85%EF%BC%9A%E6%97%A0%E7%97%9B%E5%88%86%E5%A8%A9%E5%85%A8%E5%9B%BD%E6%8A%A5%E9%94%80&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=2027%E9%A6%96%E4%B8%AA%E7%94%9F%E5%A8%83%E7%BA%A2%E5%8C%85%EF%BC%9A%E6%97%A0%E7%97%9B%E5%88%86%E5%A8%A9%E5%85%A8%E5%9B%BD%E6%8A%A5%E9%94%80&sa=fyb_news"
-    },
-    {
-      "id": "evt-20200000",
-      "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
-      "category": "society",
-      "hotScore": 0.51,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6933,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 9,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34832630"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34832630"
-    },
-    {
-      "id": "evt-2027a000",
-      "title": "十大券商把脉2027年A股：结构性机会增多，下半年震荡向上概率更大",
+      "id": "evt-90000000",
+      "title": "潮之所向｜“90后”院士汪品先：科学上我最后要做的事",
       "category": "society",
       "hotScore": 0.4675,
       "freshness": 1,
@@ -190,30 +177,11 @@
           "channel": "thepaper",
           "rank": 10,
           "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34829481"
+          "url": "https://www.thepaper.cn/newsDetail_forward_34821830"
         }
       ],
       "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34829481"
-    },
-    {
-      "id": "evt-it000000",
-      "title": "本科高薪专业从传统 IT 向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？",
-      "category": "society",
-      "hotScore": 0.45,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.6693,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 9,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
+      "url": "https://www.thepaper.cn/newsDetail_forward_34821830"
     }
   ]
 }
