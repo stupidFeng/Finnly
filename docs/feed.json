@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:52:52.536Z",
+  "generatedAt": "2027-01-02T02:19:38.435Z",
   "fields": {
     "society": "社会",
     "economy": "经济",
@@ -8,42 +8,36 @@
   "feed": [
     {
       "id": "evt-00000000",
-      "title": "哈梅内伊遇害更多内幕披露 亲信被查",
+      "title": "直击美以重启伊朗战争最新进展",
       "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 0.9999,
-      "crossSource": 1,
-      "totalScore": 0.923,
+      "hotScore": 0.85,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.8293,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 2,
-          "hot": 11795115,
-          "url": "https://www.toutiao.com/trending/7725280914133008410/"
-        },
-        {
-          "channel": "baidu",
-          "rank": 10,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E5%93%88%E6%A2%85%E5%86%85%E4%BC%8A%E9%81%87%E5%AE%B3%E6%9B%B4%E5%A4%9A%E5%86%85%E5%B9%95%E6%8A%AB%E9%9C%B2+%E4%BA%B2%E4%BF%A1%E8%A2%AB%E6%9F%A5&sa=fyb_news"
+          "rank": 1,
+          "hot": 13516470,
+          "url": "https://www.toutiao.com/trending/7725029975225204745/"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7725280914133008410/"
+      "url": "https://www.toutiao.com/trending/7725029975225204745/"
     },
     {
       "id": "evt-12900000",
       "title": "129万抗癌针纳入医保后降价超100万",
       "category": "society",
-      "hotScore": 0.85,
-      "freshness": 0.9999,
+      "hotScore": 0.8075,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.8292,
+      "totalScore": 0.8123,
       "sources": [
         {
           "channel": "toutiao",
-          "rank": 1,
-          "hot": 13035618,
+          "rank": 2,
+          "hot": 12230207,
           "url": "https://www.toutiao.com/trending/7724663208174321702/"
         }
       ],
@@ -51,93 +45,17 @@
       "url": "https://www.toutiao.com/trending/7724663208174321702/"
     },
     {
-      "id": "evt-app00000",
-      "title": "个税APP改叫“个人税费”：从“税”到“费”，变的是什么",
-      "category": "society",
-      "hotScore": 0.8075,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.8123,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 2,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34809003"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34809003"
-    },
-    {
-      "id": "evt-44200000",
-      "title": "漠河-44.2℃极寒天气现云海奇观",
-      "category": "society",
-      "hotScore": 0.72,
-      "freshness": 1,
-      "crossSource": 0.6309,
-      "totalScore": 0.7773,
-      "sources": [
-        {
-          "channel": "baidu",
-          "rank": 3,
-          "hot": 0,
-          "url": "https://m.baidu.com/s?word=%E6%BC%A0%E6%B2%B3-44.2%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94%E7%8E%B0%E4%BA%91%E6%B5%B7%E5%A5%87%E8%A7%82&sa=fyb_news"
-        }
-      ],
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%BC%A0%E6%B2%B3-44.2%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94%E7%8E%B0%E4%BA%91%E6%B5%B7%E5%A5%87%E8%A7%82&sa=fyb_news"
-    },
-    {
-      "id": "evt-ai000000",
-      "title": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
-      "category": "entertainment",
-      "hotScore": 0.7225,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7783,
-      "sources": [
-        {
-          "channel": "thepaper",
-          "rank": 4,
-          "hot": 0,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34833005"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34833005"
-    },
-    {
-      "id": "evt-20270000",
-      "title": "给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么？",
-      "category": "society",
-      "hotScore": 0.7125,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7742,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 2,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
-    },
-    {
       "id": "evt-12306000",
       "title": "12306优化候补购票，新增“接受夜间兑现”功能",
       "category": "society",
-      "hotScore": 0.68,
-      "freshness": 0.9999,
+      "hotScore": 0.765,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7613,
+      "totalScore": 0.7953,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 5,
+          "rank": 3,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34832162"
         }
@@ -146,36 +64,17 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34832162"
     },
     {
-      "id": "evt-12600000",
-      "title": "126岁长寿奶奶作息表",
-      "category": "society",
-      "hotScore": 0.68,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7612,
-      "sources": [
-        {
-          "channel": "toutiao",
-          "rank": 5,
-          "hot": 8738036,
-          "url": "https://www.toutiao.com/trending/7725733562629177865/"
-        }
-      ],
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7725733562629177865/"
-    },
-    {
       "id": "evt-30060000",
       "title": "单粒价格从300元降至62元，一款罕见病药的新年破冰",
       "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 0.9999,
+      "hotScore": 0.7225,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7443,
+      "totalScore": 0.7783,
       "sources": [
         {
           "channel": "thepaper",
-          "rank": 6,
+          "rank": 4,
           "hot": 0,
           "url": "https://www.thepaper.cn/newsDetail_forward_34786415"
         }
@@ -184,93 +83,131 @@
       "url": "https://www.thepaper.cn/newsDetail_forward_34786415"
     },
     {
-      "id": "evt-38100000",
-      "title": "进价 381 元的羽绒服胖东来仅售 399 元，这种薄利定价模式值得其他零售品牌参考吗？",
-      "category": "society",
-      "hotScore": 0.6375,
-      "freshness": 0.9999,
+      "id": "evt-ai000000",
+      "title": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
+      "category": "entertainment",
+      "hotScore": 0.8075,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7442,
+      "totalScore": 0.8123,
       "sources": [
         {
-          "channel": "zhihu",
-          "rank": 4,
+          "channel": "thepaper",
+          "rank": 2,
           "hot": 0,
-          "url": ""
+          "url": "https://www.thepaper.cn/newsDetail_forward_34833005"
         }
       ],
       "summary": "",
-      "url": ""
-    },
-    {
-      "id": "evt-20264600",
-      "title": "比亚迪 2026 年销量 460.57 万压线超过去年，如何看待这一成绩？",
-      "category": "society",
-      "hotScore": 0.6,
-      "freshness": 0.9999,
-      "crossSource": 0.6309,
-      "totalScore": 0.7292,
-      "sources": [
-        {
-          "channel": "zhihu",
-          "rank": 5,
-          "hot": 0,
-          "url": ""
-        }
-      ],
-      "summary": "",
-      "url": ""
+      "url": "https://www.thepaper.cn/newsDetail_forward_34833005"
     },
     {
       "id": "evt-20260000",
-      "title": "2026 年，你有哪些开智时刻，获得了怎样的「大结果」？",
+      "title": "新势力2026销量成绩单：零跑跨过百万辆，小鹏、小米、蔚来均创历史新高",
       "category": "society",
-      "hotScore": 0.5625,
-      "freshness": 0.9999,
+      "hotScore": 0.68,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7142,
+      "totalScore": 0.7613,
       "sources": [
         {
-          "channel": "zhihu",
+          "channel": "thepaper",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34834341"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34834341"
+    },
+    {
+      "id": "evt-30000000",
+      "title": "伊朗向以色列发射超30枚弹道导弹",
+      "category": "society",
+      "hotScore": 0.64,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7453,
+      "sources": [
+        {
+          "channel": "baidu",
+          "rank": 5,
+          "hot": 0,
+          "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E5%90%91%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%91%E5%B0%84%E8%B6%8530%E6%9E%9A%E5%BC%B9%E9%81%93%E5%AF%BC%E5%BC%B9&sa=fyb_news"
+        }
+      ],
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E5%90%91%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%91%E5%B0%84%E8%B6%8530%E6%9E%9A%E5%BC%B9%E9%81%93%E5%AF%BC%E5%BC%B9&sa=fyb_news"
+    },
+    {
+      "id": "evt-20270000",
+      "title": "2027首个生娃红包：无痛分娩全国报销",
+      "category": "society",
+      "hotScore": 0.6,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.7293,
+      "sources": [
+        {
+          "channel": "baidu",
           "rank": 6,
           "hot": 0,
-          "url": ""
+          "url": "https://m.baidu.com/s?word=2027%E9%A6%96%E4%B8%AA%E7%94%9F%E5%A8%83%E7%BA%A2%E5%8C%85%EF%BC%9A%E6%97%A0%E7%97%9B%E5%88%86%E5%A8%A9%E5%85%A8%E5%9B%BD%E6%8A%A5%E9%94%80&sa=fyb_news"
         }
       ],
       "summary": "",
-      "url": ""
+      "url": "https://m.baidu.com/s?word=2027%E9%A6%96%E4%B8%AA%E7%94%9F%E5%A8%83%E7%BA%A2%E5%8C%85%EF%BC%9A%E6%97%A0%E7%97%9B%E5%88%86%E5%A8%A9%E5%85%A8%E5%9B%BD%E6%8A%A5%E9%94%80&sa=fyb_news"
     },
     {
-      "id": "evt-gt000000",
-      "title": "高铁G改T对限高人员有何影响",
+      "id": "evt-20200000",
+      "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
       "category": "society",
-      "hotScore": 0.5525,
-      "freshness": 0.9999,
+      "hotScore": 0.51,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.7102,
+      "totalScore": 0.6933,
       "sources": [
         {
-          "channel": "toutiao",
-          "rank": 8,
-          "hot": 6473296,
-          "url": "https://www.toutiao.com/trending/7722808382793433609/"
+          "channel": "thepaper",
+          "rank": 9,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34832630"
         }
       ],
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722808382793433609/"
+      "url": "https://www.thepaper.cn/newsDetail_forward_34832630"
     },
     {
-      "id": "evt-anthropi",
-      "title": "怎么看待 Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？",
+      "id": "evt-2027a000",
+      "title": "十大券商把脉2027年A股：结构性机会增多，下半年震荡向上概率更大",
       "category": "society",
-      "hotScore": 0.525,
-      "freshness": 0.9999,
+      "hotScore": 0.4675,
+      "freshness": 1,
       "crossSource": 0.6309,
-      "totalScore": 0.6992,
+      "totalScore": 0.6763,
+      "sources": [
+        {
+          "channel": "thepaper",
+          "rank": 10,
+          "hot": 0,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34829481"
+        }
+      ],
+      "summary": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34829481"
+    },
+    {
+      "id": "evt-it000000",
+      "title": "本科高薪专业从传统 IT 向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？",
+      "category": "society",
+      "hotScore": 0.45,
+      "freshness": 1,
+      "crossSource": 0.6309,
+      "totalScore": 0.6693,
       "sources": [
         {
           "channel": "zhihu",
-          "rank": 7,
+          "rank": 9,
           "hot": 0,
           "url": ""
         }
